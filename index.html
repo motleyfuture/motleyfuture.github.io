@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motley Future | Local SEO for Home-Service Businesses in San Jose, CA</title>
+<meta name="description" content="Motley Future fixes your Google Business Profile and website basics for local home-service businesses in San Jose, CA. 499 USD one-time cleanup or 997 USD/month management.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111214">
+<link rel="canonical" href="https://motleyfuture.github.io/">
+<style>
+  :root {
+    --black: #111214;
+    --charcoal: #181A1F;
+    --charcoal-card: #1F2228;
+    --charcoal-line: #34383F;
+    --gold: #F5B800;
+    --gold-hover: #FFC928;
+    --gold-deep: #7A4F00;
+    --gold-deep-hover: #5E3C00;
+    --ink: #1C1B18;
+    --body: #3A3833;
+    --muted: #5C584E;
+    --light: #FBFAF7;
+    --light-soft: #F3F0E8;
+    --line: #E0D9C8;
+    --line-strong: #CFC5AE;
+    --badge-bg: #F7E9BE;
+    --badge-ink: #5E3C00;
+    --on-dark: #F4F1EA;
+    --on-dark-soft: #D6D1C4;
+    --radius: 10px;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--body);
+    background: var(--light);
+  }
+  img { max-width: 100%; }
+  a { color: var(--gold-deep); text-underline-offset: 3px; }
+  a:hover { color: var(--gold-deep-hover); }
+  :focus-visible { outline: 3px solid var(--gold-deep); outline-offset: 3px; }
+  header.site :focus-visible, .hero :focus-visible, footer.site :focus-visible { outline-color: var(--gold); }
+  h1, h2, h3 { color: var(--ink); line-height: 1.25; margin: 0 0 0.6em; }
+  h1 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -0.01em; }
+  h2 { font-size: clamp(1.55rem, 3vw, 2rem); }
+  h3 { font-size: 1.2rem; }
+  main h2::after {
+    content: ""; display: block; width: 44px; height: 3px; margin-top: 12px;
+    background: var(--gold); border-radius: 2px;
+  }
+  p { margin: 0 0 1em; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 12px; top: 12px; background: var(--gold); color: var(--black); padding: 8px 12px; z-index: 10; }
+
+  /* Header */
+  header.site {
+    background: var(--black);
+    border-bottom: 1px solid var(--charcoal-line);
+    position: sticky; top: 0; z-index: 5;
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--on-dark); text-decoration: none; letter-spacing: -0.01em; }
+  .brand::before { content: ""; width: 12px; height: 12px; background: var(--gold); border-radius: 3px; transform: rotate(45deg); }
+  .brand span { color: var(--gold); }
+  nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
+  nav.main a { color: var(--on-dark); text-decoration: none; font-weight: 500; font-size: 0.98rem; padding: 6px 0; border-bottom: 2px solid transparent; }
+  nav.main a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  section.soft { background: var(--light-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .eyebrow { display: inline-block; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+  .lead { font-size: 1.15rem; max-width: 680px; }
+  .section-intro { max-width: 680px; margin-bottom: 32px; }
+
+  /* Hero */
+  .hero { padding: 88px 0 80px; background: var(--charcoal); border-bottom: 3px solid var(--gold); color: var(--on-dark-soft); }
+  .hero h1 { color: #FFFFFF; }
+  .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; }
+  .hero p.lead { margin-bottom: 28px; }
+  .btn {
+    display: inline-block; background: var(--gold); color: var(--black); text-decoration: none;
+    font-weight: 700; padding: 14px 24px; border-radius: 8px; border: 2px solid var(--gold);
+  }
+  .btn:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--black); }
+  .btn.ghost { background: transparent; color: var(--gold); }
+  .btn.ghost:hover { background: rgba(245, 184, 0, 0.12); color: var(--gold-hover); border-color: var(--gold-hover); }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .facts {
+    background: var(--charcoal-card); border: 1px solid var(--charcoal-line); border-top: 3px solid var(--gold);
+    border-radius: var(--radius); padding: 26px 28px; color: var(--on-dark-soft);
+  }
+  .facts h2 { font-size: 1.05rem; margin-bottom: 14px; color: #FFFFFF; }
+  main .facts h2::after { display: none; }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 16px; font-size: 0.98rem; }
+  .facts dt { font-weight: 600; color: var(--gold); }
+  .facts dd { margin: 0; }
+  .facts a { color: var(--gold); }
+
+  /* Cards */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card {
+    background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 28px;
+  }
+  .card h3 { padding-left: 14px; border-left: 4px solid var(--gold); }
+  .card ul, .policy ul { padding-left: 1.2em; margin: 0; }
+  .card li, .policy li { margin-bottom: 8px; }
+  .card li::marker { color: var(--gold-deep); }
+  .who { margin-top: 28px; color: var(--muted); }
+
+  /* Pricing */
+  .price-card { display: flex; flex-direction: column; border-top: 4px solid var(--gold); }
+  .price { font-size: 2.2rem; font-weight: 700; color: var(--ink); line-height: 1.1; margin: 6px 0 4px; }
+  .price small { font-size: 1rem; font-weight: 500; color: var(--muted); }
+  .price-note { color: var(--muted); font-size: 0.98rem; margin-bottom: 18px; }
+  .tag { display: inline-block; align-self: flex-start; background: var(--badge-bg); color: var(--badge-ink); font-size: 0.82rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .price-card .btn { align-self: flex-start; margin-top: auto; }
+  .price-card ul { margin-bottom: 22px; }
+  .pricing-foot { margin-top: 24px; color: var(--muted); font-size: 0.98rem; }
+
+  /* Policies */
+  .policy { max-width: 780px; }
+  .policy h3 { margin-top: 28px; }
+  .policy h3:first-of-type { margin-top: 0; }
+
+  /* Contact */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  address { font-style: normal; line-height: 1.7; }
+  address strong { color: var(--ink); }
+  .nap-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+
+  /* Footer */
+  footer.site { background: var(--black); color: var(--on-dark-soft); padding: 40px 0; font-size: 0.95rem; border-top: 3px solid var(--gold); }
+  footer.site strong { color: #FFFFFF; }
+  footer.site a { color: var(--gold); }
+  footer.site a:hover { color: var(--gold-hover); }
+  footer.site .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
+  footer.site p { margin: 0 0 4px; }
+  footer.site .foot-links a { margin-right: 16px; }
+
+  @media (max-width: 820px) {
+    section { padding: 56px 0; }
+    .hero { padding: 56px 0; }
+    .hero-grid, .grid-2, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+    .bar { justify-content: center; }
+    nav.main ul { justify-content: center; gap: 2px 18px; }
+    header.site { position: static; }
+  }
+  @media (max-width: 420px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 18px; }
+    .card, .facts { padding: 22px 20px; }
+    .facts dl { grid-template-columns: 1fr; gap: 2px; }
+    .facts dd { margin-bottom: 8px; }
+    .btn { width: 100%; text-align: center; }
+    .actions { flex-direction: column; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Motley Future",
+  "url": "https://motleyfuture.github.io",
+  "description": "Local SEO and Google Business Profile optimization for local home-service businesses in San Jose, California.",
+  "email": "motleyfuture@gmail.com",
+  "founder": {
+    "@type": "Person",
+    "name": "Richard Reichardt"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3201 Cadillac Dr, #17",
+    "addressLocality": "San Jose",
+    "addressRegion": "CA",
+    "postalCode": "95117",
+    "addressCountry": "US"
+  },
+  "areaServed": {
+    "@type": "City",
+    "name": "San Jose, California"
+  },
+  "knowsAbout": [
+    "Local SEO",
+    "Google Business Profile optimization"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Local SEO services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "One-Time Google Business Profile Cleanup"
+        },
+        "price": "499",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Monthly Local SEO Management"
+        },
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "997",
+          "priceCurrency": "USD",
+          "unitText": "month per location"
+        }
+      }
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Motley <span>Future</span></a>
+    <nav class="main" aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#policies">Policies</a></li>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">San Jose, California</span>
+        <h1>Local SEO and Google Business Profile optimization for home-service businesses.</h1>
+        <p class="lead">I'm Richard Reichardt, and Motley Future is my Local SEO business here in San Jose. I fix your Google Business Profile and the basics on your website so local customers can find you and see the right details.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:motleyfuture@gmail.com">Email me</a>
+          <a class="btn ghost" href="#pricing">See pricing</a>
+        </div>
+      </div>
+      <aside class="facts" aria-label="Business details">
+        <h2>The short version</h2>
+        <dl>
+          <dt>Business</dt><dd>Motley Future</dd>
+          <dt>Owner</dt><dd>Richard Reichardt</dd>
+          <dt>Location</dt><dd>San Jose, CA</dd>
+          <dt>Email</dt><dd><a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a></dd>
+          <dt>Terms</dt><dd>Month-to-month, no long-term contract</dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="soft" id="services">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <div class="section-intro">
+        <p>I work on the parts of your Google Business Profile and website that tell Google and your customers who you are, what you do, and where you are.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Google Business Profile</h3>
+          <ul>
+            <li>Primary and secondary categories checked and set</li>
+            <li>Services list filled in</li>
+            <li>Ongoing profile management on the monthly plan</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Website basics</h3>
+          <ul>
+            <li>Name, address and phone kept consistent across your profile and site</li>
+            <li>Homepage heading that says what you do and where</li>
+            <li>LocalBusiness schema added to your site</li>
+            <li>A map from your Google Business Profile embedded on your site</li>
+          </ul>
+        </div>
+      </div>
+      <p class="who">I work with local home-service businesses in San Jose, California, like HVAC, plumbing and electrical shops.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <h2>Pricing</h2>
+      <div class="section-intro">
+        <p>Two options. Start with the one-time cleanup, or go straight to monthly management. All prices are in USD.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card price-card">
+          <span class="tag">One-time</span>
+          <h3 style="margin-top:14px">One-Time Google Business Profile Cleanup</h3>
+          <div class="price">499 USD <small>one-time</small></div>
+          <p class="price-note">Credited in full toward month 1 if you start monthly within 30 days.</p>
+          <ul>
+            <li>Your Google Business Profile categories and services cleaned up</li>
+            <li>Paid before work begins</li>
+          </ul>
+          <a class="btn" href="mailto:motleyfuture@gmail.com?subject=One-time%20cleanup">Ask about the cleanup</a>
+        </div>
+        <div class="card price-card">
+          <span class="tag">Monthly</span>
+          <h3 style="margin-top:14px">Monthly Local SEO Management</h3>
+          <div class="price">997 USD <small>/ month, per location</small></div>
+          <p class="price-note">Month-to-month, no long-term contract.</p>
+          <ul>
+            <li>Billed at the start of each billing month</li>
+            <li>Cancel anytime before your next billing date</li>
+          </ul>
+          <a class="btn" href="mailto:motleyfuture@gmail.com?subject=Monthly%20management">Ask about monthly</a>
+        </div>
+      </div>
+      <p class="pricing-foot">Payment is billed through Stripe, by invoice or payment link.</p>
+    </div>
+  </section>
+
+  <section class="soft" id="policies">
+    <div class="wrap">
+      <h2>Guarantee, Billing &amp; Refund Policy</h2>
+      <div class="policy">
+        <h3>Billing</h3>
+        <p>For the one-time cleanup, payment is due before work begins. For monthly management, payment is due at the start of each billing month. You pay through a Stripe invoice or payment link.</p>
+
+        <h3>7-Day Work Guarantee</h3>
+        <p>All agreed fixes are completed within 7 days of getting access and payment. If they are not, the 499 USD one-time fee is refunded. For monthly clients, that month is free.</p>
+        <p>I guarantee the work. I never guarantee Google rankings. Google decides those.</p>
+
+        <h3>Cancellation</h3>
+        <p>Monthly plans are month-to-month. You can cancel anytime before the next billing date, and the cancellation takes effect at the end of the paid month.</p>
+
+        <h3>Your profile stays yours</h3>
+        <p>You keep full ownership of your Google Business Profile and your website. You add me as a manager from my own Google account. If we stop working together, I remove my access, and your profile, website and reviews stay yours.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <h2>Privacy Policy</h2>
+      <div class="policy">
+        <p>If you email me, I collect only the contact details you send, like your name, email address and business name. I use them to reply to you and to deliver the services you hire me for.</p>
+        <p>I never sell your data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Contact</h2>
+        <p>Questions about your profile or pricing? Send me an email and I'll get back to you.</p>
+        <a class="btn" href="mailto:motleyfuture@gmail.com">Email motleyfuture@gmail.com</a>
+      </div>
+      <div>
+        <p class="nap-label">Business details</p>
+        <address>
+          <strong>Motley Future</strong><br>
+          Owner: Richard Reichardt<br>
+          3201 Cadillac Dr, #17<br>
+          San Jose, CA 95117<br>
+          Email: <a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a>
+        </address>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <p><strong>Motley Future</strong>, San Jose, CA</p>
+      <p>3201 Cadillac Dr, #17, San Jose, CA 95117</p>
+      <p><a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a></p>
+    </div>
+    <div class="foot-links">
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#policies">Policies</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+  <div class="wrap"><p style="margin-top:20px">&copy; 2026 Motley Future. Owned by Richard Reichardt.</p></div>
+</footer>
+</body>
+</html>
