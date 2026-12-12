@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://motleyfuture.github.io/sitemap.xml
