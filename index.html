@@ -184,16 +184,28 @@
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "3201 Cadillac Dr, #17",
     "addressLocality": "San Jose",
     "addressRegion": "CA",
-    "postalCode": "95117",
     "addressCountry": "US"
   },
-  "areaServed": {
-    "@type": "City",
-    "name": "San Jose, California"
-  },
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "San Jose",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "California"
+      }
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Bay Area",
+      "containedInPlace": {
+        "@type": "State",
+        "name": "California"
+      }
+    }
+  ],
   "knowsAbout": [
     "Local SEO",
     "Google Business Profile optimization"
@@ -378,8 +390,7 @@
         <address>
           <strong>Motley Future</strong><br>
           Owner: Richard Reichardt<br>
-          3201 Cadillac Dr, #17<br>
-          San Jose, CA 95117<br>
+          Serving San Jose, CA and the Bay Area<br>
           Email: <a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a>
         </address>
       </div>
@@ -391,7 +402,7 @@
   <div class="wrap foot">
     <div>
       <p><strong>Motley Future</strong>, San Jose, CA</p>
-      <p>3201 Cadillac Dr, #17, San Jose, CA 95117</p>
+      <p>Serving San Jose, CA and the Bay Area</p>
       <p><a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a></p>
     </div>
     <div class="foot-links">
