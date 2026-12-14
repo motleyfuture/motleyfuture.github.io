@@ -154,6 +154,11 @@
   footer.site .foot-links { max-width: 34rem; }
   footer.site .foot-links a { display: inline-block; margin: 0 16px 4px 0; }
 
+  .jumps { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 0 0 26px; }
+  .jumps a { color: var(--gold); font-weight: 700; text-decoration: none; border-bottom: 2px solid transparent; padding-bottom: 2px; }
+  .jumps a:hover { color: var(--gold-hover); border-bottom-color: var(--gold); }
+  .hero .jumps :focus-visible { outline-color: var(--gold); }
+
   /* FAQ */
   section.faq { background: var(--charcoal); color: var(--on-dark); }
   section.faq h2 { color: #FFFFFF; }
@@ -290,82 +295,66 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What does Motley Future charge?",
+      "name": "What do you charge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future prices the one-time Google Business Profile cleanup at 499 USD and monthly local SEO management at 997 USD per location. The 499 USD is credited in full toward month 1 if monthly service starts within 30 days. The cleanup is paid before work begins. Monthly management is billed at the start of each billing month through a Stripe invoice or payment link."
+        "text": "The cleanup is 499 USD. Monthly local SEO is 997 USD per location. Start monthly within 30 days and the 499 USD is credited in full toward month 1. You pay the cleanup before I start, through Stripe."
       }
     },
     {
       "@type": "Question",
-      "name": "Is monthly service a long-term contract?",
+      "name": "Is monthly a long contract?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future monthly plans are month-to-month, with no long-term contract. You can cancel anytime before the next billing date, and the cancellation takes effect at the end of the paid month."
+        "text": "Monthly is month to month. There is no long-term contract. Cancel before the next billing date and you stop at the end of the paid month."
       }
     },
     {
       "@type": "Question",
-      "name": "What if the agreed fixes are not done in 7 days?",
+      "name": "What if you miss the 7 days?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future completes all agreed fixes within 7 days of getting access and payment. If they are not, the 499 USD one-time fee is refunded. For monthly clients, that month is free."
+        "text": "Agreed fixes are done within 7 days of access and payment. Miss that and the 499 USD fee is refunded. On a monthly plan, that month is free."
       }
     },
     {
       "@type": "Question",
-      "name": "Does Motley Future guarantee Google rankings?",
+      "name": "Do you guarantee a ranking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future guarantees the work and never guarantees Google rankings. Google decides those."
+        "text": "I guarantee the work. I never guarantee Google rankings. Google decides those."
       }
     },
     {
       "@type": "Question",
-      "name": "Who owns my Google Business Profile and website?",
+      "name": "Who owns my Google profile and my website?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future clients keep full ownership of their Google Business Profile and their website. You add Richard Reichardt as a manager from his own Google account. If you stop working together, he removes his access, and your profile, website and reviews stay yours."
+        "text": "You keep full ownership of your Google Business Profile and your website. You add me as a manager from my own Google account. I don't need your password. If we stop, I remove my access."
       }
     },
     {
       "@type": "Question",
-      "name": "Do you take more than one client in the same trade and city?",
+      "name": "Will you take my competitor in the same city?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future takes one client per trade per city. If your trade is roofing and your city is Campbell, Motley Future works with one of you. If your trade is already taken in your city, Motley Future says so."
+        "text": "I take one client per trade per city. Roofing in Campbell means one roofer. If your trade is already taken, I say so."
       }
     },
     {
       "@type": "Question",
-      "name": "Can I get a free audit before I hire Motley Future?",
+      "name": "Can I see the listing before I pay?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future sends a free 2-minute audit video when you email the company name and the Maps link to motleyfuture@gmail.com."
+        "text": "I'll send a free 2-minute audit video. Email the company name and the Maps link to motleyfuture@gmail.com."
       }
     },
     {
       "@type": "Question",
-      "name": "Where does Motley Future work?",
+      "name": "Where do you work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Motley Future serves home-service contractors in San Jose, CA and the Bay Area. That includes HVAC, roofing, plumbing, electrical, and other home-service trades in San Jose, Santa Clara, Sunnyvale, Campbell, Los Gatos, Redwood City, Fremont, Oakland, and Concord."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does Motley Future need my Google password?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Motley Future does not need your Google password. You add Richard Reichardt as a manager from his own Google account."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does payment work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Motley Future bills through Stripe, by invoice or payment link. The one-time cleanup is due before work begins. Monthly management is due at the start of each billing month."
+        "text": "I work with home-service contractors in San Jose and the Bay Area. HVAC, roofing, plumbing, electrical, and the other trades, in San Jose, Santa Clara, Sunnyvale, Campbell, Los Gatos, Redwood City, Fremont, Oakland, and Concord."
       }
     }
   ]
@@ -394,25 +383,37 @@
 
 <main id="main">
   <section class="hero" id="top">
+    <div class="wrap">
+      <nav class="jumps" aria-label="On this page">
+        <a href="#services">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow">San Jose, California</span>
-        <h1>Local SEO and Google Business Profile optimization for home-service businesses.</h1>
-        <p class="lead">I'm Richard Reichardt, and Motley Future is my Local SEO business here in San Jose. I fix your Google Business Profile and the basics on your website so local customers can find you and see the right details.</p>
+        <h1>Local SEO in San Jose</h1>
+        <p class="lead">Motley Future gets San Jose contractors found on Google Maps. Motley Future fixes the Google Business Profile and the basics on the website so local customers find the shop and call. Motley Future works with HVAC, roofing, plumbing, and electrical companies in San Jose and the Bay Area.</p>
+        <p>Motley Future takes ONE client per trade per city. Richard Reichardt runs Motley Future and does the work himself. The cleanup is 499 USD, paid before the work starts. Monthly management is 997 USD per location. Start monthly within 30 days and that 499 USD is credited in full toward month 1.</p>
+        <p>You live on the phone. I handle the Maps listing.</p>
+        <p>It's pretty simple. We agree the fixes. I do them. No bloated reports.</p>
+        <p>So, let's get you more calls.</p>
         <div class="actions">
-          <a class="btn" href="mailto:motleyfuture@gmail.com">Email me</a>
-          <a class="btn ghost" href="#pricing">See pricing</a>
+          <a class="btn" href="mailto:motleyfuture@gmail.com">Let's get you more calls</a>
+          <a class="btn ghost" href="#pricing">What it costs</a>
         </div>
       </div>
       <aside class="facts" aria-label="Business details">
-        <h2>The short version</h2>
+        <h2>Who you're hiring</h2>
         <dl>
           <dt>Business</dt><dd>Motley Future</dd>
           <dt>Owner</dt><dd>Richard Reichardt</dd>
           <dt>Location</dt><dd>San Jose, CA</dd>
           <dt>Email</dt><dd><a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a></dd>
           <dt>Phone</dt><dd><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a></dd>
-          <dt>Terms</dt><dd>Month-to-month, no long-term contract</dd>
+          <dt>Terms</dt><dd>Month to month</dd>
         </dl>
       </aside>
     </div>
@@ -420,93 +421,106 @@
 
   <section class="soft" id="services">
     <div class="wrap">
-      <h2>What I do</h2>
+      <h2>How it works</h2>
       <div class="section-intro">
-        <p>I work on the parts of your Google Business Profile and website that tell Google and your customers who you are, what you do, and where you are.</p>
+        <p>A roofer in Willow Glen and an HVAC company downtown do not have the same problem. I open your Google profile and write down what it needs. We agree that list. Then I do it.</p>
+        <p>Seven days from access and payment. Miss the 7 days and the 499 USD comes back. On monthly, that month is free.</p>
       </div>
       <div class="grid-2">
         <div class="card">
-          <h3>Google Business Profile</h3>
-          <ul>
-            <li>Primary and secondary categories checked and set</li>
-            <li>Services list filled in</li>
-            <li>Ongoing profile management on the monthly plan</li>
-          </ul>
+          <h3>Your Google profile</h3>
+          <p>I set the categories and fill in the services list. That's the cleanup. Monthly, I stay on the profile after that.</p>
         </div>
         <div class="card">
-          <h3>Website basics</h3>
-          <ul>
-            <li>Name, address and phone kept consistent across your profile and site</li>
-            <li>Homepage heading that says what you do and where</li>
-            <li>LocalBusiness schema added to your site</li>
-            <li>A map from your Google Business Profile embedded on your site</li>
-          </ul>
+          <h3>Your website</h3>
+          <p>I make the name, address and phone match on the profile and the site. I put a heading on the homepage that says what you do and where.</p>
+          <p>I add LocalBusiness schema, and I embed the map from your Google profile.</p>
         </div>
       </div>
-      <p class="who">I work with local home-service businesses in San Jose, California, like HVAC, plumbing and electrical shops.</p>
-      <p>If you run HVAC, start with <a href="/hvac-seo-san-jose/">HVAC SEO in San Jose and the Bay Area</a>. The Maps listing has its own page, <a href="/google-business-profile-optimization-san-jose/">Google Business Profile optimization in San Jose</a>. Roofing, plumbing, electrical, and the other trades are on <a href="/local-seo-bay-area-contractors/">local SEO for Bay Area contractors</a>.</p>
+      <p class="who">Run HVAC? The longer page is <a href="/hvac-seo-san-jose/">HVAC SEO in San Jose and the Bay Area</a>. The cleanup on its own is <a href="/google-business-profile-optimization-san-jose/">Google Business Profile optimization in San Jose</a>. Roofing, plumbing, electrical, and the rest sit on <a href="/local-seo-bay-area-contractors/">local SEO for Bay Area contractors</a>.</p>
     </div>
   </section>
 
   <section id="pricing">
     <div class="wrap">
-      <h2>Pricing</h2>
+      <h2>What it costs</h2>
       <div class="section-intro">
-        <p>Two options. Start with the one-time cleanup, or go straight to monthly management. All prices are in USD.</p>
+        <p>Two ways in. The cleanup, or monthly. Prices are in USD.</p>
       </div>
       <div class="grid-2">
         <div class="card price-card">
           <span class="tag">One-time</span>
-          <h3 style="margin-top:14px">One-Time Google Business Profile Cleanup</h3>
+          <h3 style="margin-top:14px">The cleanup</h3>
           <div class="price">499 USD <small>one-time</small></div>
-          <p class="price-note">Credited in full toward month 1 if you start monthly within 30 days.</p>
-          <ul>
-            <li>Your Google Business Profile categories and services cleaned up</li>
-            <li>Paid before work begins</li>
-          </ul>
-          <a class="btn" href="https://buy.stripe.com/4gMbJ3boo88T2yD8fQaVa02" target="_blank" rel="noopener noreferrer">Book 499 USD cleanup<span class="visually-hidden"> (opens in a new tab)</span></a>
+          <p class="price-note">Paid before I start. Start monthly within 30 days and I credit the full 499 USD toward month 1.</p>
+          <p>Categories and the services list. We agree the work before I touch the profile.</p>
+          <a class="btn" href="https://buy.stripe.com/4gMbJ3boo88T2yD8fQaVa02" target="_blank" rel="noopener noreferrer">Pay 499 USD<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
         <div class="card price-card">
           <span class="tag">Monthly</span>
-          <h3 style="margin-top:14px">Monthly Local SEO Management</h3>
+          <h3 style="margin-top:14px">Every month</h3>
           <div class="price">997 USD <small>/ month, per location</small></div>
-          <p class="price-note">Month-to-month, no long-term contract.</p>
-          <ul>
-            <li>Billed at the start of each billing month</li>
-            <li>Cancel anytime before your next billing date</li>
-          </ul>
-          <a class="btn" href="mailto:motleyfuture@gmail.com?subject=Monthly%20management">Ask about monthly</a>
+          <p class="price-note">Month to month. Billed at the start of the month.</p>
+          <p>Cancel before the next billing date and you stop at the end of the month you already paid.</p>
+          <a class="btn" href="mailto:motleyfuture@gmail.com?subject=Monthly%20management">Email me about monthly</a>
         </div>
       </div>
-      <p class="pricing-foot">Payment is billed through Stripe, by invoice or payment link.</p>
+      <p class="pricing-foot">You pay through Stripe, by invoice or payment link. Want the free 2-minute audit video first? Send the company name and the Maps link to <a href="mailto:motleyfuture@gmail.com?subject=Free%202-minute%20audit%20video">motleyfuture@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <section class="soft" id="objections">
+    <div class="wrap">
+      <h2>The two questions</h2>
+      <div class="policy">
+        <h3>How do I know this brings real jobs?</h3>
+        <p>Before I start, I write down how many calls your Google profile got, and how many people clicked through to your site. I also write down direction requests, the people who asked Google for directions. Every month I do that again. You see the numbers.</p>
+        <p>I don't paste another company's results onto your name.</p>
+
+        <h3>Why keep paying once I rank?</h3>
+        <p>Rankings move. The shop down the street keeps posting and collecting reviews. Google edits profiles on its own.</p>
+        <p>Monthly keeps yours active. I publish posts through the week and I add photos. When a review lands, I reply. Then I check the edits Google made.</p>
+        <p>That month follows your listing. A roofer and an HVAC company do not get the same week out of me.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="wrap">
+      <h2>The public test</h2>
+      <div class="card" style="max-width:780px">
+        <p>I built a page, called it the hardest working SEO expert in San Jose, and left it public. That's the test. No borrowed numbers.</p>
+        <p>Read it.</p>
+        <a class="btn" href="/hardest-working-seo-expert-san-jose/">Read the page</a>
+      </div>
     </div>
   </section>
 
   <section class="soft" id="policies">
     <div class="wrap">
-      <h2>Guarantee, Billing &amp; Refund Policy</h2>
+      <h2>Read this before you pay</h2>
       <div class="policy">
-        <h3>Billing</h3>
-        <p>For the one-time cleanup, payment is due before work begins. For monthly management, payment is due at the start of each billing month. You pay through a Stripe invoice or payment link.</p>
+        <h3>When you pay</h3>
+        <p>The cleanup is due before I start. Monthly is due at the start of each month. You pay through Stripe, by invoice or payment link.</p>
 
-        <h3>7-Day Work Guarantee</h3>
-        <p>All agreed fixes are completed within 7 days of getting access and payment. If they are not, the 499 USD one-time fee is refunded. For monthly clients, that month is free.</p>
+        <h3>The 7 days</h3>
+        <p>All agreed fixes are done within 7 days of access and payment. If they are not, I refund the 499 USD. On monthly, that month is free.</p>
         <p>I guarantee the work. I never guarantee Google rankings. Google decides those.</p>
 
-        <h3>Cancellation</h3>
-        <p>Monthly plans are month-to-month. You can cancel anytime before the next billing date, and the cancellation takes effect at the end of the paid month.</p>
+        <h3>Canceling</h3>
+        <p>Month to month. Cancel before the next billing date and you stop at the end of the paid month.</p>
 
-        <h3>Your profile stays yours</h3>
-        <p>You keep full ownership of your Google Business Profile and your website. You add me as a manager from my own Google account. If we stop working together, I remove my access, and your profile, website and reviews stay yours.</p>
+        <h3>Your accounts</h3>
+        <p>You keep full ownership of your Google Business Profile and your website. You add me as a manager from my own Google account. I don't need your password. If we stop, I remove my access. Your profile and your website stay yours, and so do your reviews.</p>
       </div>
     </div>
   </section>
 
   <section id="privacy">
     <div class="wrap">
-      <h2>Privacy Policy</h2>
+      <h2>Privacy</h2>
       <div class="policy">
-        <p>If you email me, I collect only the contact details you send, like your name, email address and business name. I use them to reply to you and to deliver the services you hire me for.</p>
+        <p>Email me and I keep only your name, email address, and business name. I use that to reply, and to do the job.</p>
         <p>I never sell your data.</p>
       </div>
     </div>
@@ -514,50 +528,39 @@
 
   <section class="faq" id="faq">
     <div class="wrap">
-      <h2>Questions before you hire</h2>
-      <div class="section-intro">
-        <p>Straight answers from the prices and policies on this site.</p>
-      </div>
+      <h2>Ask before you pay</h2>
       <div class="faq-list">
         <details>
-          <summary>What does Motley Future charge?</summary>
-          <p>Motley Future prices the one-time Google Business Profile cleanup at 499 USD and monthly local SEO management at 997 USD per location. The 499 USD is credited in full toward month 1 if monthly service starts within 30 days. The cleanup is paid before work begins. Monthly management is billed at the start of each billing month through a Stripe invoice or payment link.</p>
+          <summary>What do you charge?</summary>
+          <p>The cleanup is 499 USD. Monthly local SEO is 997 USD per location. Start monthly within 30 days and the 499 USD is credited in full toward month 1. You pay the cleanup before I start, through Stripe.</p>
         </details>
         <details>
-          <summary>Is monthly service a long-term contract?</summary>
-          <p>Motley Future monthly plans are month-to-month, with no long-term contract. You can cancel anytime before the next billing date, and the cancellation takes effect at the end of the paid month.</p>
+          <summary>Is monthly a long contract?</summary>
+          <p>Monthly is month to month. There is no long-term contract. Cancel before the next billing date and you stop at the end of the paid month.</p>
         </details>
         <details>
-          <summary>What if the agreed fixes are not done in 7 days?</summary>
-          <p>Motley Future completes all agreed fixes within 7 days of getting access and payment. If they are not, the 499 USD one-time fee is refunded. For monthly clients, that month is free.</p>
+          <summary>What if you miss the 7 days?</summary>
+          <p>Agreed fixes are done within 7 days of access and payment. Miss that and the 499 USD fee is refunded. On a monthly plan, that month is free.</p>
         </details>
         <details>
-          <summary>Does Motley Future guarantee Google rankings?</summary>
-          <p>Motley Future guarantees the work and never guarantees Google rankings. Google decides those.</p>
+          <summary>Do you guarantee a ranking?</summary>
+          <p>I guarantee the work. I never guarantee Google rankings. Google decides those.</p>
         </details>
         <details>
-          <summary>Who owns my Google Business Profile and website?</summary>
-          <p>Motley Future clients keep full ownership of their Google Business Profile and their website. You add Richard Reichardt as a manager from his own Google account. If you stop working together, he removes his access, and your profile, website and reviews stay yours.</p>
+          <summary>Who owns my Google profile and my website?</summary>
+          <p>You keep full ownership of your Google Business Profile and your website. You add me as a manager from my own Google account. I don't need your password. If we stop, I remove my access.</p>
         </details>
         <details>
-          <summary>Do you take more than one client in the same trade and city?</summary>
-          <p>Motley Future takes one client per trade per city. If your trade is roofing and your city is Campbell, Motley Future works with one of you. If your trade is already taken in your city, Motley Future says so.</p>
+          <summary>Will you take my competitor in the same city?</summary>
+          <p>I take one client per trade per city. Roofing in Campbell means one roofer. If your trade is already taken, I say so.</p>
         </details>
         <details>
-          <summary>Can I get a free audit before I hire Motley Future?</summary>
-          <p>Motley Future sends a free 2-minute audit video when you email the company name and the Maps link to <a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a>.</p>
+          <summary>Can I see the listing before I pay?</summary>
+          <p>I'll send a free 2-minute audit video. Email the company name and the Maps link to <a href="mailto:motleyfuture@gmail.com">motleyfuture@gmail.com</a>.</p>
         </details>
         <details>
-          <summary>Where does Motley Future work?</summary>
-          <p>Motley Future serves home-service contractors in San Jose, CA and the Bay Area. That includes HVAC, roofing, plumbing, electrical, and other home-service trades in San Jose, Santa Clara, Sunnyvale, Campbell, Los Gatos, Redwood City, Fremont, Oakland, and Concord.</p>
-        </details>
-        <details>
-          <summary>Does Motley Future need my Google password?</summary>
-          <p>Motley Future does not need your Google password. You add Richard Reichardt as a manager from his own Google account.</p>
-        </details>
-        <details>
-          <summary>How does payment work?</summary>
-          <p>Motley Future bills through Stripe, by invoice or payment link. The one-time cleanup is due before work begins. Monthly management is due at the start of each billing month.</p>
+          <summary>Where do you work?</summary>
+          <p>I work with home-service contractors in San Jose and the Bay Area. HVAC, roofing, plumbing, electrical, and the other trades, in San Jose, Santa Clara, Sunnyvale, Campbell, Los Gatos, Redwood City, Fremont, Oakland, and Concord.</p>
         </details>
       </div>
     </div>
@@ -566,9 +569,9 @@
   <section class="soft" id="contact">
     <div class="wrap contact-grid">
       <div>
-        <h2>Contact</h2>
-        <p>Questions about your profile or pricing? Send me an email and I'll get back to you.</p>
-        <a class="btn" href="mailto:motleyfuture@gmail.com">Email motleyfuture@gmail.com</a>
+        <h2>Quick question</h2>
+        <p>Send the company name and the Maps link. Call if that's easier.</p>
+        <a class="btn" href="mailto:motleyfuture@gmail.com">Let's get you more calls</a>
       </div>
       <div>
         <p class="nap-label">Business details</p>
