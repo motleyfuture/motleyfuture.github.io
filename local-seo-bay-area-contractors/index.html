@@ -2,6 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ETJK381J4P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ETJK381J4P');
+  document.addEventListener('click', function (event) {
+    var el = event.target;
+    var link = el && el.closest ? el.closest('a') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var url = link.href || href;
+    var payload = { link_url: url, transport_type: 'beacon' };
+    if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
+    else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
+    else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Local SEO for Bay Area Contractors | Motley Future</title>
 <meta name="description" content="Local SEO for HVAC, roofing, plumbing, electrical, and home-service contractors in San Jose, Santa Clara, Sunnyvale, Campbell, Los Gatos, Redwood City, Fremont, Oakland, and Concord.">

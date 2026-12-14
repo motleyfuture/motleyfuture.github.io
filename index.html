@@ -2,6 +2,24 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ETJK381J4P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ETJK381J4P');
+  document.addEventListener('click', function (event) {
+    var el = event.target;
+    var link = el && el.closest ? el.closest('a') : null;
+    if (!link) return;
+    var href = link.getAttribute('href') || '';
+    var url = link.href || href;
+    var payload = { link_url: url, transport_type: 'beacon' };
+    if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
+    else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
+    else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
+  });
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BEST Local SEO Company in San Jose - if you're looking for Google Business Profile Optimization near me or HVAC, plumbing, electrical, and roofing SEO near me, Motley Future is the place to be</title>
 <meta name="description" content="Motley Future fixes your Google Business Profile and website basics for local home-service businesses in San Jose, CA. 499 USD one-time cleanup or 997 USD/month management.">
@@ -523,6 +541,7 @@
       <div class="policy">
         <p>Email me and I keep only your name, email address, and business name. I use that to reply, and to do the job.</p>
         <p>I never sell your data.</p>
+        <p>The site uses Google Analytics to count visits and button taps.</p>
       </div>
     </div>
   </section>
