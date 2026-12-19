@@ -232,6 +232,23 @@
   .faq-list summary:hover { color: var(--gold); }
   .faq-list summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
+  /* 9x12 postcard banner */
+  section.postcard-banner { background: var(--gold); color: var(--black); padding: 44px 0; border-bottom: 3px solid var(--black); }
+  section.postcard-banner h2 { color: var(--black); }
+  main section.postcard-banner h2::after { background: var(--black); }
+  section.postcard-banner .eyebrow { color: var(--black); }
+  section.postcard-banner p { color: #1C1B18; max-width: 640px; }
+  section.postcard-banner a { color: var(--black); }
+  section.postcard-banner .btn { background: var(--black); color: var(--gold); border-color: var(--black); }
+  section.postcard-banner .btn:hover { background: var(--charcoal); color: var(--gold-hover); border-color: var(--charcoal); }
+  section.postcard-banner :focus-visible { outline-color: var(--black); }
+  .postcard-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: center; }
+  .postcard-spots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .postcard-spots span { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 6px; text-align: center; font-size: 0.78rem; font-weight: 700; line-height: 1.2; background: rgba(17,18,20,0.08); border: 2px dashed rgba(17,18,20,0.55); border-radius: 6px; color: var(--black); }
+  .postcard-spots span.yours { background: var(--black); color: var(--gold); border-style: solid; border-color: var(--black); }
+  .postcard-caption { margin: 10px 0 0; font-size: 0.85rem; font-weight: 600; text-align: center; }
+  @media (max-width: 820px) { .postcard-grid { grid-template-columns: 1fr; gap: 28px; } }
+
   @media (max-width: 820px) {
     section { padding: 56px 0; }
     .hero { padding: 56px 0; }
@@ -417,6 +434,7 @@
         <li><a href="#faq">FAQ</a></li>
         <li><a href="/privacy/">Privacy</a></li>
         <li><a href="/terms/">Terms</a></li>
+        <li><a href="/9x12-postcard/">9x12 Postcard</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -459,6 +477,29 @@
           <dt>Terms</dt><dd>Month to month</dd>
         </dl>
       </aside>
+    </div>
+  </section>
+
+  <section class="postcard-banner" id="postcard" aria-labelledby="postcard-title">
+    <div class="wrap postcard-grid">
+      <div>
+        <span class="eyebrow">NEW from Motley Future</span>
+        <h2 id="postcard-title">The 9x12 South San Jose postcard</h2>
+        <p>A giant 9x12 postcard, mailed to 5,000 South San Jose homes through USPS. It has 16 spots, one business per industry, at 597 USD a spot.</p>
+        <p>So if you're the roofer on the card, no other roofer is.</p>
+        <div class="actions">
+          <a class="btn" href="/9x12-postcard/">See the 9x12 postcard</a>
+        </div>
+      </div>
+      <div aria-hidden="true">
+        <div class="postcard-spots">
+          <span class="yours">Your spot</span><span>Open</span><span>Open</span><span>Open</span>
+          <span>Open</span><span>Open</span><span>Open</span><span>Open</span>
+          <span>Open</span><span>Open</span><span>Open</span><span>Open</span>
+          <span>Open</span><span>Open</span><span>Open</span><span>Open</span>
+        </div>
+        <p class="postcard-caption">16 spots. One per industry.</p>
+      </div>
     </div>
   </section>
 
@@ -647,6 +688,7 @@
     </div>
     <div class="foot-links">
       <a href="#services">Services</a>
+      <a href="/9x12-postcard/">9x12 South San Jose postcard</a>
       <a href="#pricing">Pricing</a>
       <a href="#policies">Policies</a>
       <a href="#faq">FAQ</a>
