@@ -147,6 +147,7 @@
 
   /* Cards */
   .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
   .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
   .card {
     background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 28px;
@@ -180,6 +181,8 @@
   .price-card .btn { align-self: flex-start; margin-top: auto; }
   .price-card ul { margin-bottom: 22px; }
   .pricing-foot { margin-top: 24px; color: var(--muted); font-size: 0.98rem; }
+  .specialty-tier { margin-top: 24px; }
+  .menu-label { margin: 28px 0 16px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-deep); }
 
   /* Policies */
   .policy { max-width: 780px; }
@@ -243,7 +246,7 @@
   @media (max-width: 820px) {
     section { padding: 56px 0; }
     .hero { padding: 56px 0; }
-    .hero-grid, .grid-2, .contact-grid, .grid-4 { grid-template-columns: 1fr; gap: 32px; }
+    .hero-grid, .grid-2, .grid-3, .contact-grid, .grid-4 { grid-template-columns: 1fr; gap: 32px; }
     .bar { justify-content: center; }
     nav.main ul { justify-content: center; gap: 2px 18px; }
     header.site { position: static; }
@@ -268,7 +271,7 @@
       "name": "9x12 South San Jose postcard",
       "serviceType": "Direct mail postcard advertising",
       "url": "https://motleyfuture.com/9x12-postcard/",
-      "description": "One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS EDDM. 16 spots total, one business per industry. 597 USD per spot, paid through Stripe only once the card fills. A 997 USD per month bundle adds Google Business Profile and website management.",
+      "description": "One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS EDDM. 16 spots total, one business per industry. The Motley Future Menu starts at 597 USD per mailing, with monthly options at 797 USD, 1197 USD, and a 997 USD specialty plan without the postcard.",
       "provider": {
         "@type": "ProfessionalService",
         "name": "Motley Future",
@@ -297,21 +300,43 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "9x12 Postcard Spot",
+          "name": "Postcard Slot",
           "price": "597",
           "priceCurrency": "USD",
-          "description": "Exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS EDDM. Free custom ad preview first. Paid through Stripe once the card fills."
+          "description": "Exclusive industry spot on the giant 9x12 South San Jose postcard mailed to 5,000 homes via USPS EDDM. 16 spots total, one business per industry. Free custom ad preview first. Paid through Stripe once the card fills."
         },
         {
           "@type": "Offer",
-          "name": "Postcard plus Google Maps and Website Bundle",
+          "name": "Postcard Slot plus GBP Management",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "797",
+            "priceCurrency": "USD",
+            "unitText": "month"
+          },
+          "description": "Keeps the exclusive 9x12 postcard spot locked in every mailing, plus ongoing Google Business Profile management so people searching Google find and call you first."
+        },
+        {
+          "@type": "Offer",
+          "name": "Postcard Slot plus GBP plus On-Page SEO and Website Management",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1197",
+            "priceCurrency": "USD",
+            "unitText": "month"
+          },
+          "description": "The full Motley Future growth package: locked-in 9x12 postcard spot, ongoing Google Business Profile management, and full on-page SEO and website management. Saves about 397 USD per month versus buying the postcard and Local SEO separately."
+        },
+        {
+          "@type": "Offer",
+          "name": "GBP plus On-Page SEO and Website Management, no postcard",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
             "price": "997",
             "priceCurrency": "USD",
             "unitText": "month"
           },
-          "description": "The exclusive 9x12 postcard spot stays locked in every mailing, plus ongoing Google Business Profile and website management, billed at 997 USD per month."
+          "description": "Full Google Business Profile and on-page SEO and website management without the physical postcard slot. Matches the 997 USD per month Local SEO retainer on the homepage."
         }
       ]
     },
@@ -354,10 +379,10 @@
         },
         {
           "@type": "Question",
-          "name": "How does the 997 USD per month bundle work?",
+          "name": "How does The Motley Future Menu work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The 997 USD per month plan includes your exclusive 9x12 postcard spot, locked in every mailing, plus ongoing Motley Future Google Business Profile and website management so people searching Google can find and call you."
+            "text": "Tier 1 is the postcard slot at 597 USD per mailing. Tier 2 keeps that exclusive slot locked in every mailing and adds Google Business Profile management at 797 USD per month. Tier 3 is the full package at 1197 USD per month: the locked-in postcard slot, Google Business Profile management, and on-page SEO and website management. The specialty tier is 997 USD per month for Google Business Profile and website management with no postcard slot."
           }
         }
       ]
@@ -393,7 +418,7 @@
       <div>
         <span class="eyebrow">San Jose, CA</span>
         <h1>One spot on a giant 9x12 postcard, mailed to 5,000 South San Jose homes.</h1>
-        <p class="lead">The card has 16 spots total, one business per industry. A spot is 597 USD. You pay through Stripe only once the card fills.</p>
+        <p class="lead">The card has 16 spots total, one business per industry. A postcard slot is 597 USD per mailing. You pay through Stripe only once the card fills. Monthly plans can add Google Business Profile and website work.</p>
         <p>I send a free custom preview first. You see your logo, your phone or website, and your offer on the card before any money is due.</p>
         <div class="actions">
           <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">Get my free preview</a>
@@ -406,7 +431,7 @@
           <dt>Size</dt><dd>9x12 inches, 14pt UV gloss</dd>
           <dt>Reach</dt><dd>5,000 South San Jose homes via USPS EDDM</dd>
           <dt>Exclusivity</dt><dd>16 spots, one business per industry</dd>
-          <dt>Price</dt><dd>597 USD per spot (or 997 USD/month bundled with GBP + Website management)</dd>
+          <dt>Price</dt><dd>597 USD per mailing. Monthly menu: 797 USD with GBP, 1197 USD with GBP and website, or 997 USD for GBP and website with no postcard.</dd>
         </dl>
       </aside>
     </div>
@@ -490,29 +515,47 @@
 
   <section id="pricing">
     <div class="wrap">
-      <h2>Pricing</h2>
+      <h2>The Motley Future Menu</h2>
       <div class="section-intro">
-        <p>Two ways in. Take the postcard spot, or bundle it with Google Maps and website work. Prices are in USD.</p>
+        <p>Three steps up, plus a specialty plan if you want Google work without the postcard. Prices are in USD.</p>
       </div>
-      <div class="grid-2">
+      <p class="menu-label">The 3-tier ladder</p>
+      <div class="grid-3">
         <div class="card price-card">
-          <span class="tag">Per mailing</span>
-          <h3 style="margin-top:14px">9x12 Postcard Spot</h3>
+          <span class="tag">Tier 1</span>
+          <h3 style="margin-top:14px">Postcard Slot</h3>
           <div class="price">597 USD <small>/ mailing</small></div>
           <p class="price-note">Free custom ad preview first. Paid via Stripe once the card fills.</p>
-          <p>Exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS EDDM. Free custom ad preview first; paid via Stripe once the card fills.</p>
+          <p>Exclusive industry spot on the giant 9x12 South San Jose postcard mailed to 5,000 homes via USPS EDDM. 16 spots total, one business per industry.</p>
           <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">Get my free preview</a>
         </div>
         <div class="card price-card">
-          <span class="tag">Monthly</span>
-          <h3 style="margin-top:14px">Postcard + Google Maps &amp; Website Bundle</h3>
-          <div class="price">997 USD <small>/ month</small></div>
+          <span class="tag">Tier 2</span>
+          <h3 style="margin-top:14px">Postcard Slot + GBP Management</h3>
+          <div class="price">797 USD <small>/ month</small></div>
           <p class="price-note">Your exclusive postcard spot stays locked in every mailing.</p>
-          <p>Everything in the 9x12 postcard spot (your exclusive spot stays locked in every mailing) PLUS ongoing Motley Future Google Business Profile and Website management so people searching Google find and call you first, all in one monthly plan.</p>
-          <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20Postcard%20plus%20GBP%20and%20Website%20Bundle">Ask about the bundle</a>
+          <p>Keeps your exclusive 9x12 postcard spot locked in every mailing, plus ongoing Google Business Profile management so people searching Google find and call you first.</p>
+          <a class="btn" href="mailto:richard@motleyfuture.com?subject=Postcard%20Slot%20plus%20GBP%20Management">Ask about Tier 2</a>
+        </div>
+        <div class="card price-card">
+          <span class="tag">Tier 3</span>
+          <h3 style="margin-top:14px">Postcard Slot + GBP + On-Page SEO / Website Management</h3>
+          <div class="price">1,197 USD <small>/ month</small></div>
+          <p class="price-note">The full Motley Future growth package.</p>
+          <p>Your locked-in 9x12 postcard spot, ongoing Google Business Profile management, and full on-page SEO and website management. That saves about 397 USD a month versus buying the postcard and Local SEO separately.</p>
+          <a class="btn" href="mailto:richard@motleyfuture.com?subject=Postcard%20Slot%20plus%20GBP%20and%20Website%20Management">Ask about Tier 3</a>
         </div>
       </div>
-      <p class="pricing-foot">Postcard spots are paid through Stripe once the card fills. Want the free preview first? Email your logo, phone or website, and offer to <a href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">richard@motleyfuture.com</a>.</p>
+      <p class="menu-label">Specialty tier</p>
+      <div class="card price-card specialty-tier">
+        <span class="tag">No postcard</span>
+        <h3 style="margin-top:14px">GBP + On-Page SEO / Website Management</h3>
+        <div class="price">997 USD <small>/ month</small></div>
+        <p class="price-note">Full Google work, without the physical postcard slot.</p>
+        <p>For businesses that want full Google Business Profile and on-page SEO / website management without the physical postcard slot. This matches the 997 USD a month Local SEO retainer on the homepage.</p>
+        <a class="btn" href="mailto:richard@motleyfuture.com?subject=GBP%20and%20Website%20Management%20no%20postcard">Ask about the specialty tier</a>
+      </div>
+      <p class="pricing-foot">Postcard slots are paid through Stripe once the card fills. Want the free preview first? Email your logo, phone or website, and offer to <a href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">richard@motleyfuture.com</a>.</p>
     </div>
   </section>
 
@@ -537,8 +580,8 @@
           <p>EDDM is USPS Every Door Direct Mail. The printed 9x12 postcard is delivered to 5,000 South San Jose homes on selected carrier routes. You do not need a purchased mailing list.</p>
         </details>
         <details>
-          <summary>How does the 997 USD per month bundle work?</summary>
-          <p>The 997 USD per month plan includes your exclusive 9x12 postcard spot, locked in every mailing, plus ongoing Motley Future Google Business Profile and website management so people searching Google can find and call you.</p>
+          <summary>How does The Motley Future Menu work?</summary>
+          <p>Tier 1 is the postcard slot at 597 USD per mailing. Tier 2 keeps that exclusive slot locked in every mailing and adds Google Business Profile management at 797 USD per month. Tier 3 is the full package at 1,197 USD per month: the locked-in postcard slot, Google Business Profile management, and on-page SEO and website management. The specialty tier is 997 USD per month for Google Business Profile and website management with no postcard slot.</p>
         </details>
       </div>
     </div>
