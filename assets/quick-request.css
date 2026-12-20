@@ -1,0 +1,149 @@
+.site-menu-text {
+  margin-top: 8px;
+}
+
+.quick-request {
+  background: #FBFAF7;
+  color: #1C1B18;
+  border: 1px solid #CFC5AE;
+  border-radius: 14px;
+  padding: 22px 20px 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.quick-request h3 {
+  margin: 0 0 8px;
+  color: #1C1B18;
+  font-size: 1.2rem;
+}
+
+.quick-request-lead,
+.quick-request-help,
+.quick-request-status {
+  margin: 0 0 14px;
+  color: #5C584E;
+  font-size: 0.95rem;
+}
+
+.quick-request-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.quick-request label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 12px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: #1C1B18;
+}
+
+.quick-request input,
+.quick-request select,
+.quick-request textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid #CFC5AE;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: #1C1B18;
+  font: inherit;
+  font-weight: 500;
+}
+
+.quick-request textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.quick-request input:focus,
+.quick-request select:focus,
+.quick-request textarea:focus {
+  outline: 3px solid #F5B800;
+  outline-offset: 1px;
+  border-color: #F5B800;
+}
+
+.quick-request-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.quick-request-actions .btn,
+.quick-request-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: center;
+  line-height: 1.25;
+}
+
+.quick-request-sms {
+  background: #F5B800;
+  color: #111214;
+  border: 2px solid #F5B800;
+}
+
+.quick-request-sms:hover {
+  background: #FFC928;
+  border-color: #FFC928;
+}
+
+.quick-request-email,
+.quick-request-copy {
+  background: transparent;
+  color: #1C1B18;
+  border: 2px solid #1C1B18;
+}
+
+.quick-request-email:hover,
+.quick-request-copy:hover {
+  background: rgba(28, 27, 24, 0.06);
+}
+
+.quick-request-error {
+  margin: 0 0 12px;
+  color: #8A1C1C;
+  font-weight: 700;
+}
+
+.quick-request-status.is-ok {
+  color: #1C1B18;
+  font-weight: 700;
+}
+
+.contact-sms-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 12px 0 0;
+}
+
+.contact-sms-row a {
+  font-weight: 700;
+}
+
+@media (max-width: 720px) {
+  .quick-request-grid {
+    grid-template-columns: 1fr;
+  }
+  .quick-request-actions {
+    flex-direction: column;
+  }
+  .quick-request-actions .btn,
+  .quick-request-actions button {
+    width: 100%;
+  }
+}
