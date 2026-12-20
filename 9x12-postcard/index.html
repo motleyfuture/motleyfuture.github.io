@@ -154,10 +154,40 @@
   .mail-card figcaption { display: block; margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; font-weight: 700; }
   .mail-card img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--line); }
   .mail-card .photo-caption { margin: 10px 0 0; font-size: 0.9rem; color: var(--muted); text-align: center; }
+  .print-run-card {
+    max-width: 440px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: 0 10px 28px rgba(28, 27, 24, 0.06);
+  }
+  .print-run-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--light);
+    object-fit: contain;
+  }
+  .print-run-card figcaption {
+    margin: 12px 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    text-align: center;
+    line-height: 1.45;
+  }
   .sample-label {
     display: inline-block; margin: 0 0 14px; padding: 4px 10px; border-radius: 999px;
     border: 1px solid var(--line-strong); background: #FFFFFF; color: var(--muted);
     font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .sample-label.print-run-label {
+    display: block;
+    width: fit-content;
+    margin: 32px auto 14px;
   }
   .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
@@ -605,6 +635,11 @@
           <p class="photo-caption">Example 9x12 card from our print partner</p>
         </figure>
       </div>
+      <p class="sample-label print-run-label">Example print run</p>
+      <figure class="print-run-card">
+        <img src="/assets/9x12-eddm-print-run-example.webp" width="512" height="683" alt="Example of stacked 9x12 EDDM postcards bundled for USPS mailing" decoding="async">
+        <figcaption>Example of a 5,000-piece 9x12 EDDM print run bundled for USPS.</figcaption>
+      </figure>
     </div>
   </section>
 
