@@ -16,6 +16,7 @@
     var url = link.href || href;
     var payload = { link_url: url, transport_type: 'beacon' };
     if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
+    else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
     else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
     else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
     else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
@@ -377,6 +378,7 @@
     background: #1F2228;
     color: #F5B800;
   }
+    .site-menu-text { margin-top: 8px; }
   .site-menu-call {
     margin-top: 10px;
     justify-content: center;
@@ -439,6 +441,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/quick-request.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -469,7 +472,8 @@
         <a href="/#policies">Policies</a>
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
-        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">Call or text (408) 777-6145</a>
+        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a>
+        <a class="site-menu-call site-menu-text" href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a>
       </div>
     </nav>
   </div>
@@ -483,7 +487,7 @@
       <p class="lead">Ads that stop the scroll and give someone a reason to pick up the phone.</p>
       <div class="actions">
         <a class="btn" href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">Call or text (408) 777-6145</a>
-        <a class="btn outline-light" href="/#contact">Request a custom quote</a>
+        <a class="btn outline-light" href="#contact" data-request="Meta Ads Quote">Request a custom quote</a>
       </div>
       <p class="cta-note">Month to month, no minimum contract. You own the ad account. Ad spend is paid directly to Meta, on top of our fee.</p>
     </div>
@@ -519,7 +523,7 @@
       </div>
       <div class="actions">
         <a class="btn" href="tel:+14087776145">Call or text (408) 777-6145</a>
-        <a class="btn outline" href="/#contact">Request a custom quote</a>
+        <a class="btn outline" href="#contact" data-request="Meta Ads Quote">Request a custom quote</a>
       </div>
     </div>
   </section>
@@ -555,12 +559,44 @@
     <div class="wrap final-grid">
       <div>
         <h2 id="contact-title">Ready to talk?</h2>
-        <p>Call or text, or send a note. I will tell you straight whether this is a fit.</p>
-        <div class="actions">
-          <a class="btn" href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">Call or text (408) 777-6145</a>
-          <a class="btn outline-light" href="/#contact">Request a custom quote</a>
-        </div>
-        <p class="hero-call">Or email <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>.</p>
+        <p>Fill in the quick request, then text it, email it, or copy it. I will tell you straight whether this is a fit.</p>
+        <form class="quick-request" id="quick-request" data-default-intent="Meta Ads Quote">
+          <h3>Quick Request</h3>
+          <p class="quick-request-lead">This form stays on your device. Text, email, or copy the request so nothing gets dropped.</p>
+          <div class="quick-request-grid">
+            <label>Your Name
+              <input name="name" type="text" autocomplete="name" required>
+            </label>
+            <label>Business Name
+              <input name="business" type="text" autocomplete="organization" required>
+            </label>
+            <label>Phone or Email
+              <input name="contact" type="text" autocomplete="tel" required>
+            </label>
+            <label>What you want
+              <select name="intent" required>
+                <option value="Free 9x12 Postcard Preview">Free 9x12 Postcard Preview</option>
+                <option value="Free Google Business Profile Audit">Free Google Business Profile Audit</option>
+                <option value="Google Ads Quote">Google Ads Quote</option>
+                <option value="Meta Ads Quote">Meta Ads Quote</option>
+                <option value="SEO Quote">SEO Quote</option>
+                <option value="Local SEO Quote">Local SEO Quote</option>
+                <option value="AI SEO Quote">AI SEO Quote</option>
+              </select>
+            </label>
+          </div>
+          <label>Short note (optional)
+            <textarea name="note" rows="3" placeholder="What you want, your city, and anything else I should know"></textarea>
+          </label>
+          <p class="quick-request-error" hidden></p>
+          <div class="quick-request-actions">
+            <button type="submit" class="btn quick-request-sms">Text Richard This Request</button>
+            <button type="button" class="quick-request-email">Open in Email</button>
+            <button type="button" class="quick-request-copy">Copy Request to Clipboard</button>
+          </div>
+          <p class="quick-request-status" aria-live="polite"></p>
+        </form>
+        <p class="hero-call">Or call <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a> or text <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a>.</p>
       </div>
       <div>
         <p class="nap-label">Business details</p>
@@ -569,6 +605,7 @@
           Motley Future<br>
           San Jose, CA<br>
           Phone: <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a><br>
+          Text: <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a><br>
           Email: <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
         </address>
       </div>
@@ -581,7 +618,8 @@
     <div>
       <p><strong>Richard Reichardt</strong> · Motley Future</p>
       <p>San Jose, CA</p>
-      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a></p>
+      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a></p>
+      <p><a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a></p>
       <p><a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
     </div>
     <div class="foot-links">
@@ -645,5 +683,6 @@
 })();
 </script>
 
+<script src="/assets/quick-request.js" defer></script>
 </body>
 </html>

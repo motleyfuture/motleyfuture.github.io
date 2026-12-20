@@ -16,6 +16,7 @@
     var url = link.href || href;
     var payload = { link_url: url, transport_type: 'beacon' };
     if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
+    else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
     else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
     else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
     else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
@@ -25,7 +26,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>BEST Local SEO Company in San Jose - if you're looking for Google Business Profile Optimization near me or HVAC, plumbing, electrical, and roofing SEO near me, Motley Future is the place to be</title>
+<title>BEST Local SEO Company in San Jose for roofers, plumbers, remodelers, landscapers, electricians, dentists, HVAC, and other local businesses</title>
 <meta name="description" content="Motley Future helps San Jose businesses with Google Ads, Meta Ads, SEO, Local SEO, AI SEO, and a 9x12 postcard mailed to 5,000 South San Jose homes.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#111214">
@@ -38,12 +39,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:description" content="Motley Future helps San Jose businesses with Google Ads, Meta Ads, SEO, Local SEO, AI SEO, and a 9x12 postcard mailed to 5,000 South San Jose homes.">
 <meta name="twitter:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
-<meta property="og:title" content="BEST Local SEO Company in San Jose - if you're looking for Google Business Profile Optimization near me or HVAC, plumbing, electrical, and roofing SEO near me, Motley Future is the place to be">
+<meta property="og:title" content="BEST Local SEO Company in San Jose for roofers, plumbers, remodelers, landscapers, electricians, dentists, HVAC, and other local businesses">
 <meta property="og:url" content="https://motleyfuture.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Motley Future">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:title" content="BEST Local SEO Company in San Jose - if you're looking for Google Business Profile Optimization near me or HVAC, plumbing, electrical, and roofing SEO near me, Motley Future is the place to be">
+<meta name="twitter:title" content="BEST Local SEO Company in San Jose for roofers, plumbers, remodelers, landscapers, electricians, dentists, HVAC, and other local businesses">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -583,6 +584,7 @@
     background: #1F2228;
     color: #F5B800;
   }
+    .site-menu-text { margin-top: 8px; }
   .site-menu-call {
     margin-top: 10px;
     justify-content: center;
@@ -671,12 +673,6 @@
           "@type": "Service",
           "name": "Google Ads done for you",
           "url": "https://motleyfuture.com/services/google-ads/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "4000",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       },
       {
@@ -685,12 +681,6 @@
           "@type": "Service",
           "name": "Meta Ads done for you",
           "url": "https://motleyfuture.com/services/meta-ads/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "4000",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       },
       {
@@ -699,12 +689,6 @@
           "@type": "Service",
           "name": "SEO done for you",
           "url": "https://motleyfuture.com/services/seo/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "4000",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       },
       {
@@ -713,12 +697,6 @@
           "@type": "Service",
           "name": "Local SEO done for you",
           "url": "https://motleyfuture.com/services/local-seo/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "4000",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       },
       {
@@ -727,9 +705,7 @@
           "@type": "Service",
           "name": "One-Time Google Business Profile Cleanup",
           "url": "https://motleyfuture.com/services/local-seo/"
-        },
-        "price": "499",
-        "priceCurrency": "USD"
+        }
       },
       {
         "@type": "Offer",
@@ -737,12 +713,6 @@
           "@type": "Service",
           "name": "Standalone AI SEO",
           "url": "https://motleyfuture.com/services/ai-seo/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "1000",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       },
       {
@@ -751,12 +721,6 @@
           "@type": "Service",
           "name": "9x12 Postcard Ad",
           "url": "https://motleyfuture.com/9x12-postcard/"
-        },
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "price": "597",
-          "priceCurrency": "USD",
-          "unitText": "month"
         }
       }
     ]
@@ -779,7 +743,7 @@
       "name": "What do you charge?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Each service page lists current prices. Google Ads, Meta Ads, SEO, and Local SEO are done for you from 4000 USD a month. Standalone AI SEO is 1000 USD a month. Local SEO also has a 499 USD one-time Google Business Profile cleanup. The 9x12 postcard spot is 597 USD a month. Month to month, no minimum contract."
+        "text": "Pricing is month to month with no long contracts. Current prices live on each service page and on the 9x12 postcard page at https://motleyfuture.com/9x12-postcard/. Start from the services list at https://motleyfuture.com/#services."
       }
     },
     {
@@ -795,7 +759,7 @@
       "name": "What if you miss the 7 days?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Agreed fixes are done within 7 days of access and payment. Miss that and the 499 USD fee is refunded. On a monthly plan, that month is free."
+        "text": "Agreed fixes are done within 7 days of access and payment. Miss that and the cleanup fee is refunded. On a monthly plan, that month is free."
       }
     },
     {
@@ -835,11 +799,12 @@
       "name": "Where do you work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "I work with HVAC companies in the United States. I also take roofing, plumbing and electrical in San Jose and the Bay Area."
+        "text": "I work with local service businesses across San Jose, South San Jose, and the Bay Area, including roofers, plumbers, remodelers, landscapers, electricians, dentists, HVAC companies, and other home-service shops. I also work with HVAC and home-service companies nationwide."
       }
     }
   ]
 }</script>
+<link rel="stylesheet" href="/assets/quick-request.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -870,7 +835,8 @@
         <a href="/#policies">Policies</a>
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
-        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">Call or text (408) 777-6145</a>
+        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a>
+        <a class="site-menu-call site-menu-text" href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a>
       </div>
     </nav>
   </div>
@@ -887,14 +853,14 @@
         <div class="doors">
           <div class="door">
             <a class="btn" href="#postcard">See the 9x12 postcard</a>
-            <p class="cta-note">One business per industry. $597 a spot.</p>
+            <p class="cta-note">One business per industry. 16 spots total.</p>
           </div>
           <div class="door">
-            <a class="btn outline-light" href="mailto:richard@motleyfuture.com?subject=Free%20Google%20Business%20Profile%20Audit">Get a Free Google Business Profile Audit</a>
+            <a class="btn outline-light" href="#contact" data-request="Free Google Business Profile Audit">Get a Free Google Business Profile Audit</a>
             <p class="cta-note">Send your company name and Maps link. No SEO know-how needed.</p>
           </div>
         </div>
-        <p class="hero-call">Or call or text <a href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">(408) 777-6145</a>.</p>
+        <p class="hero-call">Or call <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a> or text <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a>.</p>
       </div>
       <aside class="hero-card">
         <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard from our print partner">
@@ -935,7 +901,7 @@
     <div class="wrap">
       <span class="eyebrow">The 9x12 postcard</span>
       <h2 id="postcard-title">One giant postcard. 16 spots. One business per industry.</h2>
-      <p class="section-intro">A shared card mailed to 5,000 South San Jose homes. If you are the roofer on the card, no other roofer is. Mailing a giant 9x12 card alone costs thousands. A spot on our shared card is $597, about 12 cents a home.</p>
+      <p class="section-intro">A shared card mailed to 5,000 South San Jose homes. If you are the roofer on the card, no other roofer is. Mailing a giant 9x12 card alone costs thousands. A spot on our shared card is a fraction of solo USPS postage. See open spots and pricing on the <a class="text-link" href="/9x12-postcard/">9x12 postcard page</a>.</p>
       <p class="sample-label">Example 9x12 card from our print partner</p>
       <div class="postcard-pair">
         <figure class="mail-card">
@@ -958,8 +924,8 @@
         </div>
         <div class="cost-box shared">
           <p class="cost-kicker">Your spot on the shared card</p>
-          <p class="cost-figure">$597</p>
-          <p>A spot on our shared card is $597, about 12 cents a home.</p>
+          <p class="cost-figure">A fraction</p>
+          <p>A shared spot is a fraction of solo USPS postage. Open spots and pricing are on the <a class="text-link" href="/9x12-postcard/">9x12 postcard page</a>.</p>
         </div>
       </div>
       <ul class="plain-list">
@@ -968,7 +934,7 @@
         <li>You see a free preview of your spot before any money is due.</li>
       </ul>
       <div class="actions">
-        <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">Get my free preview</a>
+        <a class="btn" href="#contact" data-request="Free 9x12 Postcard Preview">Get my free preview</a>
         <a class="btn outline" href="/9x12-postcard/">Full postcard details</a>
       </div>
       <p class="cta-note">Send your logo, phone or website, and offer. I send back a preview of your spot.</p>
@@ -979,14 +945,14 @@
     <div class="wrap">
       <div class="google-copy">
         <span class="eyebrow">Google</span>
-        <h2 id="google-title">When a customer's AC dies, they open Google Maps.</h2>
+        <h2 id="google-title">When a local customer needs help fast, they open Google Maps.</h2>
         <ul class="plain-list">
           <li>The shops in the top three get roughly 70% of those calls.</li>
           <li>I rebuild your Google profile around the jobs you want most, so Google recommends you more to people searching for your service.</li>
           <li>Before I start, I write down how many calls your profile gets. Every month after, you see the numbers.</li>
         </ul>
-        <p>I also take roofing, plumbing and electrical in San Jose and the Bay Area. <a class="text-link" href="/local-seo-bay-area-contractors/">Local SEO for Bay Area contractors</a>. <a class="text-link" href="/hvac-seo-san-jose/">HVAC SEO in San Jose</a>. <a class="text-link" href="/google-business-profile-optimization-san-jose/">Google Business Profile optimization</a>.</p>
-        <a class="btn" href="mailto:richard@motleyfuture.com?subject=Free%20Google%20Business%20Profile%20Audit">Get a Free Google Business Profile Audit</a>
+        <p>I work with local service businesses in San Jose, South San Jose, and the Bay Area, including roofers, plumbers, remodelers, landscapers, electricians, dentists, and HVAC companies. <a class="text-link" href="/local-seo-bay-area-contractors/">Local SEO for Bay Area contractors</a>. <a class="text-link" href="/hvac-seo-san-jose/">HVAC SEO in San Jose</a>. <a class="text-link" href="/google-business-profile-optimization-san-jose/">Google Business Profile optimization</a>.</p>
+        <a class="btn" href="#contact" data-request="Free Google Business Profile Audit">Get a Free Google Business Profile Audit</a>
         <p class="cta-note">One client per trade per city. Send the company name and Maps link. I send a 2-minute video back.</p>
       </div>
     </div>
@@ -1030,7 +996,7 @@
         <h3>When you pay</h3>
         <p>The cleanup is due before I start. Monthly is due at the start of each month. You pay through Stripe, by invoice or payment link. Postcard spots are paid through Stripe once the card fills.</p>
         <h3>The 7 days</h3>
-        <p>All agreed fixes are done within 7 days of access and payment. If they are not, I refund the $499. On monthly, that month is free.</p>
+        <p>All agreed fixes are done within 7 days of access and payment. If they are not, I refund the cleanup fee. On monthly, that month is free.</p>
         <p>I guarantee the work. I never guarantee Google rankings. Google decides those.</p>
         <h3>Canceling</h3>
         <p>Month to month. Cancel before the next billing date and you stop at the end of the paid month.</p>
@@ -1058,7 +1024,7 @@
         </details>
         <details>
           <summary>What do you charge?</summary>
-          <p>Each service page lists current prices. Google Ads, Meta Ads, SEO, and Local SEO are done for you from $4,000 a month. Standalone AI SEO is $1,000 a month. Local SEO also has a $499 one-time Google Business Profile cleanup. The 9x12 postcard spot is $597 a month. Month to month, no minimum contract.</p>
+          <p>Pricing is month to month with no long contracts. Current prices live on each service page and on the <a href="/9x12-postcard/">9x12 postcard page</a>. Start from the <a href="#what-we-do">services list</a> or the <a href="#services">Google section</a>.</p>
         </details>
         <details>
           <summary>Is monthly a long contract?</summary>
@@ -1066,7 +1032,7 @@
         </details>
         <details>
           <summary>What if you miss the 7 days?</summary>
-          <p>Agreed fixes are done within 7 days of access and payment. Miss that and the 499 USD fee is refunded. On a monthly plan, that month is free.</p>
+          <p>Agreed fixes are done within 7 days of access and payment. Miss that and the cleanup fee is refunded. On a monthly plan, that month is free.</p>
         </details>
         <details>
           <summary>Do you guarantee a ranking?</summary>
@@ -1082,11 +1048,11 @@
         </details>
         <details>
           <summary>Can I see the listing before I pay?</summary>
-          <p>I'll send a free 2-minute Google Business Profile Audit video. Email the company name and the Maps link to <a href="mailto:richard@motleyfuture.com?subject=Free%20Google%20Business%20Profile%20Audit">richard@motleyfuture.com</a>.</p>
+          <p>I'll send a free 2-minute Google Business Profile Audit video. Use the <a href="#contact" data-request="Free Google Business Profile Audit">quick request form</a>, or email the company name and the Maps link to <a href="mailto:richard@motleyfuture.com?subject=Free%20Google%20Business%20Profile%20Audit">richard@motleyfuture.com</a>.</p>
         </details>
         <details>
           <summary>Where do you work?</summary>
-          <p>I work with HVAC companies in the United States. I also take roofing, plumbing and electrical in San Jose and the Bay Area. The 9x12 postcard goes to 5,000 South San Jose homes.</p>
+          <p>I work with local service businesses across San Jose, South San Jose, and the Bay Area, including roofers, plumbers, remodelers, landscapers, electricians, dentists, HVAC companies, and other home-service shops. I also work with HVAC and home-service companies nationwide. The 9x12 postcard goes to 5,000 South San Jose homes.</p>
         </details>
       </div>
     </div>
@@ -1111,18 +1077,44 @@
     <div class="wrap final-grid">
       <div>
         <h2 id="contact-title">So, let's get you more calls.</h2>
-        <p>Pick the door that fits. I will show you the work before you pay.</p>
-        <div class="doors">
-          <div class="door">
-            <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">Get my free preview</a>
-            <p class="cta-note">Send your logo, phone or website, and offer.</p>
+        <p>Fill in the quick request, then text it, email it, or copy it. I will show you the work before you pay.</p>
+        <form class="quick-request" id="quick-request" data-default-intent="Free 9x12 Postcard Preview">
+          <h3>Quick Request</h3>
+          <p class="quick-request-lead">This form stays on your device. Text, email, or copy the request so nothing gets dropped.</p>
+          <div class="quick-request-grid">
+            <label>Your Name
+              <input name="name" type="text" autocomplete="name" required>
+            </label>
+            <label>Business Name
+              <input name="business" type="text" autocomplete="organization" required>
+            </label>
+            <label>Phone or Email
+              <input name="contact" type="text" autocomplete="tel" required>
+            </label>
+            <label>What you want
+              <select name="intent" required>
+                <option value="Free 9x12 Postcard Preview">Free 9x12 Postcard Preview</option>
+                <option value="Free Google Business Profile Audit">Free Google Business Profile Audit</option>
+                <option value="Google Ads Quote">Google Ads Quote</option>
+                <option value="Meta Ads Quote">Meta Ads Quote</option>
+                <option value="SEO Quote">SEO Quote</option>
+                <option value="Local SEO Quote">Local SEO Quote</option>
+                <option value="AI SEO Quote">AI SEO Quote</option>
+              </select>
+            </label>
           </div>
-          <div class="door">
-            <a class="btn outline-light" href="mailto:richard@motleyfuture.com?subject=Free%20Google%20Business%20Profile%20Audit">Get a Free Google Business Profile Audit</a>
-            <p class="cta-note">Send your company name and Maps link.</p>
+          <label>Short note (optional)
+            <textarea name="note" rows="3" placeholder="Logo, Maps link, offer, or anything else I should know"></textarea>
+          </label>
+          <p class="quick-request-error" hidden></p>
+          <div class="quick-request-actions">
+            <button type="submit" class="btn quick-request-sms">Text Richard This Request</button>
+            <button type="button" class="quick-request-email">Open in Email</button>
+            <button type="button" class="quick-request-copy">Copy Request to Clipboard</button>
           </div>
-        </div>
-        <p class="hero-call" style="margin-top:22px">Or call or text <a href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">(408) 777-6145</a>.</p>
+          <p class="quick-request-status" aria-live="polite"></p>
+        </form>
+        <p class="hero-call" style="margin-top:22px">Or call <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a> or text <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a>.</p>
       </div>
       <div>
         <p class="nap-label">Business details</p>
@@ -1131,6 +1123,7 @@
           Motley Future<br>
           San Jose, CA<br>
           Phone: <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a><br>
+          Text: <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a><br>
           Email: <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
         </address>
       </div>
@@ -1147,7 +1140,8 @@
     <div>
       <p><strong>Richard Reichardt</strong> · Motley Future</p>
       <p>San Jose, CA</p>
-      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a></p>
+      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a></p>
+      <p><a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a></p>
       <p><a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
     </div>
     <div class="foot-links">
@@ -1216,6 +1210,7 @@
   });
 })();
 </script>
+<script src="/assets/quick-request.js" defer></script>
 
 </body>
 </html>

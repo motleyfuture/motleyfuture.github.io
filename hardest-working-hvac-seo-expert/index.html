@@ -16,6 +16,7 @@
     var url = link.href || href;
     var payload = { link_url: url, transport_type: 'beacon' };
     if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
+    else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
     else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
     else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
     else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
@@ -318,6 +319,7 @@
     background: #1F2228;
     color: #F5B800;
   }
+    .site-menu-text { margin-top: 8px; }
   .site-menu-call {
     margin-top: 10px;
     justify-content: center;
@@ -476,6 +478,7 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/quick-request.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -505,7 +508,8 @@
         <a href="/#policies">Policies</a>
         <a href="/#faq">FAQ</a>
         <a href="/#contact">Contact</a>
-        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call or text Motley Future at (408) 777-6145">Call or text (408) 777-6145</a>
+        <a class="site-menu-call" href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a>
+        <a class="site-menu-call site-menu-text" href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a>
       </div>
     </nav>
   </div>
@@ -638,6 +642,7 @@
           Based in San Jose, CA<br>
           HVAC companies in the United States<br>
           Phone: <a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a><br>
+          Text: <a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">(408) 777-6145</a><br>
           Email: <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
         </address>
       </div>
@@ -650,7 +655,8 @@
     <div>
       <p><strong>Motley Future</strong>, San Jose, CA</p>
       <p>HVAC companies in the United States</p>
-      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">(408) 777-6145</a></p>
+      <p><a href="tel:+14087776145" aria-label="Call Motley Future at (408) 777-6145">Call (408) 777-6145</a></p>
+      <p><a href="sms:+14087776145" aria-label="Text Motley Future at (408) 777-6145">Text (408) 777-6145</a></p>
       <p><a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
     </div>
     <div class="foot-links">
