@@ -326,8 +326,38 @@
   .step h3 { margin-bottom: 8px; }
   .step p { margin: 0; font-size: 0.98rem; }
 
-  .who-grid { display: grid; grid-template-columns: 180px 1fr; gap: 28px; align-items: center; max-width: 760px; }
-  .who-grid img { width: 180px; height: 180px; object-fit: cover; border-radius: 14px; }
+  section.founder {
+    background: var(--light);
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+  .founder-intro { text-align: center; margin: 0 auto 40px; }
+  .founder-pill {
+    display: inline-flex; align-items: center; justify-content: center;
+    margin: 0 0 18px; padding: 7px 16px; min-height: 34px;
+    border-radius: 999px; background: var(--white); border: 1px solid var(--line);
+    color: var(--ink); font-size: 0.92rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2;
+  }
+  section.founder h2 {
+    margin: 0; color: var(--ink); font-weight: 800;
+    font-size: clamp(2.7rem, 7vw, 4.35rem); letter-spacing: -0.045em; line-height: 0.98;
+  }
+  .founder-card { max-width: 440px; margin: 0 auto; }
+  .founder-frame {
+    background: var(--white); padding: 10px; border-radius: 20px;
+    border: 1px solid rgba(28, 27, 24, 0.06);
+    box-shadow: 0 18px 40px rgba(28, 27, 24, 0.08);
+  }
+  .founder-frame img {
+    width: 100%; height: auto; aspect-ratio: 3 / 4;
+    object-fit: cover; object-position: center top; border-radius: 12px;
+  }
+  .founder-meta { margin-top: 18px; text-align: left; }
+  .founder-name {
+    margin: 0; color: var(--ink); font-size: 1.22rem; font-weight: 700;
+    letter-spacing: -0.02em; line-height: 1.25;
+  }
+  .founder-role { margin: 4px 0 0; color: var(--muted); font-size: 1rem; font-weight: 500; }
   .policy { max-width: 760px; }
   .policy h3 { margin-top: 26px; }
   .policy h3:first-of-type { margin-top: 0; }
@@ -390,13 +420,14 @@
     section { padding: 64px 0; }
     .hero { padding: 36px 0 40px; }
     .hero h1 { font-size: 2.75rem; line-height: 0.98; }
-    .doors, .cost-row, .entry-strip, .who-grid { grid-template-columns: 1fr; }
+    .doors, .cost-row, .entry-strip { grid-template-columns: 1fr; }
     .hero .doors { grid-template-columns: 1fr; }
     .hero-grid { grid-template-columns: 1fr; }
     .bar { justify-content: center; }
     nav.main ul { justify-content: center; gap: 2px 16px; }
     header.site { position: static; }
-    .who-grid img { width: 140px; height: 140px; }
+    section.founder { padding-top: 72px; padding-bottom: 72px; }
+    .founder-intro { margin-bottom: 32px; }
   }
   .what-we-do { background: var(--white); padding-top: 96px; padding-bottom: 96px; }
   .what-we-do h2 {
@@ -466,6 +497,10 @@
     .what-we-do h2 { margin-bottom: 28px; }
     .what-grid { grid-template-columns: 1fr; gap: 14px; }
     .what-card { min-height: 0; padding: 24px 22px; }
+    section.founder { padding-top: 64px; padding-bottom: 64px; }
+    section.founder h2 { font-size: clamp(2.55rem, 12vw, 3.35rem); }
+    .founder-frame { padding: 8px; border-radius: 18px; }
+    .founder-frame img { border-radius: 12px; }
   }
 
   /* Site-wide hamburger header */
@@ -1056,16 +1091,21 @@
     </div>
   </section>
 
-  <section class="white" id="proof" aria-labelledby="who-title">
+  <section class="founder" id="proof" aria-labelledby="who-title">
     <div class="wrap">
-      <span class="eyebrow">Who you are hiring</span>
-      <h2 id="who-title">I do the work myself.</h2>
-      <div class="who-grid">
-        <img src="/hardest-working-seo-expert-san-jose/richard-reichardt-480.webp" width="180" height="180" alt="Richard Reichardt">
-        <div>
-          <p>I am Richard. I run Motley Future from San Jose, and I do the work myself.</p>
-        </div>
+      <div class="founder-intro">
+        <p class="founder-pill">Founder</p>
+        <h2 id="who-title">Meet the founder</h2>
       </div>
+      <figure class="founder-card">
+        <div class="founder-frame">
+          <img src="/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg" width="900" height="1200" alt="Richard Reichardt" decoding="async">
+        </div>
+        <figcaption class="founder-meta">
+          <p class="founder-name">Richard Reichardt</p>
+          <p class="founder-role">Founder</p>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
