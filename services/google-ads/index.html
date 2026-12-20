@@ -157,6 +157,7 @@
   .plain-list li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--charcoal); }
 
   .plan-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 8px 0 24px; }
+  .plan-grid:has(> :only-child) { grid-template-columns: minmax(0, 520px); }
   .plan-card {
     background: var(--white); border: 1px solid var(--line-strong); border-radius: 18px; padding: 24px 22px;
   }
@@ -502,15 +503,10 @@
   <section class="soft" id="pricing">
     <div class="wrap">
       <div class="copy">
-        <h2>Two ways to work with us</h2>
+        <h2>Done for you</h2>
         <p>Month to month, no minimum contract. The account stays in your name.</p>
       </div>
       <div class="plan-grid">
-        <article class="plan-card">
-          <h3>Coaching</h3>
-          <p class="price">from $2,000 <small>a month</small></p>
-          <p>You run your own ads, and I teach you how to do it properly. I look at the account with you, show you what to fix and why, and check your work. You keep the skills.</p>
-        </article>
         <article class="plan-card">
           <h3>Done for you</h3>
           <p class="price">from $4,000 <small>a month</small></p>
