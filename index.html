@@ -398,6 +398,60 @@
     header.site { position: static; }
     .who-grid img { width: 140px; height: 140px; }
   }
+  .what-we-do { background: var(--white); padding-top: 96px; padding-bottom: 96px; }
+  .what-we-do h2 {
+    text-align: center;
+    font-weight: 750;
+    margin: 0 0 40px;
+  }
+  .what-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 980px;
+    margin: 0 auto;
+  }
+  .what-card {
+    grid-column: span 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 148px;
+    padding: 28px 26px;
+    background: #F5F2EC;
+    border: 1px solid #E4DCCB;
+    border-radius: 18px;
+    text-decoration: none;
+    color: var(--ink);
+    box-shadow: 0 8px 20px rgba(28, 27, 24, 0.04);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+  }
+  .what-card:nth-child(4) { grid-column: 2 / span 2; }
+  .what-card:nth-child(5) { grid-column: 4 / span 2; }
+  .what-card:hover {
+    transform: translateY(-4px);
+    background: #FFFFFF;
+    border-color: var(--line-strong);
+    box-shadow: 0 16px 32px rgba(28, 27, 24, 0.1);
+    color: var(--ink);
+  }
+  .what-card strong {
+    font-size: 1.28rem;
+    font-weight: 750;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+  .what-card span {
+    color: var(--muted);
+    font-weight: 650;
+  }
+
+  @media (max-width: 820px) {
+    .what-we-do { padding-top: 72px; padding-bottom: 72px; }
+    .what-grid { grid-template-columns: 1fr 1fr; }
+    .what-card, .what-card:nth-child(4), .what-card:nth-child(5) { grid-column: auto; }
+  }
   @media (max-width: 560px) {
     body { font-size: 16px; }
     .wrap { padding: 0 18px; }
@@ -408,6 +462,10 @@
     .hero h1 { font-size: 2.75rem; line-height: 0.98; }
     .hero .eyebrow { font-size: 0.75rem; letter-spacing: 0.12em; }
     .menu-card .btn { white-space: normal; }
+    .what-we-do { padding-top: 64px; padding-bottom: 64px; }
+    .what-we-do h2 { margin-bottom: 28px; }
+    .what-grid { grid-template-columns: 1fr; gap: 14px; }
+    .what-card { min-height: 0; padding: 24px 22px; }
   }
 </style>
 <script type="application/ld+json">
@@ -608,6 +666,34 @@
         <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard from our print partner">
         <p>Example 9x12 card from our print partner</p>
       </aside>
+    </div>
+  </section>
+
+  <section class="what-we-do white" id="what-we-do" aria-labelledby="what-we-do-title">
+    <div class="wrap">
+      <h2 id="what-we-do-title">What we do</h2>
+      <div class="what-grid">
+        <a class="what-card" href="/services/google-ads/">
+          <strong>Google Ads</strong>
+          <span>Learn more →</span>
+        </a>
+        <a class="what-card" href="/services/meta-ads/">
+          <strong>Meta Ads</strong>
+          <span>Learn more →</span>
+        </a>
+        <a class="what-card" href="/services/seo/">
+          <strong>SEO</strong>
+          <span>Learn more →</span>
+        </a>
+        <a class="what-card" href="/services/local-seo/">
+          <strong>Local SEO</strong>
+          <span>Learn more →</span>
+        </a>
+        <a class="what-card" href="/services/ai-seo/">
+          <strong>AI SEO</strong>
+          <span>Learn more →</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -885,6 +971,11 @@
     </div>
     <div class="foot-links">
       <a href="#services">Services</a>
+      <a href="/services/google-ads/">Google Ads</a>
+      <a href="/services/meta-ads/">Meta Ads</a>
+      <a href="/services/seo/">SEO</a>
+      <a href="/services/local-seo/">Local SEO</a>
+      <a href="/services/ai-seo/">AI SEO</a>
       <a href="/9x12-postcard/">9x12 South San Jose postcard</a>
       <a href="#pricing">Pricing</a>
       <a href="#policies">Policies</a>
