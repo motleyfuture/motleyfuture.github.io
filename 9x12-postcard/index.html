@@ -190,7 +190,12 @@
   .price { font-size: clamp(2.2rem, 2.6vw, 2.7rem); font-weight: 800; color: var(--ink); line-height: 1; margin: 6px 0 4px; letter-spacing: -0.03em; }
   .price small { font-size: 0.95rem; font-weight: 700; color: var(--muted); }
   .price-note { color: var(--muted); font-size: 0.98rem; margin-bottom: 18px; }
-  .tag { display: inline-block; align-self: flex-start; background: var(--badge-bg); color: var(--badge-ink); font-size: 0.82rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; }
+  .tag {
+    display: inline-flex; align-items: center; align-self: flex-start;
+    background: var(--charcoal); color: var(--gold); font-size: 0.62rem; font-weight: 700;
+    letter-spacing: 0.02em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px;
+    margin-bottom: 10px; min-height: 28px; line-height: 1.2; max-width: 100%; white-space: nowrap;
+  }
   .price-card { padding: 22px 16px; }
   .price-card .btn { align-self: stretch; margin-top: auto; text-align: center; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
   .price-card h3 { min-height: 4.6em; }
@@ -263,6 +268,7 @@
     .hero { padding: 56px 0; }
     .hero-grid, .grid-2, .grid-3, .contact-grid, .grid-4, .postcard-pair { grid-template-columns: 1fr; gap: 32px; }
     .price-card h3 { min-height: 0; }
+    .tag { min-height: 0; white-space: normal; }
     .bar { justify-content: center; }
     nav.main ul { justify-content: center; gap: 2px 18px; }
     header.site { position: static; }
@@ -558,6 +564,7 @@
       </div>
       <div class="grid-4">
         <div class="card price-card">
+          <span class="tag">Build My Physical Presence</span>
           <h3>9x12 Postcard Ad (Monthly)</h3>
           <div class="price">$597 <small>/ month</small></div>
           <p class="price-note">Exclusive industry spot on the giant 9x12 South San Jose postcard.</p>
@@ -565,6 +572,7 @@
           <a class="btn" href="https://buy.stripe.com/fZucN79ggbl5a15dAaaVa03" target="_blank" rel="noopener noreferrer">Start for $597/mo<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
         <div class="card price-card">
+          <span class="tag">Build My GBP + Physical Presence</span>
           <h3>Postcard Ad + GBP Management (Monthly)</h3>
           <div class="price">$797 <small>/ month</small></div>
           <p class="price-note">Your exclusive postcard spot stays locked in every mailing.</p>
@@ -572,6 +580,7 @@
           <a class="btn" href="https://buy.stripe.com/bJedRb1NOgFp6OTfIiaVa05" target="_blank" rel="noopener noreferrer">Start for $797/mo<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
         <div class="card price-card">
+          <span class="tag">Build My Online Presence</span>
           <h3>GBP + Website SEO Management (Monthly)</h3>
           <div class="price">$997 <small>/ month</small></div>
           <p class="price-note">Full Google work, without the physical postcard slot.</p>
@@ -579,8 +588,8 @@
           <a class="btn" href="https://buy.stripe.com/bJe5kF2RSdtd1uz9jUaVa06" target="_blank" rel="noopener noreferrer">Start for $997/mo<span class="visually-hidden"> (opens in a new tab)</span></a>
         </div>
         <div class="card price-card">
-          <span class="tag">Most complete</span>
-          <h3 style="margin-top:14px">Postcard + GBP + Website SEO Management (Monthly)</h3>
+          <span class="tag">Make Me A Household Name</span>
+          <h3>Postcard + GBP + Website SEO Management (Monthly)</h3>
           <div class="price">$1,197 <small>/ month</small></div>
           <p class="price-note">The full Motley Future growth package.</p>
           <p>Locked-in 9x12 postcard spot, Google Business Profile management, and on-page SEO and website management.</p>
