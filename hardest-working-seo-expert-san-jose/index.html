@@ -18,7 +18,6 @@
     if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
     else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
     else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
-    else if (url.indexOf('buy.stripe.com') !== -1) gtag('event', 'click_pay', payload);
     else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
   });
 </script>
