@@ -157,7 +157,7 @@
           if (button) button.textContent = "Copy Request to Clipboard";
         }, 2200);
       }).catch(function () {
-        showStatus(form, "Copy failed. Select the note and copy it yourself, then email " + EMAIL + ".", false);
+        showStatus(form, "Copy failed. Use Email Richard This Request instead.", false);
       });
     }
   });
