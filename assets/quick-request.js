@@ -1,6 +1,4 @@
 (function () {
-  var PHONE = "+14087776145";
-  var PHONE_DISPLAY = "(408) 777-6145";
   var EMAIL = "richard@motleyfuture.com";
 
   function track(name, url) {
@@ -61,7 +59,6 @@
     ];
     if (note) lines.push("Note: " + note);
     lines.push("");
-    lines.push("Text: " + PHONE_DISPLAY);
     lines.push("Email: " + EMAIL);
     return {
       name: name,
@@ -80,10 +77,6 @@
     if (!data.contact) return "Please enter a phone number or email.";
     if (!data.intent) return "Please choose what you want.";
     return "";
-  }
-
-  function smsUrl(body) {
-    return "sms:" + PHONE + "?&body=" + encodeURIComponent(body);
   }
 
   function mailUrl(subject, body) {
@@ -129,6 +122,12 @@
     return { form: form, data: buildMessage(form), action: action };
   }
 
+  function openEmail(ready) {
+    var mailHref = mailUrl(ready.data.intent + " from " + ready.data.business, ready.data.text);
+    track("click_email", mailHref);
+    window.location.href = mailHref;
+  }
+
   document.addEventListener("click", function (event) {
     var trigger = event.target && event.target.closest ? event.target.closest("[data-request]") : null;
     if (trigger) {
@@ -138,23 +137,11 @@
     var form = formEl();
     if (!form) return;
 
-    if (event.target.closest && event.target.closest(".quick-request-sms")) {
-      event.preventDefault();
-      var smsReady = readyForm("sms");
-      if (!smsReady) return;
-      var smsHref = smsUrl(smsReady.data.text);
-      track("click_sms", smsHref);
-      window.location.href = smsHref;
-      return;
-    }
-
     if (event.target.closest && event.target.closest(".quick-request-email")) {
       event.preventDefault();
       var mailReady = readyForm("email");
       if (!mailReady) return;
-      var mailHref = mailUrl(mailReady.data.intent + " from " + mailReady.data.business, mailReady.data.text);
-      track("click_email", mailHref);
-      window.location.href = mailHref;
+      openEmail(mailReady);
       return;
     }
 
@@ -165,12 +152,12 @@
       var button = form.querySelector(".quick-request-copy");
       copyText(copyReady.data.text).then(function () {
         if (button) button.textContent = "Copied!";
-        showStatus(form, "Copied! Paste it into a text or email to " + PHONE_DISPLAY + " or " + EMAIL + ".", true);
+        showStatus(form, "Copied! Paste it into an email to " + EMAIL + ".", true);
         window.setTimeout(function () {
           if (button) button.textContent = "Copy Request to Clipboard";
         }, 2200);
       }).catch(function () {
-        showStatus(form, "Copy failed. Select the note and copy it yourself, then text " + PHONE_DISPLAY + ".", false);
+        showStatus(form, "Copy failed. Select the note and copy it yourself, then email " + EMAIL + ".", false);
       });
     }
   });
@@ -181,11 +168,9 @@
     if (defaultIntent) setIntent(defaultIntent);
     form.addEventListener("submit", function (event) {
       event.preventDefault();
-      var smsReady = readyForm("sms");
-      if (!smsReady) return;
-      var smsHref = smsUrl(smsReady.data.text);
-      track("click_sms", smsHref);
-      window.location.href = smsHref;
+      var mailReady = readyForm("email");
+      if (!mailReady) return;
+      openEmail(mailReady);
     });
   }
 })();
