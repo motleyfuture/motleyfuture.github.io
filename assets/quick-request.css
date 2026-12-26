@@ -90,25 +90,23 @@
   line-height: 1.25;
 }
 
-.quick-request-sms {
+.quick-request-email {
   background: #F5B800;
   color: #111214;
   border: 2px solid #F5B800;
 }
 
-.quick-request-sms:hover {
+.quick-request-email:hover {
   background: #FFC928;
   border-color: #FFC928;
 }
 
-.quick-request-email,
 .quick-request-copy {
   background: transparent;
   color: #1C1B18;
   border: 2px solid #1C1B18;
 }
 
-.quick-request-email:hover,
 .quick-request-copy:hover {
   background: rgba(28, 27, 24, 0.06);
 }
@@ -121,17 +119,6 @@
 
 .quick-request-status.is-ok {
   color: #1C1B18;
-  font-weight: 700;
-}
-
-.contact-sms-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-  margin: 12px 0 0;
-}
-
-.contact-sms-row a {
   font-weight: 700;
 }
 
