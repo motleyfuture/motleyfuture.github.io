@@ -749,6 +749,19 @@ footer.site {
   gap: 6px;
 }
 
+.foot-links a.foot-quiet {
+  color: var(--muted-strong);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.foot-links a.foot-quiet:hover,
+.foot-links a.foot-quiet:focus-visible {
+  color: var(--ink);
+}
+
 .foot-bottom {
   margin-top: 36px;
   font-size: 13px;
