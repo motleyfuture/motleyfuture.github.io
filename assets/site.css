@@ -755,6 +755,19 @@ footer.site {
   color: var(--muted);
 }
 
+.foot-bottom a {
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+
+.foot-bottom a:hover {
+  color: var(--ink);
+}
+
 @media (max-width: 1199px) {
   .hero h1, .page-hero h1 { font-size: 40px; }
   .founder-intro h2 { font-size: 56px; }
