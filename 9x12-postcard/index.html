@@ -8,891 +8,148 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-ETJK381J4P');
-  document.addEventListener('click', function (event) {
-    var el = event.target;
-    var link = el && el.closest ? el.closest('a') : null;
-    if (!link) return;
-    var href = link.getAttribute('href') || '';
-    var url = link.href || href;
-    var payload = { link_url: url, transport_type: 'beacon' };
-    if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
-    else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
-    else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
-    else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
-  });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>9x12 South San Jose Postcard | Motley Future</title>
-<meta name="description" content="One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS. Starting at 397 USD a month. Pay through Stripe only once the card fills.">
+<title>9x12 Postcard to 5,000 South San Jose Homes | Motley Future</title>
+<meta name="description" content="One exclusive industry spot on a 9x12 postcard mailed to 5,000 South San Jose homes. Starting at $397 a month. 16 spots. Email Richard.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#111214">
+<meta name="theme-color" content="#EFEBE5">
 <link rel="canonical" href="https://motleyfuture.com/9x12-postcard/">
-<meta property="og:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
-<meta property="og:image:alt" content="Richard Reichardt">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="9x12 South San Jose Postcard | Motley Future">
-<meta name="twitter:description" content="One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS. Starting at 397 USD a month. Pay through Stripe only once the card fills.">
-<meta name="twitter:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
-<meta property="og:title" content="9x12 South San Jose Postcard | Motley Future">
-<meta property="og:description" content="One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS. Starting at 397 USD a month. Pay through Stripe only once the card fills.">
+<meta property="og:title" content="9x12 Postcard to 5,000 South San Jose Homes | Motley Future">
+<meta property="og:description" content="One exclusive industry spot on a 9x12 postcard mailed to 5,000 South San Jose homes. Starting at $397 a month. 16 spots. Email Richard.">
 <meta property="og:url" content="https://motleyfuture.com/9x12-postcard/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Motley Future">
 <meta property="og:locale" content="en_US">
-<style>
-  :root {
-    --black: #111214;
-    --charcoal: #181A1F;
-    --charcoal-card: #1F2228;
-    --charcoal-line: #34383F;
-    --gold: #F5B800;
-    --gold-hover: #FFC928;
-    --gold-deep: #7A4F00;
-    --gold-deep-hover: #5E3C00;
-    --ink: #1C1B18;
-    --body: #3A3833;
-    --muted: #5C584E;
-    --light: #FBFAF7;
-    --light-soft: #F3F0E8;
-    --line: #E0D9C8;
-    --line-strong: #CFC5AE;
-    --badge-bg: #F7E9BE;
-    --badge-ink: #5E3C00;
-    --on-dark: #F4F1EA;
-    --on-dark-soft: #D6D1C4;
-    --radius: 10px;
-    --max: 1080px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.6;
-    color: var(--body);
-    background: var(--light);
-  }
-  img { max-width: 100%; }
-  a { color: var(--gold-deep); text-underline-offset: 3px; }
-  a:hover { color: var(--gold-deep-hover); }
-  :focus-visible { outline: 3px solid var(--gold-deep); outline-offset: 3px; }
-  header.site :focus-visible, .hero :focus-visible, footer.site :focus-visible { outline-color: var(--gold); }
-  h1, h2, h3 { color: var(--ink); line-height: 1.25; margin: 0 0 0.6em; }
-  h1 { font-size: clamp(2rem, 4.5vw, 3rem); letter-spacing: -0.01em; }
-  h2 { font-size: clamp(1.55rem, 3vw, 2rem); }
-  h3 { font-size: 1.2rem; }
-  main h2::after {
-    content: ""; display: block; width: 44px; height: 3px; margin-top: 12px;
-    background: var(--gold); border-radius: 2px;
-  }
-  p { margin: 0 0 1em; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 12px; top: 12px; background: var(--gold); color: var(--black); padding: 8px 12px; z-index: 10; }
-  .visually-hidden {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-  }
+<meta property="og:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
+<meta property="og:image:alt" content="Richard Reichardt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="9x12 Postcard to 5,000 South San Jose Homes | Motley Future">
+<meta name="twitter:description" content="One exclusive industry spot on a 9x12 postcard mailed to 5,000 South San Jose homes. Starting at $397 a month. 16 spots. Email Richard.">
+<meta name="twitter:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 
-  /* Header */
-  header.site {
-    background: var(--black);
-    border-bottom: 1px solid var(--charcoal-line);
-    position: sticky; top: 0; z-index: 5;
-  }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--on-dark); text-decoration: none; letter-spacing: -0.01em; }
-  .brand::before { content: ""; width: 12px; height: 12px; background: var(--gold); border-radius: 3px; transform: rotate(45deg); }
-  .brand span { color: var(--gold); }
-  nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 22px; }
-  nav.main a { color: var(--on-dark); text-decoration: none; font-weight: 500; font-size: 0.98rem; padding: 6px 0; border-bottom: 2px solid transparent; }
-  nav.main a:hover, nav.main a[aria-current="page"] { color: var(--gold); border-bottom-color: var(--gold); }
-
-  /* Sections */
-  section { padding: 72px 0; }
-  section.soft { background: var(--light-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .eyebrow { display: inline-block; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
-  .lead { font-size: 1.15rem; max-width: 680px; }
-  .section-intro { max-width: 680px; margin-bottom: 32px; }
-
-  /* Hero */
-  .hero { padding: 88px 0 80px; background: var(--charcoal); border-bottom: 3px solid var(--gold); color: var(--on-dark-soft); }
-  .hero h1 { color: #FFFFFF; }
-  .hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 48px; align-items: center; }
-  .hero p.lead { margin-bottom: 28px; }
-  .btn {
-    display: inline-block; background: var(--gold); color: var(--black); text-decoration: none;
-    font-weight: 700; padding: 14px 24px; border-radius: 8px; border: 2px solid var(--gold);
-  }
-  .btn:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--black); }
-  .btn.ghost { background: transparent; color: var(--gold); }
-  .btn.ghost:hover { background: rgba(245, 184, 0, 0.12); color: var(--gold-hover); border-color: var(--gold-hover); }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .hero-note { margin-top: 16px; }
-  .hero-note a { color: var(--gold); }
-  .facts {
-    background: var(--charcoal-card); border: 1px solid var(--charcoal-line); border-top: 3px solid var(--gold);
-    border-radius: var(--radius); padding: 26px 28px; color: var(--on-dark-soft);
-  }
-  .facts h2 { font-size: 1.05rem; margin-bottom: 14px; color: #FFFFFF; }
-  main .facts h2::after { display: none; }
-  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 16px; font-size: 0.98rem; }
-  .facts dt { font-weight: 600; color: var(--gold); }
-  .facts dd { margin: 0; }
-  .facts a { color: var(--gold); }
-
-  /* Cards */
-  .postcard-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 8px 0 0; }
-  .mail-card {
-    background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: var(--radius);
-    padding: 16px; margin: 0;
-  }
-  .mail-card figcaption { display: block; margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; font-weight: 700; }
-  .mail-card img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--line); }
-  .mail-card .photo-caption { margin: 10px 0 0; font-size: 0.9rem; color: var(--muted); text-align: center; }
-  .print-run-card {
-    max-width: 440px;
-    margin: 0 auto;
-    background: #FFFFFF;
-    border: 1px solid var(--line-strong);
-    border-radius: var(--radius);
-    padding: 16px;
-    box-shadow: 0 10px 28px rgba(28, 27, 24, 0.06);
-  }
-  .print-run-card img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: var(--light);
-    object-fit: contain;
-  }
-  .print-run-card figcaption {
-    margin: 12px 0 0;
-    font-size: 0.9rem;
-    color: var(--muted);
-    text-align: center;
-    line-height: 1.45;
-  }
-  .sample-label {
-    display: inline-block; margin: 0 0 14px; padding: 4px 10px; border-radius: 999px;
-    border: 1px solid var(--line-strong); background: #FFFFFF; color: var(--muted);
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-  }
-  .sample-label.print-run-label {
-    display: block;
-    width: fit-content;
-    margin: 32px auto 14px;
-  }
-  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
-  .card {
-    background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 28px;
-  }
-  .card h3 { padding-left: 14px; border-left: 4px solid var(--gold); }
-  .card ul, .policy ul { padding-left: 1.2em; margin: 0; }
-  .card li, .policy li { margin-bottom: 8px; }
-  .card li::marker { color: var(--gold-deep); }
-  .who { margin-top: 28px; color: var(--muted); }
-  .step-num {
-    display: inline-flex; align-items: center; justify-content: center;
-    width: 36px; height: 36px; margin-bottom: 12px; border-radius: 8px;
-    background: var(--gold); color: var(--black); font-weight: 700;
-  }
-  .industry-tags { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; }
-  .industry-tags li {
-    background: #FFFFFF; border: 1px solid var(--line-strong); border-radius: 999px;
-    padding: 8px 14px; font-size: 0.95rem; font-weight: 600; color: var(--ink);
-  }
-  .quote-lead {
-    font-size: 1.25rem; font-weight: 700; color: var(--ink); max-width: 720px;
-    border-left: 4px solid var(--gold); padding: 4px 0 4px 18px; margin: 0 0 1.2em;
-  }
-
-  /* Pricing */
-  .price-card { display: flex; flex-direction: column; border-top: 4px solid var(--gold); }
-  .price { font-size: clamp(1.7rem, 2.4vw, 2.2rem); font-weight: 800; color: var(--ink); line-height: 1.15; margin: 6px 0 4px; letter-spacing: -0.03em; }
-  .price small { font-size: 0.95rem; font-weight: 700; color: var(--muted); }
-  .price-note { color: var(--muted); font-size: 0.98rem; margin-bottom: 18px; }
-  .tag {
-    display: inline-flex; align-items: center; align-self: flex-start;
-    background: var(--charcoal); color: var(--gold); font-size: 0.62rem; font-weight: 700;
-    letter-spacing: 0.02em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px;
-    margin-bottom: 10px; min-height: 28px; line-height: 1.2; max-width: 100%; white-space: nowrap;
-  }
-  .price-card { padding: 22px 16px; }
-  .price-card .btn { align-self: stretch; margin-top: auto; text-align: center; min-height: 48px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; padding-left: 10px; padding-right: 10px; }
-  .price-card h3 { min-height: 0; }
-  .price-card ul { margin-bottom: 22px; }
-  .pricing-foot { margin-top: 24px; color: var(--muted); font-size: 0.98rem; }
-  .specialty-tier { margin-top: 24px; }
-  .menu-label { margin: 28px 0 16px; font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-deep); }
-
-  /* Policies */
-  .policy { max-width: 780px; }
-  .policy h3 { margin-top: 28px; }
-  .policy h3:first-of-type { margin-top: 0; }
-
-  /* Contact */
-  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
-  address { font-style: normal; line-height: 1.7; }
-  address strong { color: var(--ink); }
-  .nap-label { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-
-  /* Footer */
-  footer.site { background: var(--black); color: var(--on-dark-soft); padding: 40px 0; font-size: 0.95rem; border-top: 3px solid var(--gold); }
-  footer.site strong { color: #FFFFFF; }
-  footer.site a { color: var(--gold); }
-  footer.site a:hover { color: var(--gold-hover); }
-  footer.site .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
-  footer.site p { margin: 0 0 4px; }
-  footer.site .foot-links { max-width: 34rem; }
-  footer.site .foot-links a { display: inline-block; margin: 0 16px 4px 0; }
-
-  /* FAQ */
-  section.faq { background: var(--charcoal); color: var(--on-dark); }
-  section.faq h2 { color: #FFFFFF; }
-  section.faq .section-intro,
-  section.faq .faq-list p { color: var(--on-dark-soft); }
-  section.faq a { color: var(--gold); }
-  section.faq a:hover { color: var(--gold-hover); }
-  .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 780px; }
-  .faq-list details {
-    background: var(--charcoal-card);
-    border: 1px solid var(--charcoal-line);
-    border-left: 4px solid var(--gold);
-    border-radius: var(--radius);
-  }
-  .faq-list summary {
-    cursor: pointer;
-    font-weight: 700;
-    color: #FFFFFF;
-    padding: 16px 48px 16px 18px;
-    list-style: none;
-    position: relative;
-  }
-  .faq-list summary::-webkit-details-marker { display: none; }
-  .faq-list summary::marker { content: ""; }
-  .faq-list summary::after {
-    content: "+";
-    position: absolute;
-    right: 18px;
-    top: 14px;
-    color: var(--gold);
-    font-size: 1.25rem;
-    line-height: 1;
-  }
-  .faq-list details[open] summary::after { content: "-"; }
-  .faq-list details p { margin: 0; padding: 0 18px 16px; }
-  .faq-list summary:hover { color: var(--gold); }
-  .faq-list summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
-
-  @media (max-width: 820px) {
-    section { padding: 56px 0; }
-    .hero { padding: 56px 0; }
-    .hero-grid, .grid-2, .grid-3, .contact-grid, .grid-4, .postcard-pair { grid-template-columns: 1fr; gap: 32px; }
-    .price-card h3 { min-height: 0; }
-    .tag { min-height: 0; white-space: normal; }
-    .bar { justify-content: center; }
-    nav.main ul { justify-content: center; gap: 2px 18px; }
-    header.site { position: static; }
-  }
-  @media (max-width: 420px) {
-    body { font-size: 16px; }
-    .wrap { padding: 0 18px; }
-    .card, .facts { padding: 22px 20px; }
-    .facts dl { grid-template-columns: 1fr; gap: 2px; }
-    .facts dd { margin-bottom: 8px; }
-    .btn { width: 100%; text-align: center; }
-    .price-card .btn { white-space: normal; }
-    .actions { flex-direction: column; }
-  }
-
-  /* Site-wide hamburger header */
-  header.site {
-    background: #111214;
-    border-bottom: 1px solid #34383F;
-    position: sticky;
-    top: 0;
-    z-index: 40;
-  }
-  header.site .bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    min-height: 68px;
-    flex-wrap: nowrap;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    position: relative;
-  }
-  header.site .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: #F4F1EA;
-    text-decoration: none;
-    letter-spacing: -0.01em;
-  }
-  header.site .brand:hover { color: #F4F1EA; }
-  header.site .brand span { color: #F5B800; }
-  .menu-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    margin: 0;
-    padding: 0;
-    border: 1px solid #34383F;
-    border-radius: 10px;
-    background: #181A1F;
-    color: #FBFAF7;
-    cursor: pointer;
-    flex: 0 0 auto;
-  }
-  .menu-toggle:hover { border-color: #F5B800; }
-  .menu-toggle-box {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 20px;
-    height: 14px;
-  }
-  .menu-toggle-box span {
-    display: block;
-    height: 2px;
-    width: 100%;
-    background: #FBFAF7;
-    border-radius: 2px;
-    transition: transform 0.18s ease, opacity 0.18s ease;
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(1) {
-    transform: translateY(6px) rotate(45deg);
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(2) {
-    opacity: 0;
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(3) {
-    transform: translateY(-6px) rotate(-45deg);
-  }
-  .site-menu {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 24px;
-    width: min(320px, calc(100vw - 36px));
-    background: #181A1F;
-    border: 1px solid #34383F;
-    border-radius: 14px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
-    z-index: 50;
-  }
-  .site-menu[hidden] { display: none; }
-  .site-menu-inner {
-    display: flex;
-    flex-direction: column;
-    padding: 14px 12px 12px;
-    max-height: min(78vh, 640px);
-    overflow: auto;
-  }
-  .site-menu-label {
-    margin: 10px 10px 4px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #F6C945;
-  }
-  .site-menu-label:first-child { margin-top: 2px; }
-  .site-menu a {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 8px 10px;
-    border-radius: 8px;
-    color: #FBFAF7;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.98rem;
-  }
-  .site-menu a:hover,
-  .site-menu a:focus-visible {
-    background: #1F2228;
-    color: #F5B800;
-  }
-    .site-menu-text { margin-top: 8px; }
-  .site-menu-call {
-    margin-top: 10px;
-    justify-content: center;
-    background: #F5B800 !important;
-    color: #111214 !important;
-    font-weight: 700 !important;
-  }
-  .site-menu-call:hover,
-  .site-menu-call:focus-visible {
-    background: #FFC928 !important;
-    color: #111214 !important;
-  }
-  header.site .nav.bar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-left: 32px;
-    padding-right: 32px;
-  }
-  @media (max-width: 820px) {
-    header.site { position: sticky; top: 0; }
-    header.site .bar { justify-content: space-between; }
-    header.site .nav.bar { padding-left: 20px; padding-right: 20px; }
-    .site-menu { right: 18px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .menu-toggle-box span { transition: none; }
-  }
-
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Service",
-      "@id": "https://motleyfuture.com/9x12-postcard/#service",
-      "name": "9x12 South San Jose postcard",
-      "serviceType": "Direct mail postcard advertising",
-      "url": "https://motleyfuture.com/9x12-postcard/",
-      "description": "One exclusive industry spot on a giant 9x12 postcard mailed to 5,000 South San Jose homes via USPS EDDM. 16 spots total, one business per industry. Starting at 397 USD a month.",
-      "provider": {
-        "@type": "ProfessionalService",
-        "name": "Motley Future",
-        "url": "https://motleyfuture.com/",
-        "email": "richard@motleyfuture.com",
-        "telephone": "+1-408-777-6145",
-        "founder": {
-          "@type": "Person",
-          "name": "Richard Reichardt"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "San Jose",
-          "addressRegion": "CA",
-          "addressCountry": "US"
-        }
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": "San Jose",
-        "containedInPlace": {
-          "@type": "State",
-          "name": "California"
-        }
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Postcard Slot",
-          "price": "397",
-          "priceCurrency": "USD",
-          "description": "Exclusive industry spot on the giant 9x12 South San Jose postcard mailed to 5,000 homes via USPS EDDM. 16 spots total, one business per industry. Starting at 397 USD a month. Founding-client rate. Free custom ad preview first. Paid through Stripe once the card fills."
-        }
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://motleyfuture.com/9x12-postcard/#faq",
-      "url": "https://motleyfuture.com/9x12-postcard/",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is my industry exclusive on the card?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The postcard has 16 spots, and each spot is one business per industry. If you take the roofing spot, no other roofer is on that mailing."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When do I pay?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "You pay through Stripe only once the card fills. There is zero upfront payment before the mailing is confirmed."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What do I send for the free preview?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Send your logo, your phone number or website, and the offer you want on the card. Email richard@motleyfuture.com and I will send a free custom preview of your spot."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How does USPS EDDM delivery work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "EDDM is USPS Every Door Direct Mail. The printed 9x12 postcard is delivered to 5,000 South San Jose homes on selected carrier routes. You do not need a purchased mailing list."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much is a postcard spot?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A 9x12 Postcard Ad spot starts at 397 USD a month. This is the founding-client rate. You pay through Stripe only once the card fills."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<link rel="stylesheet" href="/assets/quick-request.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="/">Motley <span>Future</span></a>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">MF</span>Motley Future</a>
+    <nav class="nav-desktop" aria-label="Main">
+      <a class="text-link" href="/#what-i-do">Services</a>
+      <a class="btn btn-small" href="/free-tips/">Free Tips</a>
+    </nav>
     <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
-      <span class="menu-toggle-box" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </span>
+      <span class="menu-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span>
     </button>
     <nav id="site-menu" class="site-menu" aria-label="Main" hidden>
       <div class="site-menu-inner">
-        <p class="site-menu-label">Services</p>
-        <a href="/services/google-ads/">Google Ads</a>
-        <a href="/services/meta-ads/">Meta Ads</a>
-        <a href="/services/seo/">SEO</a>
+        <a href="/#what-i-do">Services</a>
         <a href="/services/local-seo/">Local SEO</a>
         <a href="/google-business-profile-optimization-san-jose/">Google Business Profile Cleanup</a>
+        <a href="/services/seo/">SEO</a>
         <a href="/services/ai-seo/">AI SEO</a>
+        <a href="/services/google-ads/">Google Ads</a>
+        <a href="/services/meta-ads/">Meta Ads</a>
         <a href="/9x12-postcard/">9x12 Postcard</a>
-        <p class="site-menu-label">Pages</p>
-        <a href="/faq/">FAQ</a>
-        <a href="/how-it-works/">How It Works</a>
-        <a href="/before-you-pay/">Before You Pay</a>
-        <a href="/#contact">Contact</a>
+        <a href="/free-tips/">Free Tips</a>
       </div>
     </nav>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow">San Jose, CA</span>
-        <h1>One spot on a giant 9x12 postcard, mailed to 5,000 South San Jose homes.</h1>
-        <p class="lead">The card has 16 spots total, one business per industry. A postcard slot starts at $397 a month. You pay through Stripe only once the card fills.</p>
-        <p>I send a free custom preview first. You see your logo, your phone or website, and your offer on the card before any money is due.</p>
-        <div class="actions">
-          <a class="btn" href="#contact" data-request="Free 9x12 Postcard Preview">Get my free preview</a>
-        </div>
-      </div>
-      <aside class="facts" aria-label="Card details">
-        <h2>Card details</h2>
-        <dl>
-          <dt>Size</dt><dd>9x12 inches, 14pt UV gloss</dd>
-          <dt>Reach</dt><dd>5,000 South San Jose homes via USPS EDDM</dd>
-          <dt>Exclusivity</dt><dd>16 spots, one business per industry</dd>
-          <dt>Price</dt><dd>Starting at $397 / month for the postcard spot.</dd>
-        </dl>
-      </aside>
-    </div>
-  </section>
 
-  <section id="sample">
-    <div class="wrap">
-      <h2>What the finished card looks like</h2>
-      <p class="section-intro">These are real photos of a finished 9x12 EDDM postcard from my print partner. Your South San Jose card uses the same size and glossy stock.</p>
-      <p class="sample-label">Example 9x12 card from my print partner</p>
-      <div class="postcard-pair">
-        <figure class="mail-card">
-          <figcaption>Front</figcaption>
-          <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard from my print partner">
-          <p class="photo-caption">Example 9x12 card from my print partner</p>
-        </figure>
-        <figure class="mail-card">
-          <figcaption>Back</figcaption>
-          <img src="/assets/9x12-postcard-back.webp" width="1920" height="1438" alt="Back of an example 9x12 postcard from my print partner">
-          <p class="photo-caption">Example 9x12 card from my print partner</p>
-        </figure>
-      </div>
-      <p class="sample-label print-run-label">Example print run</p>
-      <figure class="print-run-card">
-        <img src="/assets/9x12-eddm-print-run-example.webp" width="512" height="683" alt="Example of stacked 9x12 EDDM postcards bundled for USPS mailing" decoding="async">
-        <figcaption>Example of a 5,000-piece 9x12 EDDM print run bundled for USPS.</figcaption>
+<section class="page-hero">
+  <div class="wrap">
+    <h1>One spot on a giant 9x12 postcard, mailed to 5,000 South San Jose homes.</h1>
+    <p class="lead">16 spots total. One business per industry. Starting at $397 a month.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20Postcard%20Spot">Email to check if your industry is open</a>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="postcard-pair">
+      <figure class="card mail-card">
+        <h2>Front</h2>
+        <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard">
+      </figure>
+      <figure class="card mail-card">
+        <h2>Back</h2>
+        <img src="/assets/9x12-postcard-back.webp" width="1920" height="1438" alt="Back of an example 9x12 postcard">
       </figure>
     </div>
-  </section>
-
-  <section class="soft" id="why">
-    <div class="wrap">
-      <h2>Why a giant 9x12 postcard works</h2>
-      <div class="section-intro">
-        <p>A 9x12 card is hard to miss. It is bigger than the rest of the mail, so it sits on the kitchen counter instead of getting buried in envelopes or lost in an ad feed.</p>
-      </div>
-      <div class="grid-2">
-        <div class="card">
-          <h3>It stays in the house</h3>
-          <p>Most mail is a stack of small envelopes. A giant postcard lands face up. People set it down, look at it again, and keep it nearby when a job comes up. That is the point of the size.</p>
-        </div>
-        <div class="card">
-          <h3>Your industry is locked</h3>
-          <p>Each mailing has 16 spots, one business per industry. If you are the roofer on the card, no other roofer is. The exclusive industry lock means zero competitors share the card with you.</p>
-        </div>
-      </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap prose">
+    <h2>Why a giant card works</h2>
+    <p>A 9x12 card is bigger than the rest of the mail. It sits on the counter instead of getting lost in a stack of envelopes.</p>
+    <p>If you are the roofer on the card, no other roofer is. That is the point of one business per industry.</p>
+    <p>I send a free preview of your spot before any money is due. Email your logo, phone or website, and the offer you want on the card.</p>
+  </div>
+</section>
+<section class="block" id="pricing">
+  <div class="wrap">
+    <div class="card" style="max-width:640px;margin:0 auto;text-align:center">
+      <h2>9x12 Postcard</h2>
+      <p class="price">Starting at $397 a month</p>
+      <p>This is the founding-client rate. 5,000 South San Jose homes. 16 exclusive spots.</p>
+      <p>Email me to check if your industry is still open.</p>
     </div>
-  </section>
-
-  <section id="who">
-    <div class="wrap">
-      <h2>Who this is for</h2>
-      <p class="quote-lead">If just 1 client brings you a healthy ROI, then this is for you.</p>
-      <div class="section-intro">
-        <p>This card is built for high-ticket, owner-operated South San Jose businesses where a single booked job pays for the spot several times over. You do not need a flood of cheap leads. You need the right homeowner to see your name, your trade, and a way to call.</p>
-        <p>If one kitchen remodel, one roof, one solar job, or one listing covers 397 USD with room to spare, the math is simple.</p>
-      </div>
-      <p>These 13 industries are examples, not the full list. The card has 16 spots, one business per industry. Email me to check if yours is still open.</p>
-      <ul class="industry-tags" aria-label="Example industries this postcard is built for">
-        <li>Roofing</li>
-        <li>Remodeling &amp; Kitchen/Bath</li>
-        <li>Flooring</li>
-        <li>Landscaping &amp; Tree Care</li>
-        <li>Painting</li>
-        <li>Fencing &amp; Garage Doors</li>
-        <li>Plumbing</li>
-        <li>Electrical &amp; Solar</li>
-        <li>Windows &amp; Doors</li>
-        <li>Real Estate &amp; Mortgage</li>
-        <li>Auto Detailing &amp; Body Shops</li>
-        <li>Med Spas &amp; Esthetics</li>
-        <li>Pest Control &amp; Pool Service</li>
-      </ul>
+    <div class="actions" style="margin-top:24px">
+      <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20Postcard%20Spot">Email Richard</a>
     </div>
-  </section>
-
-  <section class="soft" id="how">
-    <div class="wrap">
-      <h2>How it works</h2>
-      <div class="section-intro">
-        <p>Four steps. You see the card before you pay. The mailing goes out only after the card fills.</p>
-      </div>
-      <div class="grid-4">
-        <div class="card">
-          <span class="step-num" aria-hidden="true">1</span>
-          <h3>Claim your spot</h3>
-          <p>Claim your exclusive industry spot. One business per industry on the card. If your trade is still open, it can be yours.</p>
-        </div>
-        <div class="card">
-          <span class="step-num" aria-hidden="true">2</span>
-          <h3>Get a free preview</h3>
-          <p>Get a free custom preview. Send your logo, phone or website, and offer. I put your spot on the card so you can see it first.</p>
-        </div>
-        <div class="card">
-          <span class="step-num" aria-hidden="true">3</span>
-          <h3>Pay once it fills</h3>
-          <p>Pay via Stripe once the card fills. There is zero upfront payment before the mailing is confirmed.</p>
-        </div>
-        <div class="card">
-          <span class="step-num" aria-hidden="true">4</span>
-          <h3>Print and mail</h3>
-          <p>The card is printed on heavy 14pt UV gloss and mailed to 5,000 South San Jose homes via USPS.</p>
-        </div>
-      </div>
+  </div>
+</section>
+<section class="block" id="faq">
+  <div class="wrap">
+    <h2 class="section-title">Questions people ask</h2>
+    <div class="faq-list">
+      <details><summary>Is my industry exclusive on the card?</summary><p>Yes. 16 spots, one business per industry.</p></details>
+      <details><summary>When do I pay?</summary><p>After the card fills and the mailing is confirmed. Email me and I will walk you through it. No payment is taken on this website.</p></details>
+      <details><summary>What do I send for the free preview?</summary><p>Your logo, your phone or website, and the offer you want on the card.</p></details>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="pricing">
-    <div class="wrap">
-      <h2>9x12 Postcard Ad</h2>
-      <div class="section-intro">
-        <p>One exclusive industry spot. Starting at $397 a month. This is the founding-client rate. Prices are in USD.</p>
-      </div>
-      <div class="grid-2">
-        <div class="card price-card">
-          <h3>9x12 Postcard Ad (Monthly)</h3>
-          <div class="price">Starting at $397 <small>/ month</small></div>
-          <p class="price-note">Founding-client rate. Exclusive industry spot on the giant 9x12 South San Jose postcard.</p>
-          <p>One business per industry. 16 spots total. Mailed to 5,000 South San Jose homes via USPS EDDM.</p>
-          <a class="btn" href="mailto:richard@motleyfuture.com?subject=9x12%20Postcard%20Ad%20Spot%20(Starting%20at%20%24397%2Fmo)&amp;body=Hi%20Richard%2C%0A%0AI%27d%20like%20to%20claim%20a%20spot%20on%20the%20South%20San%20Jose%209x12%20postcard.%0A%0ABusiness%20name%3A%20%0AIndustry%3A%20%0APhone%20number%3A%20">Email to Claim Your Spot (Starting at $397/mo)</a>
-        </div>
-        <div class="card">
-          <h3>Need Google or ads too?</h3>
-          <p>Google Ads, Meta Ads, SEO, Local SEO, Google Business Profile Cleanup, and AI SEO each have their own page with current prices. The postcard stays a separate spot starting at $397 a month.</p>
-          <p><a href="/services/local-seo/">See Local SEO</a> or <a href="/#what-we-do">see all services</a>.</p>
-        </div>
-      </div>
-      <p class="pricing-foot">Want the free preview first? Use the <a href="#contact" data-request="Free 9x12 Postcard Preview">quick request form</a>, or email your logo, phone or website, and offer to <a href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">richard@motleyfuture.com</a>.</p>
-    </div>
-  </section>
-
-  <section class="faq" id="faq">
-    <div class="wrap">
-      <h2>Questions before you claim a spot</h2>
-      <div class="faq-list">
-        <details>
-          <summary>Is my industry exclusive on the card?</summary>
-          <p>Yes. The postcard has 16 spots, and each spot is one business per industry. If you take the roofing spot, no other roofer is on that mailing.</p>
-        </details>
-        <details>
-          <summary>When do I pay?</summary>
-          <p>You pay through Stripe only once the card fills. There is zero upfront payment before the mailing is confirmed.</p>
-        </details>
-        <details>
-          <summary>What do I send for the free preview?</summary>
-          <p>Send your logo, your phone number or website, and the offer you want on the card. Use the <a href="#contact" data-request="Free 9x12 Postcard Preview">quick request form</a> or email <a href="mailto:richard@motleyfuture.com?subject=9x12%20South%20San%20Jose%20Postcard%20Preview">richard@motleyfuture.com</a> and I will send a free custom preview of your spot.</p>
-        </details>
-        <details>
-          <summary>How does USPS EDDM delivery work?</summary>
-          <p>EDDM is USPS Every Door Direct Mail. The printed 9x12 postcard is delivered to 5,000 South San Jose homes on selected carrier routes. You do not need a purchased mailing list.</p>
-        </details>
-        <details>
-          <summary>How much is a postcard spot?</summary>
-          <p>A 9x12 Postcard Ad spot starts at $397 a month. This is the founding-client rate. You pay through Stripe only once the card fills.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="soft" id="contact">
-    <div class="wrap contact-grid">
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
       <div>
-        <h2>Get the free preview</h2>
-        <p>Fill in the quick request, then email it or copy it. Send your logo, phone or website, and the offer you want on the card.</p>
-        <form class="quick-request" id="quick-request" data-default-intent="Free 9x12 Postcard Preview">
-          <h3>Quick Request</h3>
-          <p class="quick-request-lead">This form stays on your device. Email or copy the request so nothing gets dropped.</p>
-          <div class="quick-request-grid">
-            <label>Your Name
-              <input name="name" type="text" autocomplete="name" required>
-            </label>
-            <label>Business Name
-              <input name="business" type="text" autocomplete="organization" required>
-            </label>
-            <label>Phone or Email
-              <input name="contact" type="text" autocomplete="tel" required>
-            </label>
-            <label>What you want
-              <select name="intent" required>
-                <option value="Free 9x12 Postcard Preview">Free 9x12 Postcard Preview</option>
-                <option value="Free Google Business Profile Audit">Free Google Business Profile Audit</option>
-                <option value="Google Business Profile Cleanup">Google Business Profile Cleanup</option>
-                <option value="Google Ads Quote">Google Ads Quote</option>
-                <option value="Meta Ads Quote">Meta Ads Quote</option>
-                <option value="SEO Quote">SEO Quote</option>
-                <option value="Local SEO Quote">Local SEO Quote</option>
-                <option value="AI SEO Quote">AI SEO Quote</option>
-              </select>
-            </label>
-          </div>
-          <label>Short note (optional)
-            <textarea name="note" rows="3" placeholder="Logo, phone or website, and the offer you want on the card"></textarea>
-          </label>
-          <p class="quick-request-error" hidden></p>
-          <div class="quick-request-actions">
-            <button type="submit" class="btn quick-request-email">Email Richard This Request</button>
-            <button type="button" class="quick-request-copy">Copy Request to Clipboard</button>
-          </div>
-          <p class="quick-request-status" aria-live="polite"></p>
-        </form>
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">MF</span>Motley Future</a>
+        <p class="tagline">Get found when nearby customers search.<br>Built for local businesses.</p>
       </div>
       <div>
-        <p class="nap-label">Business details</p>
+        <h2>Legal</h2>
+        <div class="foot-links">
+          <a href="/terms/">Terms of Service</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/free-tips/">Free Tips</a>
+        </div>
+      </div>
+      <div>
+        <h2>Motley Future</h2>
         <address>
-          <strong>Richard Reichardt</strong><br>
-          Motley Future<br>
+          Richard Reichardt<br>
           San Jose, CA<br>
-          Email: <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
+          <a href="tel:+14087776145">(408) 777-6145</a><br>
+          <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
         </address>
       </div>
     </div>
-  </section>
-</main>
-
-<footer class="site">
-  <div class="wrap foot">
-    <div>
-      <p><strong>Motley Future</strong>, San Jose, CA</p>
-      <p>South San Jose postcard and local search</p>
-      <p>(408) 777-6145</p>
-      <p><a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
-    </div>
-    <div class="foot-links">
-      <a href="/#what-we-do">Services</a>
-      <a href="/9x12-postcard/">9x12 South San Jose postcard</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="#contact">Contact</a>
-      <a href="/">Home</a>
-    </div>
+    <p class="foot-bottom">&copy; 2026 Motley Future. Owned by Richard Reichardt.</p>
   </div>
-  <div class="map-embed" style="margin:16px 24px 0;max-width:280px;">
-      <iframe src="https://maps.google.com/maps?cid=6599560075403608722&amp;output=embed" title="Motley Future on Google Maps" loading="lazy" style="width:100%;height:160px;border:0;border-radius:8px;display:block;"></iframe>
-      <p style="margin:8px 0 0;"><a href="https://maps.google.com/?cid=6599560075403608722">Open Motley Future on Google Maps</a></p>
-    </div>
-    
-  <div class="wrap"><p style="margin-top:20px">&copy; 2026 Motley Future. Owned by Richard Reichardt.</p></div>
 </footer>
+<script src="/assets/site.js" defer></script>
 
-<script>
-(function () {
-  var toggle = document.querySelector(".menu-toggle");
-  var menu = document.getElementById("site-menu");
-  if (!toggle || !menu) return;
-
-  function setOpen(open) {
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    if (open) menu.removeAttribute("hidden");
-    else menu.setAttribute("hidden", "");
-  }
-
-  function isOpen() {
-    return toggle.getAttribute("aria-expanded") === "true";
-  }
-
-  toggle.addEventListener("click", function (event) {
-    event.stopPropagation();
-    setOpen(!isOpen());
-  });
-
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && isOpen()) {
-      setOpen(false);
-      toggle.focus();
-    }
-  });
-
-  document.addEventListener("click", function (event) {
-    if (!isOpen()) return;
-    if (menu.contains(event.target) || toggle.contains(event.target)) return;
-    setOpen(false);
-  });
-
-  menu.addEventListener("click", function (event) {
-    var link = event.target.closest ? event.target.closest("a") : null;
-    if (link) setOpen(false);
-  });
-})();
-</script>
-<script src="/assets/quick-request.js" defer></script>
-
-<script src="/assets/header-scroll.js"></script>
 </body>
 </html>

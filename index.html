@@ -8,1088 +8,260 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-ETJK381J4P');
-  document.addEventListener('click', function (event) {
-    var el = event.target;
-    var link = el && el.closest ? el.closest('a') : null;
-    if (!link) return;
-    var href = link.getAttribute('href') || '';
-    var url = link.href || href;
-    var payload = { link_url: url, transport_type: 'beacon' };
-    if (href.indexOf('tel:') === 0) gtag('event', 'click_call', payload);
-    else if (href.indexOf('sms:') === 0) gtag('event', 'click_sms', payload);
-    else if (href.indexOf('mailto:') === 0) gtag('event', 'click_email', payload);
-    else if (url.indexOf('maps.google.com') !== -1) gtag('event', 'click_maps', payload);
-  });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>San Jose Local SEO and 9x12 Postcard Ads | Motley Future</title>
-<meta name="description" content="Get more calls in San Jose. Motley Future mails a 9x12 postcard to 5,000 South San Jose homes and helps local businesses get found on Google Maps, search, and ads.">
+<title>Stop Being Invisible on Google | Motley Future</title>
+<meta name="description" content="When nearby customers search Google for what you do, the top 3 on Google Maps get the calls. Get 3 free tips, or email Richard to have the work done.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#111214">
-<meta name="google-site-verification" content="b_dX45Ev_jVknMuU0ExmFkohafUnb5Ug_zgOWguKXnw" />
-<meta name="google-site-verification" content="43qPshUlXhhBG31NhDSsJx1l921E9ODI6mdZ7UIE00o" />
+<meta name="theme-color" content="#EFEBE5">
 <link rel="canonical" href="https://motleyfuture.com/">
-<meta property="og:description" content="Get more calls in San Jose. Motley Future mails a 9x12 postcard to 5,000 South San Jose homes and helps local businesses get found on Google Maps, search, and ads.">
-<meta property="og:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
-<meta property="og:image:alt" content="Richard Reichardt">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:description" content="Get more calls in San Jose. Motley Future mails a 9x12 postcard to 5,000 South San Jose homes and helps local businesses get found on Google Maps, search, and ads.">
-<meta name="twitter:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
-<meta property="og:title" content="San Jose Local SEO and 9x12 Postcard Ads | Motley Future">
+<meta property="og:title" content="Stop Being Invisible on Google | Motley Future">
+<meta property="og:description" content="When nearby customers search Google for what you do, the top 3 on Google Maps get the calls. Get 3 free tips, or email Richard to have the work done.">
 <meta property="og:url" content="https://motleyfuture.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Motley Future">
 <meta property="og:locale" content="en_US">
-<meta name="twitter:title" content="San Jose Local SEO and 9x12 Postcard Ads | Motley Future">
+<meta property="og:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
+<meta property="og:image:alt" content="Richard Reichardt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Stop Being Invisible on Google | Motley Future">
+<meta name="twitter:description" content="When nearby customers search Google for what you do, the top 3 on Google Maps get the calls. Get 3 free tips, or email Richard to have the work done.">
+<meta name="twitter:image" content="https://motleyfuture.com/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --black: #111214;
-    --charcoal: #181A1F;
-    --charcoal-card: #1F2228;
-    --charcoal-line: #34383F;
-    --gold: #F5B800;
-    --gold-hover: #FFC928;
-    --ink: #1C1B18;
-    --body: #3A3833;
-    --muted: #5C584E;
-    --light: #FBFAF7;
-    --light-soft: #F3F0E8;
-    --line: #E0D9C8;
-    --line-strong: #CFC5AE;
-    --on-dark: #F4F1EA;
-    --on-dark-soft: #D6D1C4;
-    --white: #FFFFFF;
-    --radius: 10px;
-    --max: 1120px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-  }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 17px;
-    line-height: 1.55;
-    color: var(--body);
-    background: var(--light);
-  }
-  img { max-width: 100%; height: auto; display: block; }
-  a { color: var(--ink); text-underline-offset: 3px; }
-  a:hover { color: var(--black); }
-  :focus-visible { outline: 3px solid var(--charcoal); outline-offset: 3px; }
-  header.site :focus-visible, .hero :focus-visible, footer.site :focus-visible, section.faq :focus-visible, section.final :focus-visible { outline-color: var(--gold); }
-  h1, h2, h3 { color: var(--ink); line-height: 1.2; margin: 0 0 0.55em; }
-  h1 { font-size: clamp(1.72rem, 3.5vw, 2.55rem); letter-spacing: -0.025em; font-weight: 750; line-height: 1.18; }
-  h2 { font-size: clamp(1.7rem, 3.2vw, 2.35rem); letter-spacing: -0.02em; }
-  h3 { font-size: 1.12rem; }
-  p { margin: 0 0 1em; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 12px; top: 12px; background: var(--gold); color: var(--black); padding: 8px 12px; z-index: 10; }
-  .visually-hidden {
-    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
-    overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
-  }
-
-  header.site {
-    background: var(--black);
-    border-bottom: 1px solid var(--charcoal-line);
-    position: sticky; top: 0; z-index: 5;
-  }
-  .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.25rem; color: var(--on-dark); text-decoration: none; letter-spacing: -0.01em; }
-  .brand::before { content: ""; width: 12px; height: 12px; background: var(--gold); border-radius: 3px; transform: rotate(45deg); }
-  .brand span { color: var(--gold); }
-  nav.main ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; align-items: center; }
-  nav.main a { color: var(--on-dark); text-decoration: none; font-weight: 500; font-size: 0.95rem; padding: 12px 0; min-height: 44px; display: inline-flex; align-items: center; border-bottom: 2px solid transparent; }
-  nav.main a:hover { color: var(--gold); border-bottom-color: var(--gold); }
-  nav.main a.call-link { color: var(--gold); font-weight: 700; }
-
-  section { padding: 88px 0; scroll-margin-top: 84px; }
-  section.soft { background: var(--light-soft); }
-  section.white { background: var(--white); }
-  .eyebrow {
-    display: inline-block; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em;
-    text-transform: uppercase; color: var(--muted); margin-bottom: 14px;
-  }
-  .lead { font-size: 1.15rem; max-width: 40rem; }
-  .section-intro { max-width: 40rem; margin-bottom: 36px; }
-  .muted { color: var(--muted); }
-
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    min-height: 48px; background: var(--gold); color: var(--black); text-decoration: none;
-    font-weight: 700; padding: 12px 22px; border-radius: var(--radius); border: 2px solid var(--gold);
-    text-align: center; line-height: 1.25;
-  }
-  .btn:hover { background: var(--gold-hover); border-color: var(--gold-hover); color: var(--black); }
-  .btn.outline {
-    background: transparent; color: var(--ink); border-color: var(--ink);
-  }
-  .btn.outline:hover { background: rgba(28, 27, 24, 0.06); color: var(--black); border-color: var(--black); }
-  .btn.outline-light {
-    background: transparent; color: var(--on-dark); border-color: var(--on-dark);
-  }
-  .btn.outline-light:hover { background: rgba(244, 241, 234, 0.1); color: #FFFFFF; border-color: #FFFFFF; }
-  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .cta-note { margin: 10px 0 0; font-size: 0.95rem; color: var(--muted); max-width: 28rem; }
-  .text-link { font-weight: 700; }
-
-  .hero {
-    position: relative;
-    overflow: hidden;
-    padding: 44px 0 40px;
-    background: var(--charcoal);
-    color: var(--on-dark-soft);
-  }
-  .hero-watermark {
-    position: absolute;
-    inset-inline: 0;
-    top: -0.18em;
-    z-index: 0;
-    pointer-events: none;
-    user-select: none;
-    overflow: hidden;
-    font-weight: 800;
-    line-height: 0.88;
-    letter-spacing: -0.055em;
-    white-space: nowrap;
-    font-size: clamp(7.5rem, 21vw, 19rem);
-    color: rgba(255, 250, 240, 0.055);
-  }
-  .hero .wrap.hero-grid {
-    position: relative;
-    z-index: 1;
-  }
-  .hero h1 {
-    color: #FFFFFF;
-    max-width: none;
-    margin-bottom: 0.38em;
-    font-size: clamp(2.75rem, 5.2vw, 4.75rem);
-    line-height: 0.98;
-    letter-spacing: -0.035em;
-    font-weight: 800;
-    text-wrap: balance;
-  }
-  .hero-accent {
-    display: block;
-    margin-top: 0.08em;
-    font-family: 'Instrument Serif', Georgia, serif;
-    font-style: italic;
-    font-weight: 400;
-    letter-spacing: normal;
-    color: #F6C945;
-    font-size: 1.06em;
-  }
-  .hero .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-    font-size: 0.8125rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: #F6C945;
-  }
-  .hero .eyebrow-dot {
-    position: relative;
-    flex: 0 0 auto;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: #F6C945;
-    box-shadow: 0 0 0 3px rgba(246, 201, 69, 0.22), 0 0 10px rgba(246, 201, 69, 0.55);
-  }
-  .hero .eyebrow-dot::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: 50%;
-    background: #F6C945;
-    opacity: 0.7;
-    animation: hero-eyebrow-pulse 1.6s ease-out infinite;
-  }
-  @keyframes hero-eyebrow-pulse {
-    0% { transform: scale(1); opacity: 0.7; }
-    100% { transform: scale(2.4); opacity: 0; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .hero .eyebrow-dot::before { animation: none; opacity: 0; }
-  }
-  .hero .lead { color: var(--on-dark); max-width: 38rem; margin-bottom: 16px; }
-  .hero-grid { display: grid; grid-template-columns: 1.28fr 0.72fr; gap: 28px; align-items: center; }
-  .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .door { display: flex; flex-direction: column; }
-  .door .btn { width: 100%; min-height: 56px; padding-left: 16px; padding-right: 16px; }
-  .hero .doors { grid-template-columns: 1fr 1fr; max-width: none; }
-  .hero .door .btn { min-height: 56px; }
-  .hero .cta-note { color: var(--on-dark-soft); }
-  .hero-call { margin: 28px 0 0; }
-  .hero .hero-call { margin-top: 16px; }
-  .hero-call a { color: var(--gold); font-weight: 700; text-decoration: none; }
-  .hero-call a:hover { color: var(--gold-hover); }
-  .hero-card {
-    background: var(--light);
-    color: var(--ink);
-    border-radius: 14px;
-    padding: 12px 12px 14px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
-  }
-  .hero-card img {
-    width: 100%; height: auto; border-radius: 8px;
-    border: 1px solid var(--line-strong); background: var(--white);
-  }
-  .hero-card p { margin: 10px 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
-
-  .sample-label, .example-label {
-    display: inline-block; margin: 0 0 14px; padding: 4px 10px; border-radius: 999px;
-    border: 1px solid var(--line-strong); background: var(--white); color: var(--muted);
-    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
-  }
-  .postcard-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 8px 0 36px; }
-  .mail-card {
-    background: var(--white);
-    border: 1px solid var(--line-strong);
-    border-radius: 14px;
-    padding: 16px;
-    box-shadow: 0 10px 28px rgba(28, 27, 24, 0.06);
-    margin: 0;
-  }
-  .mail-card figcaption,
-  .mail-card .side-label {
-    display: block; margin: 0 0 12px; color: var(--ink); font-size: 0.95rem; font-weight: 700;
-  }
-  .mail-card img {
-    width: 100%; height: auto; border-radius: 8px;
-    border: 1px solid var(--line); background: var(--light);
-  }
-  .mail-card .photo-caption {
-    margin: 10px 0 0; font-size: 0.82rem; color: var(--muted); text-align: center;
-  }
-  .print-run-label {
-    display: block;
-    width: fit-content;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  .print-run-card {
-    max-width: 440px;
-    margin: 0 auto 36px;
-    background: var(--white);
-    border: 1px solid var(--line-strong);
-    border-radius: 14px;
-    padding: 16px;
-    box-shadow: 0 10px 28px rgba(28, 27, 24, 0.06);
-  }
-  .print-run-card img {
-    width: 100%;
-    height: auto;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: var(--light);
-    object-fit: contain;
-  }
-  .print-run-card figcaption {
-    margin: 12px 0 0;
-    font-size: 0.9rem;
-    color: var(--muted);
-    text-align: center;
-    line-height: 1.45;
-  }
-  .cost-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 0 0 28px; }
-  .cost-box {
-    background: var(--white); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 22px 24px;
-  }
-  .cost-box.shared { border-color: var(--charcoal); }
-  .cost-box p { margin: 0; }
-  .cost-kicker { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-  .cost-figure { font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 750; color: var(--ink); line-height: 1.15; margin-bottom: 6px; }
-  .plain-list { margin: 0 0 28px; padding: 0; list-style: none; max-width: 40rem; }
-  .plain-list li { position: relative; padding: 0 0 12px 18px; }
-  .plain-list li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--charcoal); }
-
-  .google-copy { max-width: 44rem; margin: 0 auto; }
-  .google-copy .plain-list { max-width: none; }
-
-  .entry-strip {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 28px;
-  }
-  .entry {
-    background: var(--white); border: 1px solid var(--line-strong); border-radius: var(--radius);
-    padding: 20px 22px; display: flex; flex-direction: column; gap: 8px;
-  }
-  .entry h3 { margin: 0; }
-  .entry p { margin: 0; }
-  .entry .btn { align-self: flex-start; margin-top: 8px; }
-  .menu-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .menu-card {
-    background: var(--white); border: 1px solid var(--line-strong); border-radius: var(--radius);
-    padding: 22px 18px; display: flex; flex-direction: column; min-height: 100%;
-  }
-  .menu-card.featured { border-color: var(--charcoal); box-shadow: 0 12px 28px rgba(28, 27, 24, 0.08); }
-  .menu-card h3 { font-size: 1.02rem; min-height: 3.6em; margin-bottom: 8px; }
-  .badge {
-    display: inline-flex; align-items: center; align-self: flex-start; background: var(--charcoal); color: var(--gold);
-    font-size: 0.62rem; font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
-    padding: 5px 8px; border-radius: 999px; margin-bottom: 10px; min-height: 28px; line-height: 1.2;
-    max-width: 100%; white-space: nowrap;
-  }
-  .price { font-size: 2.7rem; font-weight: 800; color: var(--ink); line-height: 1; margin: 8px 0 6px; letter-spacing: -0.03em; }
-  .price small { display: inline; font-size: 0.98rem; font-weight: 700; color: var(--muted); margin-left: 4px; letter-spacing: 0; }
-  .menu-card p { font-size: 0.95rem; }
-  .menu-card .btn { margin-top: auto; width: 100%; min-height: 48px; white-space: nowrap; }
-  .menu-foot { margin-top: 22px; color: var(--muted); }
-
-  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .step {
-    background: var(--white); border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 22px 18px;
-  }
-  .step-num { display: block; font-size: 0.85rem; font-weight: 750; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 10px; }
-  .step h3 { margin-bottom: 8px; }
-  .step p { margin: 0; font-size: 0.98rem; }
-
-  section.founder {
-    background: var(--light);
-    padding-top: 96px;
-    padding-bottom: 96px;
-  }
-  .founder-intro { text-align: center; margin: 0 auto 40px; }
-  .founder-pill {
-    display: inline-flex; align-items: center; justify-content: center;
-    margin: 0 0 18px; padding: 7px 16px; min-height: 34px;
-    border-radius: 999px; background: var(--white); border: 1px solid var(--line);
-    color: var(--ink); font-size: 0.92rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2;
-  }
-  section.founder h2 {
-    margin: 0; color: var(--ink); font-weight: 800;
-    font-size: clamp(2.7rem, 7vw, 4.35rem); letter-spacing: -0.045em; line-height: 0.98;
-  }
-  .founder-card { max-width: 440px; margin: 0 auto; }
-  .founder-frame {
-    background: var(--white); padding: 10px; border-radius: 20px;
-    border: 1px solid rgba(28, 27, 24, 0.06);
-    box-shadow: 0 18px 40px rgba(28, 27, 24, 0.08);
-  }
-  .founder-frame img {
-    width: 100%; height: auto; aspect-ratio: 3 / 4;
-    object-fit: cover; object-position: center top; border-radius: 12px;
-  }
-  .founder-meta { margin-top: 18px; text-align: left; }
-  .founder-name {
-    margin: 0; color: var(--ink); font-size: 1.22rem; font-weight: 700;
-    letter-spacing: -0.02em; line-height: 1.25;
-  }
-  .founder-role { margin: 4px 0 0; color: var(--muted); font-size: 1rem; font-weight: 500; }
-  .policy { max-width: 760px; }
-  .policy h3 { margin-top: 26px; }
-  .policy h3:first-of-type { margin-top: 0; }
-
-  section.faq { background: var(--charcoal); color: var(--on-dark); }
-  section.faq h2 { color: #FFFFFF; }
-  section.faq .section-intro, section.faq .faq-list p { color: var(--on-dark-soft); }
-  section.faq a { color: var(--gold); }
-  .faq-list { display: flex; flex-direction: column; gap: 12px; max-width: 780px; }
-  .faq-list details {
-    background: var(--charcoal-card); border: 1px solid var(--charcoal-line); border-radius: var(--radius);
-  }
-  .faq-list summary {
-    cursor: pointer; font-weight: 700; color: #FFFFFF; padding: 16px 48px 16px 18px;
-    list-style: none; position: relative; min-height: 48px;
-  }
-  .faq-list summary::-webkit-details-marker { display: none; }
-  .faq-list summary::marker { content: ""; }
-  .faq-list summary::after {
-    content: "+"; position: absolute; right: 18px; top: 14px; color: var(--on-dark); font-size: 1.25rem; line-height: 1;
-  }
-  .faq-list details[open] summary::after { content: "-"; }
-  .faq-list details p { margin: 0; padding: 0 18px 16px; }
-  .faq-list summary:hover { color: var(--gold); }
-
-  section.final { background: var(--charcoal); color: var(--on-dark-soft); }
-  section.final h2 { color: #FFFFFF; }
-  .final-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: start; }
-  section.final .cta-note { color: var(--on-dark-soft); }
-  address { font-style: normal; line-height: 1.7; }
-  address strong { color: var(--ink); }
-  section.final address strong, section.final address { color: var(--on-dark); }
-  section.final a { color: var(--gold); }
-  section.final a.btn { color: var(--black); }
-  section.final a.btn:hover { color: var(--black); }
-  section.final a.btn.outline-light { color: var(--on-dark); }
-  section.final a.btn.outline-light:hover { color: #FFFFFF; }
-  .nap-label { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-  section.final .nap-label { color: var(--on-dark-soft); }
-  .map-embed { margin-top: 36px; }
-  .map-embed iframe { width: 100%; height: 280px; border: 0; border-radius: 10px; display: block; }
-
-  footer.site { background: var(--black); color: var(--on-dark-soft); padding: 40px 0; font-size: 0.95rem; }
-  footer.site strong { color: #FFFFFF; }
-  footer.site a { color: var(--gold); }
-  footer.site a:hover { color: var(--gold-hover); }
-  footer.site .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; }
-  footer.site p { margin: 0 0 4px; }
-  footer.site .foot-links { max-width: 38rem; }
-  footer.site .foot-links a { display: inline-block; margin: 0 16px 8px 0; }
-
-  @media (max-width: 980px) {
-    .menu-grid, .steps { grid-template-columns: 1fr 1fr; }
-    .hero-grid, .final-grid, .postcard-pair { grid-template-columns: 1fr; gap: 32px; }
-    .hero h1 { max-width: none; font-size: clamp(2.75rem, 5.2vw, 4.75rem); line-height: 0.98; }
-    .menu-card h3 { min-height: 0; }
-    .badge { min-height: 0; white-space: normal; }
-  }
-  @media (max-width: 820px) {
-    section { padding: 64px 0; }
-    .hero { padding: 36px 0 40px; }
-    .hero h1 { font-size: 2.75rem; line-height: 0.98; }
-    .doors, .cost-row, .entry-strip { grid-template-columns: 1fr; }
-    .hero .doors { grid-template-columns: 1fr; }
-    .hero-grid { grid-template-columns: 1fr; }
-    .bar { justify-content: center; }
-    nav.main ul { justify-content: center; gap: 2px 16px; }
-    header.site { position: static; }
-    section.founder { padding-top: 72px; padding-bottom: 72px; }
-    .founder-intro { margin-bottom: 32px; }
-  }
-  .what-we-do { background: var(--white); padding-top: 96px; padding-bottom: 96px; }
-  .what-we-do h2 {
-    text-align: center;
-    font-weight: 750;
-    margin: 0 0 40px;
-  }
-  .what-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    max-width: 980px;
-    margin: 0 auto;
-  }
-  .what-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 18px;
-    min-height: 148px;
-    padding: 28px 26px;
-    background: #F5F2EC;
-    border: 1px solid #E4DCCB;
-    border-radius: 18px;
-    text-decoration: none;
-    color: var(--ink);
-    box-shadow: 0 8px 20px rgba(28, 27, 24, 0.04);
-    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
-  }
-  .what-card:hover {
-    transform: translateY(-4px);
-    background: #FFFFFF;
-    border-color: var(--line-strong);
-    box-shadow: 0 16px 32px rgba(28, 27, 24, 0.1);
-    color: var(--ink);
-  }
-  .what-card strong {
-    font-size: 1.28rem;
-    font-weight: 750;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-  }
-  .what-card span {
-    color: var(--muted);
-    font-weight: 650;
-  }
-
-  @media (max-width: 820px) {
-    .what-we-do { padding-top: 72px; padding-bottom: 72px; }
-    .what-grid { grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 560px) {
-    body { font-size: 16px; }
-    .wrap { padding: 0 18px; }
-    .menu-grid, .steps { grid-template-columns: 1fr; }
-    .btn, .door .btn, .menu-card .btn, .entry .btn { width: 100%; }
-    .actions, .doors { flex-direction: column; }
-    .hero { padding: 28px 0 32px; }
-    .hero h1 { font-size: 2.75rem; line-height: 0.98; }
-    .hero .eyebrow { font-size: 0.75rem; letter-spacing: 0.12em; }
-    .menu-card .btn { white-space: normal; }
-    .what-we-do { padding-top: 64px; padding-bottom: 64px; }
-    .what-we-do h2 { margin-bottom: 28px; }
-    .what-grid { grid-template-columns: 1fr; gap: 14px; }
-    .what-card { min-height: 0; padding: 24px 22px; }
-    section.founder { padding-top: 64px; padding-bottom: 64px; }
-    section.founder h2 { font-size: clamp(2.55rem, 12vw, 3.35rem); }
-    .founder-frame { padding: 8px; border-radius: 18px; }
-    .founder-frame img { border-radius: 12px; }
-  }
-
-  /* Site-wide hamburger header */
-  header.site {
-    background: #111214;
-    border-bottom: 1px solid #34383F;
-    position: sticky;
-    top: 0;
-    z-index: 40;
-  }
-  header.site .bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    min-height: 68px;
-    flex-wrap: nowrap;
-    padding-top: 10px;
-    padding-bottom: 10px;
-    position: relative;
-  }
-  header.site .brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-weight: 700;
-    font-size: 1.25rem;
-    color: #F4F1EA;
-    text-decoration: none;
-    letter-spacing: -0.01em;
-  }
-  header.site .brand:hover { color: #F4F1EA; }
-  header.site .brand span { color: #F5B800; }
-  .menu-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    margin: 0;
-    padding: 0;
-    border: 1px solid #34383F;
-    border-radius: 10px;
-    background: #181A1F;
-    color: #FBFAF7;
-    cursor: pointer;
-    flex: 0 0 auto;
-  }
-  .menu-toggle:hover { border-color: #F5B800; }
-  .menu-toggle-box {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    width: 20px;
-    height: 14px;
-  }
-  .menu-toggle-box span {
-    display: block;
-    height: 2px;
-    width: 100%;
-    background: #FBFAF7;
-    border-radius: 2px;
-    transition: transform 0.18s ease, opacity 0.18s ease;
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(1) {
-    transform: translateY(6px) rotate(45deg);
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(2) {
-    opacity: 0;
-  }
-  .menu-toggle[aria-expanded="true"] .menu-toggle-box span:nth-child(3) {
-    transform: translateY(-6px) rotate(-45deg);
-  }
-  .site-menu {
-    position: absolute;
-    top: calc(100% + 8px);
-    right: 24px;
-    width: min(320px, calc(100vw - 36px));
-    background: #181A1F;
-    border: 1px solid #34383F;
-    border-radius: 14px;
-    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.38);
-    z-index: 50;
-  }
-  .site-menu[hidden] { display: none; }
-  .site-menu-inner {
-    display: flex;
-    flex-direction: column;
-    padding: 14px 12px 12px;
-    max-height: min(78vh, 640px);
-    overflow: auto;
-  }
-  .site-menu-label {
-    margin: 10px 10px 4px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: #F6C945;
-  }
-  .site-menu-label:first-child { margin-top: 2px; }
-  .site-menu a {
-    display: flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 8px 10px;
-    border-radius: 8px;
-    color: #FBFAF7;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.98rem;
-  }
-  .site-menu a:hover,
-  .site-menu a:focus-visible {
-    background: #1F2228;
-    color: #F5B800;
-  }
-    .site-menu-text { margin-top: 8px; }
-  .site-menu-call {
-    margin-top: 10px;
-    justify-content: center;
-    background: #F5B800 !important;
-    color: #111214 !important;
-    font-weight: 700 !important;
-  }
-  .site-menu-call:hover,
-  .site-menu-call:focus-visible {
-    background: #FFC928 !important;
-    color: #111214 !important;
-  }
-  header.site .nav.bar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-left: 32px;
-    padding-right: 32px;
-  }
-  @media (max-width: 820px) {
-    header.site { position: sticky; top: 0; }
-    header.site .bar { justify-content: space-between; }
-    header.site .nav.bar { padding-left: 20px; padding-right: 20px; }
-    .site-menu { right: 18px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .menu-toggle-box span { transition: none; }
-  }
-
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   "name": "Motley Future",
   "url": "https://motleyfuture.com",
-  "description": "Google Ads, Meta Ads, SEO, Local SEO, Google Business Profile Cleanup, AI SEO, and 9x12 postcard advertising for businesses in San Jose and the United States.",
+  "description": "Motley Future helps local businesses get more calls from Google Maps, search, ads, and a 9x12 postcard.",
   "email": "richard@motleyfuture.com",
   "telephone": "+1-408-777-6145",
-  "founder": {
-    "@type": "Person",
-    "name": "Richard Reichardt"
-  },
+  "founder": { "@type": "Person", "name": "Richard Reichardt" },
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "San Jose",
     "addressRegion": "CA",
     "addressCountry": "US"
-  },
-  "areaServed": [
-    {
-      "@type": "City",
-      "name": "San Jose",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "California"
-      }
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Bay Area",
-      "containedInPlace": {
-        "@type": "State",
-        "name": "California"
-      }
-    },
-    {
-      "@type": "Country",
-      "name": "United States"
-    }
-  ],
-  "knowsAbout": [
-    "Google Ads",
-    "Meta Ads",
-    "SEO",
-    "Local SEO",
-    "AI SEO",
-    "Google Business Profile optimization"
-  ],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Motley Future services",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Google Ads done for you",
-          "url": "https://motleyfuture.com/services/google-ads/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Meta Ads done for you",
-          "url": "https://motleyfuture.com/services/meta-ads/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "SEO done for you",
-          "url": "https://motleyfuture.com/services/seo/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Local SEO done for you",
-          "url": "https://motleyfuture.com/services/local-seo/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "One-Time Google Business Profile Cleanup",
-          "url": "https://motleyfuture.com/google-business-profile-optimization-san-jose/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Standalone AI SEO",
-          "url": "https://motleyfuture.com/services/ai-seo/"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "9x12 Postcard Ad",
-          "url": "https://motleyfuture.com/9x12-postcard/"
-        }
-      }
-    ]
-  },
-  "sameAs": [
-    "https://maps.google.com/?cid=6599560075403608722"
-  ],
-  "hasMap": "https://maps.google.com/?cid=6599560075403608722"
+  }
 }
 </script>
-<link rel="stylesheet" href="/assets/quick-request.css">
+<meta name="google-site-verification" content="b_dX45Ev_jVknMuU0ExmFkohafUnb5Ug_zgOWguKXnw">
+<meta name="google-site-verification" content="43qPshUlXhhBG31NhDSsJx1l921E9ODI6mdZ7UIE00o">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-
 <header class="site">
   <div class="wrap bar">
-    <a class="brand" href="/">Motley <span>Future</span></a>
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">MF</span>Motley Future</a>
+    <nav class="nav-desktop" aria-label="Main">
+      <a class="text-link" href="/#what-i-do">Services</a>
+      <a class="btn btn-small" href="/free-tips/">Free Tips</a>
+    </nav>
     <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
-      <span class="menu-toggle-box" aria-hidden="true">
-        <span></span>
-        <span></span>
-        <span></span>
-      </span>
+      <span class="menu-toggle-box" aria-hidden="true"><span></span><span></span><span></span></span>
     </button>
     <nav id="site-menu" class="site-menu" aria-label="Main" hidden>
       <div class="site-menu-inner">
-        <p class="site-menu-label">Services</p>
-        <a href="/services/google-ads/">Google Ads</a>
-        <a href="/services/meta-ads/">Meta Ads</a>
-        <a href="/services/seo/">SEO</a>
+        <a href="/#what-i-do">Services</a>
         <a href="/services/local-seo/">Local SEO</a>
         <a href="/google-business-profile-optimization-san-jose/">Google Business Profile Cleanup</a>
+        <a href="/services/seo/">SEO</a>
         <a href="/services/ai-seo/">AI SEO</a>
+        <a href="/services/google-ads/">Google Ads</a>
+        <a href="/services/meta-ads/">Meta Ads</a>
         <a href="/9x12-postcard/">9x12 Postcard</a>
-        <p class="site-menu-label">Pages</p>
-        <a href="/faq/">FAQ</a>
-        <a href="/how-it-works/">How It Works</a>
-        <a href="/before-you-pay/">Before You Pay</a>
-        <a href="/#contact">Contact</a>
+        <a href="/free-tips/">Free Tips</a>
       </div>
     </nav>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero" id="top">
-    <div class="hero-watermark" aria-hidden="true">Motley Future</div>
-    <div class="wrap hero-grid">
-      <div>
-        <span class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>DELIVERED BY USPS</span>
-        <h1>Put your name on one giant postcard.<br>I’ll mail it to 5,000 homes.<em class="hero-accent">For a fraction of the USPS price.</em></h1>
-        <p class="lead">One business per industry, 16 spots total, and I can also help you get more calls from Google, Maps, AI search, and Google, Facebook, and Instagram ads without wasting ad spend.</p>
-        <div class="doors">
-          <div class="door">
-            <a class="btn" href="#postcard">See the 9x12 postcard</a>
-            <p class="cta-note">One business per industry. 16 spots total.</p>
-          </div>
-          <div class="door">
-            <a class="btn outline-light" href="#contact" data-request="Free Google Business Profile Audit">Get a Free Google Business Profile Audit</a>
-            <p class="cta-note">Send your company name and Maps link. No SEO know-how needed.</p>
-          </div>
-        </div>
-      </div>
-      <aside class="hero-card">
-        <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard from my print partner">
-        <p>Example 9x12 card from my print partner</p>
-      </aside>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy-top">
+      <h1>Stop Being <span class="accent">Invisible</span> on Google</h1>
     </div>
-  </section>
-
-  <section class="white" id="postcard" aria-labelledby="postcard-title">
-    <div class="wrap">
-      <span class="eyebrow">The 9x12 postcard</span>
-      <h2 id="postcard-title">One giant postcard. 16 spots. One business per industry.</h2>
-      <p class="section-intro">A shared card mailed to 5,000 South San Jose homes. If you are the roofer on the card, no other roofer is. Mailing a giant 9x12 card alone costs thousands. A spot on my shared card is a fraction of solo USPS postage. See pricing on the <a class="text-link" href="/9x12-postcard/">9x12 postcard page</a>, then email me to check if your industry is still open.</p>
-      <p class="sample-label">Example 9x12 card from my print partner</p>
-      <div class="postcard-pair">
-        <figure class="mail-card">
-          <figcaption>Front</figcaption>
-          <img src="/assets/9x12-postcard-front.webp" width="1920" height="1438" alt="Front of an example 9x12 postcard from my print partner">
-          <p class="photo-caption">Example 9x12 card from my print partner</p>
-        </figure>
-        <figure class="mail-card">
-          <figcaption>Back</figcaption>
-          <img src="/assets/9x12-postcard-back.webp" width="1920" height="1438" alt="Back of an example 9x12 postcard from my print partner">
-          <p class="photo-caption">Example 9x12 card from my print partner</p>
-        </figure>
+    <aside class="hero-card">
+      <div class="maps-mock" aria-hidden="true">
+        <p class="maps-query">your service + your town</p>
+        <div class="maps-row"><span class="maps-pin">1</span><div><div class="maps-name">Business A</div><div class="maps-meta">Lots of reviews</div></div><div class="maps-calls">Gets the calls</div></div>
+        <div class="maps-row"><span class="maps-pin">2</span><div><div class="maps-name">Business B</div><div class="maps-meta">Lots of reviews</div></div><div class="maps-calls">Gets the calls</div></div>
+        <div class="maps-row"><span class="maps-pin">3</span><div><div class="maps-name">Business C</div><div class="maps-meta">Lots of reviews</div></div><div class="maps-calls">Gets the calls</div></div>
+        <p class="maps-rest">Everyone else sits behind More places. Hard to find.</p>
       </div>
+      <h2>The top 3 get the calls.</h2>
+      <p>When people nearby search Google for what you do, those three businesses on the map get the calls. Everyone else is basically invisible.</p>
+      <p>There are two ways in. Pay Google for ads, and vanish the day you stop paying. Or earn the organic top 3, so Google shows you because you are the best match.</p>
+      <p>You can do the work yourself with the 3 free tips. Or skip the work and have me handle it, so your business is not invisible on Google.</p>
+    </aside>
+    <div class="hero-copy-bottom">
+      <p class="hero-sub">The top 3 on Google Maps get the calls. That is where you want to be.</p>
+      <p class="hero-strong">Enter your email and phone below to get 3 free tips you can use today.</p>
+      <form class="ebook-form" data-source="hero" action="https://933e078d.sibforms.com/serve/MUIFAD2kQS9j_ezaMPUZCriWBalVsv2aNVDyJICOleRn4bp39wFjpH8m4vNouBKhJ_GqHd3w1-h0lrXDCVHTxxdZ4q6k1AYgSbUwrUt9Iua7hWoYXkcHoOZ1Y6DIcon9bCRLhTae-KWzZQKm7ahVV-DjW2797YtHkr4BdprOPUqesNIIh941dZq5kIdQrGHYxbibVRAnl2lztueHbw==" method="POST" novalidate>
+  <label>Email
+    <input name="EMAIL" type="email" autocomplete="email" placeholder="name@email.com" required>
+  </label>
+  <label>Phone number
+    <input name="SMS" type="tel" autocomplete="tel" inputmode="tel" placeholder="(408) 555-0100" required>
+  </label>
+  <input type="hidden" name="SMS__COUNTRY_CODE" value="+1">
+  <label class="hp" aria-hidden="true">Leave blank
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off">
+  </label>
+  <input type="hidden" name="locale" value="en">
+  <input type="hidden" name="html_type" value="simple">
+  <label class="consent">
+    <input name="sms_consent" type="checkbox" required>
+    <span>By entering your phone number, you agree to get the free guide link by text. Reply STOP anytime.</span>
+  </label>
+  <p class="form-error" hidden></p>
+  <button class="btn btn-block" type="submit">Send Me the 3 Free Tips</button>
+</form>
+    </div>
+  </div>
+</section>
 
-      <p class="sample-label print-run-label">Example print run</p>
-      <figure class="print-run-card">
-        <img src="/assets/9x12-eddm-print-run-example.webp" width="512" height="683" alt="Example of stacked 9x12 EDDM postcards bundled for USPS mailing" decoding="async">
-        <figcaption>Example of a 5,000-piece 9x12 EDDM print run bundled for USPS.</figcaption>
-      </figure>
+<section class="section" id="what-i-fix">
+  <div class="wrap">
+    <h2 class="section-title">What I Fix First</h2>
+    <div class="fix-grid">
+      <article class="card">
+        <h3>Your Google listing</h3>
+        <p>I fill out the free listing Google shows on Maps: services, photos, hours, and a steady ask for reviews.</p>
+      </article>
+      <article class="card">
+        <h3>Your website</h3>
+        <p>I make the site say what you do and where you do it, so Google and customers get the same clear answer.</p>
+      </article>
+      <article class="card">
+        <h3>Your local listings</h3>
+        <p>I check that your name, address, and phone match on the other sites Google uses to confirm you are real.</p>
+      </article>
+    </div>
+  </div>
+</section>
 
-      <div class="cost-row">
-        <div class="cost-box">
-          <p class="cost-kicker">Mailing a 9x12 alone</p>
-          <p class="cost-figure">Thousands</p>
-          <p>Mailing a giant 9x12 card alone costs thousands.</p>
-        </div>
-        <div class="cost-box shared">
-          <p class="cost-kicker">Your spot on the shared card</p>
-          <p class="cost-figure">A fraction</p>
-          <p>A shared spot is a fraction of solo USPS postage. Pricing is on the <a class="text-link" href="/9x12-postcard/">9x12 postcard page</a>. Email me to check if your industry is still open.</p>
-        </div>
-      </div>
-      <ul class="plain-list">
-        <li>A 9x12 card is bigger than the rest of the mail, so it acts as a giant billboard in 5,000 homes.</li>
-        <li>If you are the roofer on the card, no other roofer is.</li>
-        <li>You see a free preview of your spot before any money is due.</li>
+<section class="section" id="founder">
+  <div class="wrap">
+    <div class="founder-intro">
+      <p class="pill">Founder</p>
+      <h2>Meet the founder</h2>
+    </div>
+    <figure class="founder-card">
+      <img src="/hardest-working-seo-expert-san-jose/richard-reichardt-900.webp" width="900" height="1200" alt="Richard Reichardt, founder of Motley Future">
+      <figcaption class="founder-meta">
+        <p class="founder-name">Richard Reichardt</p>
+        <p class="founder-role">Founder</p>
+      </figcaption>
+    </figure>
+    <p class="founder-copy">I help local businesses get more calls when nearby customers search on Google. If you want the tips, grab the free guide. If you want the work done, email me.</p>
+  </div>
+</section>
+
+<section class="section" id="what-i-do">
+  <div class="wrap">
+    <h2 class="section-title">What I do</h2>
+    <div class="what-grid">
+      <a class="card what-card" href="/services/local-seo/"><strong>Local SEO</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/google-business-profile-optimization-san-jose/"><strong>Google Business Profile Cleanup</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/services/seo/"><strong>SEO</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/services/ai-seo/"><strong>AI SEO</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/services/google-ads/"><strong>Google Ads</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/services/meta-ads/"><strong>Meta Ads</strong><span>Learn more</span></a>
+      <a class="card what-card" href="/9x12-postcard/"><strong>9x12 Postcard</strong><span>Learn more</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="free-tips">
+  <div class="wrap">
+    <div class="free-card">
+      <div class="icon-cap" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 9.5 12 5l9 4.5-9 4.5L3 9.5Z" stroke="white" stroke-width="1.6"/><path d="M7 12.2v4.1c0 .8 2.2 2.2 5 2.2s5-1.4 5-2.2v-4.1" stroke="white" stroke-width="1.6"/><path d="M21 10v6" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <p class="pill">Free stuff</p>
+      <h2>3 Tips to Stop Being <span class="accent">Invisible</span> on Google</h2>
+      <p>Get a free guide with the first three things I do when I start helping a local business show up on Google Maps.</p>
+      <p>No technical know-how needed.</p>
+      <p>Enter your email and phone and the guide is ready on the next page.</p>
+      <form class="ebook-form" data-source="free-card" action="https://933e078d.sibforms.com/serve/MUIFAD2kQS9j_ezaMPUZCriWBalVsv2aNVDyJICOleRn4bp39wFjpH8m4vNouBKhJ_GqHd3w1-h0lrXDCVHTxxdZ4q6k1AYgSbUwrUt9Iua7hWoYXkcHoOZ1Y6DIcon9bCRLhTae-KWzZQKm7ahVV-DjW2797YtHkr4BdprOPUqesNIIh941dZq5kIdQrGHYxbibVRAnl2lztueHbw==" method="POST" novalidate>
+  <label>Email
+    <input name="EMAIL" type="email" autocomplete="email" placeholder="name@email.com" required>
+  </label>
+  <label>Phone number
+    <input name="SMS" type="tel" autocomplete="tel" inputmode="tel" placeholder="(408) 555-0100" required>
+  </label>
+  <input type="hidden" name="SMS__COUNTRY_CODE" value="+1">
+  <label class="hp" aria-hidden="true">Leave blank
+    <input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off">
+  </label>
+  <input type="hidden" name="locale" value="en">
+  <input type="hidden" name="html_type" value="simple">
+  <label class="consent">
+    <input name="sms_consent" type="checkbox" required>
+    <span>By entering your phone number, you agree to get the free guide link by text. Reply STOP anytime.</span>
+  </label>
+  <p class="form-error" hidden></p>
+  <button class="btn btn-block" type="submit">Send Me the 3 Free Tips</button>
+</form>
+    </div>
+  </div>
+</section>
+<section class="section-tight">
+  <div class="wrap">
+    <div class="skip-card">
+      <div class="icon-cap" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 9.5 12 5l9 4.5-9 4.5L3 9.5Z" stroke="white" stroke-width="1.6"/><path d="M7 12.2v4.1c0 .8 2.2 2.2 5 2.2s5-1.4 5-2.2v-4.1" stroke="white" stroke-width="1.6"/><path d="M21 10v6" stroke="white" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <p class="pill">Skip The Work</p>
+      <h2>Want Me To <span class="accent">Do This For You?</span></h2>
+      <p>These 3 tips get you started. Showing up in the top 3 takes steady work. If you would rather spend your time running the business, I can handle it.</p>
+      <ul>
+        <li>Google Business Profile Cleanup, $497 one time</li>
+        <li>Ongoing Local SEO, starting at $497 a month</li>
+        <li>Month to month. Email me and we start from there.</li>
       </ul>
       <div class="actions">
-        <a class="btn" href="#contact" data-request="Free 9x12 Postcard Preview">Get my free preview</a>
-        <a class="btn outline" href="/9x12-postcard/">Full postcard details</a>
-      </div>
-      <p class="cta-note">Send your logo, phone or website, and offer. I send back a preview of your spot.</p>
-    </div>
-  </section>
-
-  <section class="what-we-do white" id="what-we-do" aria-labelledby="what-we-do-title">
-    <div class="wrap">
-      <h2 id="what-we-do-title">What Motley Future does for you</h2>
-      <div class="what-grid">
-        <a class="what-card" href="/services/google-ads/">
-          <strong>Google Ads</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/services/meta-ads/">
-          <strong>Meta Ads</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/services/seo/">
-          <strong>SEO</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/services/local-seo/">
-          <strong>Local SEO</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/google-business-profile-optimization-san-jose/">
-          <strong>Google Business Profile Cleanup</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/services/ai-seo/">
-          <strong>AI SEO</strong>
-          <span>Learn more →</span>
-        </a>
-        <a class="what-card" href="/9x12-postcard/">
-          <strong>9x12 Postcard</strong>
-          <span>Learn more →</span>
-        </a>
+        <a class="btn" href="mailto:richard@motleyfuture.com?subject=I%20want%20you%20to%20do%20this%20for%20me">Email Richard</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="founder" id="proof" aria-labelledby="who-title">
-    <div class="wrap">
-      <div class="founder-intro">
-        <p class="founder-pill">Founder</p>
-        <h2 id="who-title">Meet the founder</h2>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">MF</span>Motley Future</a>
+        <p class="tagline">Get found when nearby customers search.<br>Built for local businesses.</p>
       </div>
-      <figure class="founder-card">
-        <div class="founder-frame">
-          <img src="/hardest-working-seo-expert-san-jose/hardest-working-seo-expert-san-jose.jpg" width="900" height="1200" alt="Richard Reichardt" decoding="async">
+      <div>
+        <h2>Legal</h2>
+        <div class="foot-links">
+          <a href="/terms/">Terms of Service</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/free-tips/">Free Tips</a>
         </div>
-        <figcaption class="founder-meta">
-          <p class="founder-name">Richard Reichardt</p>
-          <p class="founder-role">Founder</p>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="final" id="contact" aria-labelledby="contact-title">
-    <div class="wrap final-grid">
-      <div>
-        <h2 id="contact-title">So, let's get you more calls.</h2>
-        <p>Fill in the quick request, then email it or copy it. I will show you the work before you pay.</p>
-        <form class="quick-request" id="quick-request" data-default-intent="Free 9x12 Postcard Preview">
-          <h3>Quick Request</h3>
-          <p class="quick-request-lead">This form stays on your device. Email or copy the request so nothing gets dropped.</p>
-          <div class="quick-request-grid">
-            <label>Your Name
-              <input name="name" type="text" autocomplete="name" required>
-            </label>
-            <label>Business Name
-              <input name="business" type="text" autocomplete="organization" required>
-            </label>
-            <label>Phone or Email
-              <input name="contact" type="text" autocomplete="tel" required>
-            </label>
-            <label>What you want
-              <select name="intent" required>
-                <option value="Free 9x12 Postcard Preview">Free 9x12 Postcard Preview</option>
-                <option value="Free Google Business Profile Audit">Free Google Business Profile Audit</option>
-                <option value="Google Business Profile Cleanup">Google Business Profile Cleanup</option>
-                <option value="Google Ads Quote">Google Ads Quote</option>
-                <option value="Meta Ads Quote">Meta Ads Quote</option>
-                <option value="SEO Quote">SEO Quote</option>
-                <option value="Local SEO Quote">Local SEO Quote</option>
-                <option value="AI SEO Quote">AI SEO Quote</option>
-              </select>
-            </label>
-          </div>
-          <label>Short note (optional)
-            <textarea name="note" rows="3" placeholder="Logo, Maps link, offer, or anything else I should know"></textarea>
-          </label>
-          <p class="quick-request-error" hidden></p>
-          <div class="quick-request-actions">
-            <button type="submit" class="btn quick-request-email">Email Richard This Request</button>
-            <button type="button" class="quick-request-copy">Copy Request to Clipboard</button>
-          </div>
-          <p class="quick-request-status" aria-live="polite"></p>
-        </form>
       </div>
       <div>
-        <p class="nap-label">Business details</p>
+        <h2>Motley Future</h2>
         <address>
-          <strong>Richard Reichardt</strong><br>
-          Motley Future<br>
+          Richard Reichardt<br>
           San Jose, CA<br>
-          Email: <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
+          <a href="tel:+14087776145">(408) 777-6145</a><br>
+          <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a>
         </address>
       </div>
     </div>
-    <div class="wrap map-embed">
-      <iframe src="https://maps.google.com/maps?cid=6599560075403608722&amp;output=embed" title="Motley Future on Google Maps" loading="lazy"></iframe>
-      <p style="margin:8px 0 0;"><a href="https://maps.google.com/?cid=6599560075403608722">Open Motley Future on Google Maps</a></p>
-    </div>
-  </section>
-</main>
-
-<footer class="site">
-  <div class="wrap foot">
-    <div>
-      <p><strong>Richard Reichardt</strong> · Motley Future</p>
-      <p>San Jose, CA</p>
-      <p>(408) 777-6145</p>
-      <p><a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
-    </div>
-    <div class="foot-links">
-      <a href="#what-we-do">Services</a>
-      <a href="/services/google-ads/">Google Ads</a>
-      <a href="/services/meta-ads/">Meta Ads</a>
-      <a href="/services/seo/">SEO</a>
-      <a href="/services/local-seo/">Local SEO</a>
-      <a href="/google-business-profile-optimization-san-jose/">Google Business Profile Cleanup</a>
-      <a href="/services/ai-seo/">AI SEO</a>
-      <a href="/9x12-postcard/">9x12 South San Jose postcard</a>
-      <a href="/how-it-works/">How it works</a>
-      <a href="/before-you-pay/">Before You Pay</a>
-      <a href="/faq/">FAQ</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="/terms/">Terms</a>
-      <a href="#contact">Contact</a>
-      <a href="/hvac-seo-san-jose/">HVAC SEO in San Jose</a>
-      <a href="/google-business-profile-cleanup-for-hvac-companies/">Google Business Profile cleanup for HVAC companies</a>
-      <a href="/google-business-profile-optimization-san-jose/">Google Business Profile optimization</a>
-      <a href="/local-seo-bay-area-contractors/">Local SEO for Bay Area contractors</a>
-    </div>
+    <p class="foot-bottom">&copy; 2026 Motley Future. Owned by Richard Reichardt.</p>
   </div>
-  <div class="wrap"><p style="margin-top:20px">&copy; 2026 Motley Future. Owned by Richard Reichardt.</p></div>
 </footer>
-
-<script>
-(function () {
-  var toggle = document.querySelector(".menu-toggle");
-  var menu = document.getElementById("site-menu");
-  if (!toggle || !menu) return;
-
-  function setOpen(open) {
-    toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    if (open) menu.removeAttribute("hidden");
-    else menu.setAttribute("hidden", "");
-  }
-
-  function isOpen() {
-    return toggle.getAttribute("aria-expanded") === "true";
-  }
-
-  toggle.addEventListener("click", function (event) {
-    event.stopPropagation();
-    setOpen(!isOpen());
-  });
-
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && isOpen()) {
-      setOpen(false);
-      toggle.focus();
-    }
-  });
-
-  document.addEventListener("click", function (event) {
-    if (!isOpen()) return;
-    if (menu.contains(event.target) || toggle.contains(event.target)) return;
-    setOpen(false);
-  });
-
-  menu.addEventListener("click", function (event) {
-    var link = event.target.closest ? event.target.closest("a") : null;
-    if (link) setOpen(false);
-  });
-})();
-</script>
-<script src="/assets/quick-request.js" defer></script>
-
-<script src="/assets/header-scroll.js"></script>
+<script src="/assets/site.js" defer></script>
+<script src="/assets/ebook-form.js" defer></script>
 </body>
 </html>
