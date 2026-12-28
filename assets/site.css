@@ -7,6 +7,8 @@
   --pill: rgba(0, 0, 0, 0.04);
   --line: #222222;
   --white: #FFFFFF;
+  --gold: #8A6A00;
+  --gold-word: #7A5C00;
   --radius: 16px;
   --max: 1072px;
   --header-h: 72px;
@@ -112,24 +114,26 @@ header.site {
   gap: 10px;
   color: var(--ink);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 18px;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.03em;
+  line-height: 1;
 }
 
+.brand:hover { color: var(--ink); }
+
 .brand-mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 8px;
-  background: var(--ink);
-  color: var(--white);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: -0.04em;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex: 0 0 auto;
 }
+
+.brand-name { white-space: nowrap; }
+
+.brand-future { color: var(--gold-word); }
 
 .nav-desktop {
   display: flex;
