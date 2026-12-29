@@ -580,7 +580,7 @@ h2.section-title {
 .what-card {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   gap: 12px;
   min-height: 220px;
   text-decoration: none;
@@ -588,9 +588,22 @@ h2.section-title {
 }
 
 .what-card strong {
+  display: block;
   font-size: 20px;
   font-weight: 500;
   letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .what-card strong,
+  .service-grid .card h3 {
+    min-height: 2.4em;
+  }
+
+  .service-grid .card h3 {
+    line-height: 1.2;
+  }
 }
 
 .what-card p {
@@ -603,6 +616,7 @@ h2.section-title {
 .what-card span {
   color: var(--muted);
   font-size: 14px;
+  margin-top: auto;
 }
 
 .free-card,
