@@ -477,14 +477,51 @@ h2.section-title {
 .founder-meta { margin-top: 16px; text-align: center; }
 .founder-name { font-size: 18px; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
 .founder-role { margin: 4px 0 0; color: var(--muted); }
-.founder-copy {
-  max-width: 640px;
-  margin: 24px auto 0;
-  text-align: left;
-  color: var(--muted);
+.founder-more {
+  margin: 20px auto 0;
+  text-align: center;
 }
-.founder-copy p { margin: 0; }
-.founder-copy p + p { margin-top: 14px; }
+
+.founder-more a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: var(--pill);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.founder-more a:hover,
+.founder-more a:focus-visible {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--ink);
+}
+
+.about-copy h2 {
+  margin-top: 32px;
+}
+
+.about-copy h2:first-child {
+  margin-top: 0;
+}
+
+.about-copy ul {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.about-copy li + li {
+  margin-top: 8px;
+}
 
 .fix-grid,
 .what-grid,
