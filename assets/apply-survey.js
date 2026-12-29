@@ -2,7 +2,7 @@
   var TOTAL = 8;
   var OPTIN_EMAIL_KEY = "mf_optin_email";
   var OPTIN_SMS_KEY = "mf_optin_sms";
-  var SERVICE_LISTING = "Google Business Profile Optimization one time ($497)";
+  var SERVICE_GBP = "Google Business Profile Optimization one time ($497)";
   var SERVICE_MONTHLY = "Get more calls from Google every month";
   var SERVICE_GOOGLE_ADS = "Run Google Ads for me";
   var SERVICE_META_ADS = "Run Facebook and Instagram ads for me";
@@ -11,7 +11,7 @@
   var SOURCE_OTHER = "Somewhere else";
 
   var BUDGET = {};
-  BUDGET[SERVICE_LISTING] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_MONTHLY] = "Monthly work starts at $497 a month, month to month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
@@ -23,7 +23,7 @@
       id: "SURVEY_SERVICE",
       q: "What do you want help with first?",
       options: [
-        SERVICE_LISTING,
+        SERVICE_GBP,
         SERVICE_MONTHLY,
         SERVICE_GOOGLE_ADS,
         SERVICE_META_ADS,
