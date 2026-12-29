@@ -477,21 +477,30 @@ h2.section-title {
 .founder-meta { margin-top: 16px; text-align: center; }
 .founder-name { font-size: 18px; font-weight: 600; letter-spacing: -0.03em; margin: 0; }
 .founder-role { margin: 4px 0 0; color: var(--muted); }
-.founder-copy {
-  max-width: 560px;
-  margin: 24px auto 0;
-  text-align: center;
-  color: var(--muted);
-}
-
 .founder-more {
-  margin: 16px auto 0;
+  margin: 20px auto 0;
   text-align: center;
 }
 
 .founder-more a {
-  color: var(--muted-strong);
-  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 16px;
+  border-radius: 50px;
+  background: var(--pill);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.founder-more a:hover,
+.founder-more a:focus-visible {
+  background: rgba(0, 0, 0, 0.08);
+  color: var(--ink);
 }
 
 .about-copy h2 {
