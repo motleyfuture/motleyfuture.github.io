@@ -830,7 +830,16 @@ footer.site {
   line-height: 1.6;
 }
 
-.foot .tagline { color: var(--muted); margin-top: 12px; }
+.foot .foot-slogan {
+  margin: 18px 0 8px;
+  color: var(--ink);
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
+.foot .tagline { color: var(--muted); margin-top: 0; }
 
 .foot-links {
   display: flex;
@@ -993,6 +1002,15 @@ footer.site {
   color: var(--muted);
 }
 
+.apply-foot .foot-slogan {
+  margin: 0 0 8px;
+  color: var(--ink);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  line-height: 1.15;
+}
+
 .apply-foot a { color: var(--muted-strong); }
 
 .download-card .actions {
@@ -1060,6 +1078,7 @@ footer.site {
   .section h2.section-title { font-size: 32px; }
   .founder-intro h2 { font-size: 42px; }
   .fix-grid, .what-grid, .price-grid, .postcard-pair, .foot { grid-template-columns: 1fr; }
+  .foot .foot-slogan { font-size: 24px; margin-top: 16px; }
   .free-card, .skip-card, .download-card { padding: 40px 20px; }
   .page-hero { padding: 48px 0 12px; }
   .page-hero h1 { font-size: 34px; }
