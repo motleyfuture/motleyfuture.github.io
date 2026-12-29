@@ -1,6 +1,8 @@
 /* Live Brevo Free Tips form. Change this URL if the form endpoint is replaced. */
 const EBOOK_FORM_ENDPOINT = "https://933e078d.sibforms.com/serve/MUIFAD2kQS9j_ezaMPUZCriWBalVsv2aNVDyJICOleRn4bp39wFjpH8m4vNouBKhJ_GqHd3w1-h0lrXDCVHTxxdZ4q6k1AYgSbUwrUt9Iua7hWoYXkcHoOZ1Y6DIcon9bCRLhTae-KWzZQKm7ahVV-DjW2797YtHkr4BdprOPUqesNIIh941dZq5kIdQrGHYxbibVRAnl2lztueHbw==";
 const EBOOK_PDF = "/free-tips/motley-future-free-google-tips-ebook.pdf";
+const OPTIN_EMAIL_KEY = "mf_optin_email";
+const OPTIN_SMS_KEY = "mf_optin_sms";
 
 (function () {
   function digitsOnly(value) {
@@ -62,11 +64,18 @@ const EBOOK_PDF = "/free-tips/motley-future-free-google-tips-ebook.pdf";
     return "";
   }
 
+  function saveOptin(form) {
+    try {
+      sessionStorage.setItem(OPTIN_EMAIL_KEY, String(form.EMAIL.value || "").trim());
+      sessionStorage.setItem(OPTIN_SMS_KEY, usPhoneDigits(form.SMS.value));
+    } catch (e) {}
+  }
+
   function showSuccess(form) {
     var success = document.createElement("div");
     success.className = "form-success";
     success.setAttribute("role", "status");
-    success.innerHTML = '<p>Sent! Check your inbox for your Free Google Tips guide. You can also open the PDF right here:</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a>';
+    success.innerHTML = '<p>Check your inbox for your free tips and your 10% off.</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a><a class="form-quiet" href="/apply/">Want more calls sooner? Tell me about your business</a>';
     form.replaceWith(success);
   }
 
@@ -96,6 +105,7 @@ const EBOOK_PDF = "/free-tips/motley-future-free-google-tips-ebook.pdf";
       mode: "no-cors",
       body: brevoBody(form)
     }).then(function () {
+      saveOptin(form);
       showSuccess(form);
     }).catch(function () {
       if (button) button.disabled = false;
