@@ -2,7 +2,7 @@
   var TOTAL = 8;
   var OPTIN_EMAIL_KEY = "mf_optin_email";
   var OPTIN_SMS_KEY = "mf_optin_sms";
-  var SERVICE_LISTING = "Fix my Google listing one time ($497)";
+  var SERVICE_LISTING = "Google Business Profile Optimization one time ($497)";
   var SERVICE_MONTHLY = "Get more calls from Google every month";
   var SERVICE_GOOGLE_ADS = "Run Google Ads for me";
   var SERVICE_META_ADS = "Run Facebook and Instagram ads for me";
@@ -11,12 +11,12 @@
   var SOURCE_OTHER = "Somewhere else";
 
   var BUDGET = {};
-  BUDGET[SERVICE_LISTING] = "Fixing your Google listing is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_LISTING] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_MONTHLY] = "Monthly work starts at $497 a month, month to month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
   BUDGET[SERVICE_POSTCARD] = "A spot on the 9x12 postcard starts at $397 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
-  BUDGET[SERVICE_UNSURE] = "Work starts at $497, either one time to fix your Google listing or monthly for ongoing calls (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_UNSURE] = "Work starts at $497, either one time for Google Business Profile Optimization or monthly for ongoing calls (10% off your first month if you grabbed the free tips). Does that fit your budget?";
 
   var STEPS = [
     {
@@ -64,10 +64,10 @@
     },
     {
       id: "SURVEY_WEBSITE",
-      q: "What's your website or Google listing?",
+      q: "What's your website or Google Business Profile?",
       text: true,
       maxlength: 200,
-      label: "Website or Google listing",
+      label: "Website or Google Business Profile",
       autocomplete: "url",
       skipLabel: "I don't have a website yet",
       skipValue: "No website yet"
