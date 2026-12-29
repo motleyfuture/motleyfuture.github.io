@@ -582,7 +582,7 @@ h2.section-title {
   flex-direction: column;
   justify-content: flex-start;
   gap: 12px;
-  min-height: 220px;
+  min-height: 188px;
   text-decoration: none;
   color: var(--ink);
 }
