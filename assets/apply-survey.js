@@ -209,8 +209,7 @@
     if (!brevo) return;
     brevo.EMAIL.value = String(answers.EMAIL || "").trim();
     brevo.FIRSTNAME.value = String(answers.FIRSTNAME || "").trim();
-    brevo.SMS__COUNTRY_CODE.value = "+1";
-    brevo.SMS.value = usPhoneDigits(answers.SMS);
+    brevo.SURVEY_PHONE.value = formatPhone(answers.SMS);
     brevo.SURVEY_SERVICE.value = answers.SURVEY_SERVICE || "";
     brevo.SURVEY_BUSINESS.value = answers.SURVEY_BUSINESS || "";
     brevo.SURVEY_BLOCKER.value = answers.SURVEY_BLOCKER || "";
