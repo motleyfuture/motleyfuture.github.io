@@ -595,14 +595,23 @@ h2.section-title {
 }
 
 @media (min-width: 768px) {
-  .what-card strong,
   .service-grid .card h3 {
     min-height: 2.4em;
-  }
-
-  .service-grid .card h3 {
     line-height: 1.2;
   }
+}
+
+@media (min-width: 1200px) {
+  .what-card strong {
+    min-height: 2.4em;
+  }
+}
+
+.what-card p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.45;
 }
 
 .what-card span {
