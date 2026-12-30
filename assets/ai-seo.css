@@ -40,6 +40,17 @@
   z-index: 2;
 }
 
+.ai-hero .lead {
+  position: relative;
+  z-index: 2;
+  max-width: 36rem;
+  margin: 20px auto 0;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 .ai-hero h1 .ai-name {
   display: inline-flex;
   align-items: center;
