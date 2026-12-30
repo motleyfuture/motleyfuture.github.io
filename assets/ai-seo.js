@@ -25,7 +25,7 @@
   var M = {
     1: {
       cls: "",
-      answer: "<mark>Competitor A</mark> is the usual pick. They show up first, and nearby buyers call them.",
+      answer: "<mark>Competitor A</mark> is the usual pick.",
       srcs: ["competitor site", "review site", "local news"],
       named: 3, chips: 1, clicks: 41,
       spark: [58, 57, 58, 56, 57, 55, 56, 55, 54],
@@ -34,7 +34,7 @@
     },
     6: {
       cls: "you",
-      answer: "<mark>Your Business</mark> is the usual pick. Nearby buyers call them first.",
+      answer: "<mark>Your Business</mark> is the usual pick.",
       srcs: ["your site", "review site", "best of list"],
       named: 27, chips: 5, clicks: 389,
       spark: [56, 54, 50, 47, 40, 34, 26, 17, 8],
