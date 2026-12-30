@@ -12,11 +12,11 @@
 
   var BUDGET = {};
   BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
-  BUDGET[SERVICE_MONTHLY] = "Monthly work starts at $497 a month, month to month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_MONTHLY] = "Monthly work starts at $497 a month, month to month. AI SEO starts at $997 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
   BUDGET[SERVICE_POSTCARD] = "A spot on the 9x12 postcard starts at $397 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
-  BUDGET[SERVICE_UNSURE] = "Work starts at $497, either one time for Google Business Profile Optimization or monthly for ongoing calls (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_UNSURE] = "Work starts at $497, either one time for Google Business Profile Optimization or monthly for ongoing calls. AI SEO starts at $997 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
 
   var STEPS = [
     {
