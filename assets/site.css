@@ -1373,3 +1373,55 @@ footer.site {
 @media (min-width: 981px) {
   .article-soft-cta-inline { display: none; }
 }
+
+.about-page .about-hero .actions { margin-top: 8px; }
+
+.about-page .about-block { padding: 28px 0; }
+
+.about-page .about-block h2,
+.about-page .about-close h2 {
+  font-size: 28px;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.about-page .about-who {
+  display: grid;
+  gap: 28px;
+}
+
+.about-page .about-steps {
+  display: grid;
+  gap: 14px;
+}
+
+.about-page .about-steps h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.about-page .about-close {
+  padding: 36px 0 56px;
+  text-align: center;
+}
+
+.about-page .about-close p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+@media (min-width: 810px) {
+  .about-page .about-who {
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: start;
+  }
+  .about-page .about-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 809px) {
+  .about-page .about-block h2,
+  .about-page .about-close h2 { font-size: 26px; }
+  .about-page .page-hero h1 { font-size: 32px; }
+}
