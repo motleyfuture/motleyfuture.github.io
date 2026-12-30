@@ -605,6 +605,13 @@ h2.section-title {
   }
 }
 
+.what-card p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
 .what-card span {
   color: var(--muted);
   font-size: 14px;
