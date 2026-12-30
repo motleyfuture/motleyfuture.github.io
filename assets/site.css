@@ -248,48 +248,32 @@ header.site {
 .center { text-align: center; }
 
 .hero {
-  padding: 72px 0 40px;
+  padding: 72px 0 24px;
+}
+
+#free-stuff {
+  padding-top: 32px;
+  scroll-margin-top: calc(var(--header-h) + 12px);
 }
 
 .hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-areas:
-    "copy card"
-    "form card";
-  grid-template-rows: min-content min-content;
+  grid-template-areas: "copy card";
   gap: 18px 40px;
-  align-items: start;
+  align-items: center;
   align-content: start;
 }
 
 .hero-copy-top { grid-area: copy; }
 .hero-card { grid-area: card; }
-.hero-copy-bottom { grid-area: form; }
 
 .hero h1 {
   font-size: 48px;
   line-height: 1.2;
   letter-spacing: -0.06em;
-  margin-bottom: 18px;
+  margin-bottom: 0;
   text-align: center;
-}
-
-.hero-sub {
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: -0.03em;
-  color: var(--muted);
-  margin-bottom: 12px;
-}
-
-.hero-strong {
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: -0.03em;
-  margin-bottom: 22px;
 }
 
 .hero-card {
@@ -439,10 +423,6 @@ header.site {
   font-size: 13px;
   line-height: 1.45;
   margin: 0 0 16px;
-}
-
-.hero-copy-bottom .opt-in-note {
-  margin-top: -8px;
 }
 
 .form-error {
@@ -1063,17 +1043,18 @@ footer.site {
     font-weight: 500;
   }
   header.site .bar { position: relative; }
-  .hero { padding: 40px 0 24px; }
+  .hero { padding: 40px 0 16px; }
+  #free-stuff { padding-top: 16px; }
   .hero-grid {
     grid-template-columns: 1fr;
     grid-template-areas:
       "copy"
-      "card"
-      "form";
+      "card";
     gap: 24px;
+    align-items: start;
   }
   .hero h1 { font-size: 36px; }
-  .hero-sub, .hero-strong, .page-hero .lead { font-size: 18px; }
+  .page-hero .lead { font-size: 18px; }
   .section { padding: 80px 0; }
   .section h2.display, .free-card h2, .skip-card h2, .download-card h1 { font-size: 34px; }
   .section h2.section-title { font-size: 32px; }
