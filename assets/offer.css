@@ -1,0 +1,168 @@
+/* Shared service pricing block, modeled on the Prof Results AI SEO price section. */
+.offer {
+  padding: 88px 0;
+}
+
+.offer + .offer {
+  padding-top: 24px;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.offer-lead {
+  margin: 0;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--muted-strong);
+}
+
+.offer-amount {
+  display: flex;
+  align-items: flex-start;
+  margin: 10px 0 0;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: clamp(84px, 12vw, 168px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+.offer-amount sup {
+  font-size: 0.32em;
+  margin: 0.14em 0.06em 0 0;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
+.offer-per {
+  margin: 8px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.offer-terms {
+  margin: 14px 0 0;
+  max-width: 420px;
+  color: var(--muted-strong);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.offer-buy {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+
+.offer-buy .btn {
+  gap: 10px;
+}
+
+.offer-buy .btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.offer-note {
+  color: var(--muted-strong);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.offer-note:hover,
+.offer-note:focus-visible {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.offer-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.offer-list li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 4px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.offer-ico {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.06);
+  color: #0077c7;
+  flex: none;
+}
+
+.offer-ico svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.offer-name {
+  min-width: 0;
+}
+
+.offer-when {
+  margin-left: auto;
+  color: #0077c7;
+  font-family: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+@media (max-width: 980px) {
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .offer {
+    padding: 64px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .offer-amount {
+    font-size: clamp(72px, 22vw, 112px);
+  }
+  .offer-list li {
+    align-items: flex-start;
+  }
+  .offer-when {
+    padding-top: 6px;
+  }
+}
