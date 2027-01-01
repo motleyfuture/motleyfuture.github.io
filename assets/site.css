@@ -1002,6 +1002,32 @@ footer.site {
   line-height: 1.5;
 }
 
+.apply-budget {
+  display: grid;
+  gap: 10px;
+}
+
+.apply-budget p {
+  margin: 0;
+  color: var(--muted-strong);
+  line-height: 1.5;
+}
+
+.apply-budget ul {
+  margin: 0;
+  padding: 0 0 0 1.15em;
+  display: grid;
+  gap: 8px;
+}
+
+.apply-budget li {
+  line-height: 1.45;
+}
+
+.apply-budget strong {
+  font-weight: 600;
+}
+
 .apply-count,
 .apply-counter {
   color: var(--muted);
