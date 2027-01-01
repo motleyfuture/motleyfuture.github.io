@@ -120,8 +120,9 @@
       finished = true;
       screen.textContent = "";
       heading("Got it.").focus();
-      screen.appendChild(el("p", {}, "I'll check what the AIs say about you and email you within 2 business days."));
-      screen.appendChild(el("p", {}, "Talk soon, Richard"));
+      screen.appendChild(el("p", {}, "I'll check what the AIs say about you and email you within 2 business days. Ready to start now? Hit Subscribe and I'll send your payment link."));
+      var subscribe = el("a", { "class": "btn btn-subscribe", href: "/subscribe/" }, "Subscribe");
+      screen.appendChild(subscribe);
     }).catch(showError);
   }
 

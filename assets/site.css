@@ -406,8 +406,18 @@ header.site {
 
 .hero-subscribe {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
   margin-top: 22px;
+}
+
+.hero-founding {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: center;
 }
 
 .offer-subscribe {
@@ -467,6 +477,11 @@ header.site {
   display: grid;
   gap: 16px;
   text-align: left;
+}
+
+.subscribe-form[hidden],
+.subscribe-thanks[hidden] {
+  display: none;
 }
 
 .subscribe-form .hp {
@@ -565,7 +580,8 @@ header.site {
 }
 
 .subscribe-form input[type="email"],
-.subscribe-form input[type="tel"] {
+.subscribe-form input[type="tel"],
+.subscribe-form input[type="text"] {
   width: 100%;
   min-height: 48px;
   padding: 12px 15px;
@@ -574,6 +590,32 @@ header.site {
   background: var(--white);
   color: var(--ink);
   font: inherit;
+}
+
+.subscribe-code {
+  display: grid;
+  gap: 8px;
+}
+
+.subscribe-code-status {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.subscribe-code-hint,
+.subscribe-before-pay,
+.faq-more {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.subscribe-before-pay a,
+.faq-more a {
+  color: var(--ink);
+  font-weight: 500;
 }
 
 .subscribe-form .consent {
@@ -595,12 +637,22 @@ header.site {
 .subscribe-thanks {
   max-width: 520px;
   margin: 0 auto;
-  text-align: center;
+  text-align: left;
 }
 
 .subscribe-thanks h2 {
   font-size: 32px;
   margin-bottom: 12px;
+  text-align: center;
+}
+
+.subscribe-thanks ol {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+}
+
+.subscribe-thanks li + li {
+  margin-top: 8px;
 }
 
 .btn-block { width: 100%; }

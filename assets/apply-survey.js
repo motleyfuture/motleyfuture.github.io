@@ -10,13 +10,13 @@
   var SERVICE_UNSURE = "Not sure yet, help me choose";
   var SOURCE_OTHER = "Somewhere else";
 
-  var COMBO_LINE = "Combine two or more monthly services and save 10% on each. Your free tips 10% off still works on month one.";
+  var COMBO_LINE = "Combine two or more monthly services and save 10% on each. Code TIPS10 still takes 10% off your first month.";
   var BUDGET = {};
-  BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time on its own, and free when you subscribe to Local SEO (10% off if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time on its own, and free when you subscribe to Local SEO (10% off with code TIPS10 from the free tips). Does that fit your budget?";
   BUDGET[SERVICE_MONTHLY] = "Does that fit your budget?";
-  BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month with code TIPS10 from the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
-  BUDGET[SERVICE_POSTCARD] = "A spot on the 9x12 postcard starts at $397 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_POSTCARD] = "A spot on the 9x12 postcard starts at $397 a month (10% off your first month with code TIPS10 from the free tips). Does that fit your budget?";
   BUDGET[SERVICE_UNSURE] = "Does that fit your budget?";
 
   var BUDGET_DETAIL = {};
@@ -27,7 +27,7 @@
       { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
       { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
     ],
-    tips: "Get 10% off your first month if you grabbed the free tips."
+    tips: "Get 10% off your first month with code TIPS10 from the free tips."
   };
   BUDGET_DETAIL[SERVICE_UNSURE] = {
     intro: "Monthly work starts at $497 a month, month to month.",
@@ -37,7 +37,7 @@
       { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
       { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
     ],
-    tips: "Get 10% off your first month if you grabbed the free tips."
+    tips: "Get 10% off your first month with code TIPS10 from the free tips."
   };
 
   var STEPS = [
@@ -74,7 +74,7 @@
       q: function () {
         return BUDGET[answers.SURVEY_SERVICE] || BUDGET[SERVICE_UNSURE];
       },
-      options: ["Yes", "Yes, with the 10% off", "Not right now"]
+      options: ["Yes", "Yes, with code TIPS10", "Not right now"]
     },
     {
       id: "SURVEY_LOCATION",
@@ -110,7 +110,7 @@
     },
     {
       id: "contact",
-      q: "Where should I send your next steps?",
+      q: "Where should I send your results?",
       fields: [
         { id: "FIRSTNAME", label: "Your name", maxlength: 100, autocomplete: "given-name", required: true },
         { id: "SURVEY_BIZ_NAME", label: "Business name", maxlength: 200, autocomplete: "organization", required: true },

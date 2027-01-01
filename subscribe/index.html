@@ -33,7 +33,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:ital,wght@1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20270101b">
+<link rel="stylesheet" href="/assets/site.css?v=20270101d">
 </head>
 <body class="subscribe-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,7 +44,6 @@
       <a class="text-link" href="/#what-i-do">Services</a>
       <a class="text-link" href="/about/">About</a>
       <a class="text-link" href="/blog/">Blog</a>
-      <a class="btn btn-small" href="/free-tips/">Free Tips</a>
     </nav>
     <div class="header-actions">
       <a class="btn btn-small btn-secondary header-free-tips" href="/free-tips/">Free Tips + <span class="offer-highlight">10% Off</span></a>
@@ -72,6 +71,7 @@
           <a href="/why-monthly/">Why Monthly</a>
           <a href="/visual-guide/">Visual Guide (cartoon)</a>
           <a href="/blog/">Blog</a>
+          <a href="/faq/">FAQ</a>
         </div>
         <div class="site-menu-group">
           <p class="site-menu-label">Company</p>
@@ -88,7 +88,7 @@
 <section class="page-hero">
   <div class="wrap">
     <h1>Subscribe to Motley Future</h1>
-    <p class="lead">Pick your services, enter your email and phone, and I'll send your payment link.</p>
+    <p class="lead">Pick your services, enter your email and phone, and I'll send your payment link. Month to month. No long contract.</p>
   </div>
 </section>
 <section class="block">
@@ -126,14 +126,23 @@
           <span><strong>9x12 Postcard</strong><span class="subscribe-price">Starting at $397 a month</span></span>
         </label>
       </fieldset>
-      <p class="subscribe-quiz">Not sure what to pick? <a href="/apply/">Take the quick quiz.</a></p>
+      <p class="subscribe-quiz">Not sure what to pick? <a href="/apply/">Take the quick quiz, then subscribe.</a></p>
       <div id="subscribe-summary" class="subscribe-summary" hidden>
         <p class="subscribe-summary-label">Founding-client prices</p>
         <p id="subscribe-monthly-total"></p>
         <p id="subscribe-combo-total" hidden></p>
         <p id="subscribe-save" hidden></p>
         <p id="subscribe-onetime" hidden></p>
-        <p class="subscribe-summary-note">Your free tips 10% off still applies to month one.</p>
+        <p id="subscribe-first-month" hidden></p>
+        <p id="subscribe-first-charge" hidden></p>
+        <p id="subscribe-from-month" hidden></p>
+      </div>
+      <div class="subscribe-code">
+        <label class="field" for="subscribe-code">Discount code (optional)
+          <input id="subscribe-code" name="DISCOUNT_CODE" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TIPS10">
+        </label>
+        <p id="subscribe-code-status" class="subscribe-code-status" role="status" hidden></p>
+        <p class="subscribe-code-hint">Have a code from the free tips? Enter TIPS10.</p>
       </div>
       <label class="field" for="subscribe-email">Email
         <input id="subscribe-email" name="EMAIL" type="email" autocomplete="email" placeholder="name@email.com" required>
@@ -150,10 +159,17 @@
       </label>
       <p class="form-error" hidden></p>
       <button class="btn btn-subscribe" type="submit">Subscribe</button>
-      <p class="cta-email">Questions? Email <a href="mailto:richard@motleyfuture.com">richard@motleyfuture.com</a></p>
+      <p class="subscribe-before-pay">Month to month. See <a href="/before-you-pay/">Before you pay</a>.</p>
     </form>
     <div id="subscribe-thanks" class="subscribe-thanks" hidden tabindex="-1">
-      <h2>Got it. I'll reach out with your payment link soon.</h2>
+      <h2>Got it. You're on the list.</h2>
+      <p>What happens next:</p>
+      <ol>
+        <li>I email your payment link soon to the address you entered.</li>
+        <li>You pay the payment link. Monthly work is month to month, and you can stop before the next billing date.</li>
+        <li>You add me as a manager on your Google Business Profile. No password. You keep ownership.</li>
+        <li>I start the work and update you every Friday.</li>
+      </ol>
     </div>
   </div>
 </section>
@@ -176,6 +192,8 @@
           <a href="/blog/">Blog</a>
           <a href="/free-tips/">Free Tips</a>
           <a href="/why-monthly/">Why Local SEO is monthly</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/before-you-pay/">Before you pay</a>
           <a class="foot-quiet" href="/google-business-profile-cleanup-for-hvac-companies/">HVAC Google Business Profile Optimization</a>
         </div>
       </div>
@@ -193,6 +211,6 @@
   </div>
 </footer>
 <script src="/assets/site.js?v=20270101b" defer></script>
-<script src="/assets/subscribe.js?v=20270101b" defer></script>
+<script src="/assets/subscribe.js?v=20270101d" defer></script>
 </body>
 </html>
