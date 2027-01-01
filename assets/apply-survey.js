@@ -268,7 +268,24 @@
 
   function submitBrevo() {
     fillBrevo();
-    if (brevo) brevo.submit();
+    if (!brevo) return;
+    fetch(brevo.getAttribute("action"), {
+      method: "POST",
+      body: new FormData(brevo)
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        if (!res.ok) throw new Error("send");
+        try {
+          var data = JSON.parse(text);
+          if (data && data.success === false) throw new Error("send");
+        } catch (err) {
+          if (err && err.message === "send") throw err;
+        }
+        window.location.href = "/apply/thanks/";
+      });
+    }).catch(function () {
+      brevo.submit();
+    });
   }
 
   function welcome() {

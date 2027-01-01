@@ -62,16 +62,20 @@
 .offer-combo {
   margin: 8px 0 0;
   max-width: 420px;
-  color: var(--muted-strong);
-  font-size: 13px;
+  color: var(--ink);
+  font-size: 14px;
   line-height: 1.45;
+}
+
+.offer-subscribe {
+  margin: 16px 0 0;
 }
 
 .offer-buy {
   display: flex;
   align-items: center;
   gap: 16px;
-  margin-top: 26px;
+  margin-top: 16px;
   flex-wrap: wrap;
 }
 
