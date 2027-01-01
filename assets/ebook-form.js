@@ -75,7 +75,7 @@ const OPTIN_SMS_KEY = "mf_optin_sms";
     var success = document.createElement("div");
     success.className = "form-success";
     success.setAttribute("role", "status");
-    success.innerHTML = '<p>Check your inbox for your free tips and your 10% off.</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a><a class="form-quiet" href="/apply/">Want more calls sooner? Tell me about your business</a>';
+    success.innerHTML = '<p>Check your inbox for your free tips and your <span class="offer-highlight">10% off</span>.</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a><a class="form-quiet" href="/apply/">Want more calls sooner? Tell me about your business</a>';
     form.replaceWith(success);
   }
 
