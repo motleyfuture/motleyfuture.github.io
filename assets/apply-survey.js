@@ -110,8 +110,29 @@
     Object.keys(attrs || {}).forEach(function (key) {
       node.setAttribute(key, attrs[key]);
     });
-    if (text !== undefined) node.textContent = text;
+    if (text !== undefined) setOfferText(node, text);
     return node;
+  }
+
+  function setOfferText(node, text) {
+    var source = String(text || "");
+    var pattern = /10% off/ig;
+    var last = 0;
+    var match;
+    node.textContent = "";
+    while ((match = pattern.exec(source))) {
+      if (match.index > last) {
+        node.appendChild(document.createTextNode(source.slice(last, match.index)));
+      }
+      var mark = document.createElement("span");
+      mark.className = "offer-highlight";
+      mark.textContent = match[0];
+      node.appendChild(mark);
+      last = match.index + match[0].length;
+    }
+    if (last < source.length) {
+      node.appendChild(document.createTextNode(source.slice(last)));
+    }
   }
 
   function digitsOnly(value) {

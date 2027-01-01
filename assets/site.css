@@ -9,6 +9,7 @@
   --white: #FFFFFF;
   --gold: #8A6A00;
   --gold-word: #7A5C00;
+  --logo-yellow: #F5B800;
   --radius: 16px;
   --max: 1072px;
   --header-h: 72px;
@@ -423,6 +424,23 @@ header.site {
   font-size: 13px;
   line-height: 1.45;
   margin: 0 0 16px;
+}
+
+.offer-highlight {
+  background-color: var(--logo-yellow);
+  color: #111111;
+  font-weight: 700;
+  padding: 0.06em 0.28em 0.1em;
+  border-radius: 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.btn .offer-highlight,
+.btn:hover .offer-highlight,
+.btn:focus-visible .offer-highlight,
+.apply-opt .offer-highlight {
+  color: #111111;
 }
 
 .form-error {
