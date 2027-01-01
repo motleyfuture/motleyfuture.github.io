@@ -10,6 +10,9 @@
   --gold: #8A6A00;
   --gold-word: #7A5C00;
   --logo-yellow: #F5B800;
+  --subscribe-bg: #F5B800;
+  --subscribe-fg: #000000;
+  --subscribe-bg-hover: #e0a800;
   --radius: 16px;
   --max: 1072px;
   --header-h: 72px;
@@ -164,6 +167,14 @@ header.site {
   white-space: nowrap;
 }
 
+.header-subscribe {
+  flex: 0 0 auto;
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
 .nav-desktop + .header-actions {
   margin-left: 0;
 }
@@ -248,6 +259,201 @@ header.site {
   font-size: 14px;
 }
 
+.btn-subscribe,
+.btn-subscribe:hover,
+.btn-subscribe:focus-visible {
+  background: var(--subscribe-bg);
+  color: var(--subscribe-fg);
+  border: 0;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.btn-subscribe:hover,
+.btn-subscribe:focus-visible {
+  background: var(--subscribe-bg-hover);
+  color: var(--subscribe-fg);
+}
+
+.btn-subscribe.btn-small,
+.header-subscribe {
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.hero-subscribe {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.offer-subscribe {
+  margin: 16px 0 0;
+}
+
+.subscribe-end {
+  padding: 8px 0 56px;
+  text-align: center;
+}
+
+.article-subscribe {
+  margin: 16px 0 8px;
+}
+
+.hire-instead {
+  margin: 16px auto 0;
+  max-width: 38rem;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.hire-instead a {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.cta-email {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.cta-email a {
+  color: var(--ink);
+}
+
+.page-hero .cta-email,
+.about-close .cta-email,
+.skip-card .cta-email,
+.subscribe-end .cta-email,
+.visual-guide-close .cta-email {
+  text-align: center;
+}
+
+.subscribe-page .page-hero h1 {
+  max-width: 18em;
+}
+
+.subscribe-form {
+  position: relative;
+  max-width: 520px;
+  margin: 0 auto;
+  display: grid;
+  gap: 16px;
+  text-align: left;
+}
+
+.subscribe-form .hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.subscribe-services {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.subscribe-services legend {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subscribe-option {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 10px;
+  align-items: start;
+  background: var(--card);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+.subscribe-option input {
+  margin-top: 3px;
+}
+
+.subscribe-option strong {
+  display: block;
+  font-weight: 600;
+}
+
+.subscribe-price {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.subscribe-combo {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.subscribe-combo.is-on {
+  color: var(--ink);
+  font-weight: 600;
+  background: rgba(245, 184, 0, 0.28);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.subscribe-form label.field {
+  display: grid;
+  gap: 6px;
+  font-weight: 500;
+}
+
+.subscribe-form input[type="email"],
+.subscribe-form input[type="tel"] {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--ink);
+  font: inherit;
+}
+
+.subscribe-form .consent {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.subscribe-form .btn-subscribe {
+  width: 100%;
+  min-height: 56px;
+  font-size: 18px;
+}
+
+.subscribe-thanks {
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.subscribe-thanks h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
 .btn-block { width: 100%; }
 
 .pill {
@@ -285,7 +491,7 @@ header.site {
   align-content: start;
 }
 
-.hero-copy-top { grid-area: copy; }
+.hero-copy-top { grid-area: copy; text-align: center; }
 .hero-card { grid-area: card; }
 
 .hero h1 {
@@ -1165,6 +1371,7 @@ footer.site {
 @media (max-width: 379px) {
   .brand { font-size: 16px; gap: 8px; }
   .header-free-tips { padding: 6px 8px; font-size: 11px; }
+  .header-subscribe { padding: 6px 10px; font-size: 12px; }
 }
 
 @media (max-width: 809px) {
@@ -1173,9 +1380,12 @@ footer.site {
   .menu-toggle { display: inline-flex; }
   .header-actions { margin-left: auto; }
   .header-free-tips {
+    display: none;
+  }
+  .header-subscribe {
     min-height: 36px;
-    padding: 6px 10px;
-    font-size: 12px;
+    padding: 6px 12px;
+    font-size: 13px;
   }
   .site-menu {
     display: block;
@@ -1235,11 +1445,11 @@ footer.site {
     width: 100%;
     min-height: 48px;
     margin-top: 20px;
-    color: var(--ink);
+    color: var(--subscribe-fg);
   }
   .site-menu a.site-menu-apply:hover,
   .site-menu a.site-menu-apply:focus-visible {
-    color: var(--ink);
+    color: var(--subscribe-fg);
   }
   header.site .bar { position: relative; }
   .hero { padding: 40px 0 16px; }
@@ -1527,6 +1737,13 @@ footer.site {
 .article-end-cta .btn:hover {
   background: #f3f3f3;
   color: var(--ink);
+}
+
+.article-end-cta .btn-subscribe,
+.article-end-cta .btn-subscribe:hover,
+.article-end-cta .btn-subscribe:focus-visible {
+  background: var(--subscribe-bg);
+  color: var(--subscribe-fg);
 }
 
 .article-end-cta .btn-secondary {

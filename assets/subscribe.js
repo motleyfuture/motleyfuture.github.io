@@ -1,0 +1,144 @@
+(function () {
+  var ENDPOINT = "https://933e078d.sibforms.com/serve/MUIFACkqXsCKFZ7IrH-82v6mC9y7b7FMf5qiqk2gx5eCBYxqyZEmtTyoPNZcMKVabKYT12RSQ5R4z4_uctCDYq-A1Q-lhP2mTU2mM2dABB0N_Do_kbVL2Yku2XSeBDGswx4D2m4Lbj_gQoJYrlfC6SgbjKmNDBOHAMOyM1cukpV9WWjroCtoRmabg5-kLGeBDnRoAD5HLmCDtLZDCw==";
+  var form = document.getElementById("subscribe-form");
+  var thanks = document.getElementById("subscribe-thanks");
+  var combo = document.getElementById("subscribe-combo");
+  if (!form) return;
+
+  function digitsOnly(value) {
+    return String(value || "").replace(/\D/g, "");
+  }
+
+  function usPhoneDigits(value) {
+    var digits = digitsOnly(value);
+    if (digits.length === 11 && digits.charAt(0) === "1") digits = digits.slice(1);
+    return digits;
+  }
+
+  function formatPhone(value) {
+    var digits = usPhoneDigits(value).slice(0, 10);
+    if (digits.length === 0) return "";
+    if (digits.length < 4) return "(" + digits;
+    if (digits.length < 7) return "(" + digits.slice(0, 3) + ") " + digits.slice(3);
+    return "(" + digits.slice(0, 3) + ") " + digits.slice(3, 6) + "-" + digits.slice(6);
+  }
+
+  function validEmail(value) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || "").trim());
+  }
+
+  function selectedServices() {
+    return Array.prototype.slice.call(form.querySelectorAll('input[name="service"]:checked'));
+  }
+
+  function monthlyCount() {
+    return selectedServices().filter(function (input) {
+      return input.getAttribute("data-monthly") === "1";
+    }).length;
+  }
+
+  function updateCombo() {
+    if (!combo) return;
+    combo.classList.toggle("is-on", monthlyCount() >= 2);
+  }
+
+  function setError(message) {
+    var error = form.querySelector(".form-error");
+    if (!error) return;
+    if (message) {
+      error.hidden = false;
+      error.textContent = message;
+    } else {
+      error.hidden = true;
+      error.textContent = "";
+    }
+  }
+
+  form.SMS.addEventListener("input", function () {
+    var start = form.SMS.selectionStart;
+    var before = form.SMS.value;
+    form.SMS.value = formatPhone(form.SMS.value);
+    if (document.activeElement === form.SMS && typeof start === "number") {
+      var delta = form.SMS.value.length - before.length;
+      var next = Math.max(0, start + delta);
+      try { form.SMS.setSelectionRange(next, next); } catch (e) {}
+    }
+  });
+
+  form.querySelectorAll('input[name="service"]').forEach(function (input) {
+    input.addEventListener("change", updateCombo);
+  });
+  updateCombo();
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var services = selectedServices();
+    var email = String(form.EMAIL.value || "").trim();
+    var phone = usPhoneDigits(form.SMS.value);
+    if (!services.length) {
+      setError("Pick at least one service.");
+      return;
+    }
+    if (!validEmail(email)) {
+      setError("Enter a valid email address.");
+      form.EMAIL.focus();
+      return;
+    }
+    if (phone.length !== 10) {
+      setError("Enter a 10 digit phone number.");
+      form.SMS.focus();
+      return;
+    }
+    if (!form.sms_consent || !form.sms_consent.checked) {
+      setError("Please agree to get the free guide link by text.");
+      return;
+    }
+    if (form.email_address_check && String(form.email_address_check.value || "").trim()) {
+      setError("Something went wrong. Please try again.");
+      return;
+    }
+    setError("");
+    var button = form.querySelector('button[type="submit"]');
+    if (button) button.disabled = true;
+
+    var body = new FormData();
+    body.append("EMAIL", email);
+    body.append("FIRSTNAME", "");
+    body.append("SURVEY_PHONE", formatPhone(phone));
+    body.append("SURVEY_SERVICE", services.map(function (input) { return input.value; }).join("; "));
+    body.append("SURVEY_BUSINESS", "");
+    body.append("SURVEY_BLOCKER", "");
+    body.append("SURVEY_BUDGET", monthlyCount() >= 2 ? "Combining two or more monthly services saves you 10% on each." : "");
+    body.append("SURVEY_LOCATION", "");
+    body.append("SURVEY_WEBSITE", "");
+    body.append("SURVEY_SOURCE", "Subscribe page");
+    body.append("SURVEY_BIZ_NAME", "");
+    body.append("email_address_check", "");
+    body.append("locale", "en");
+    body.append("html_type", "simple");
+
+    fetch(ENDPOINT, {
+      method: "POST",
+      body: body
+    }).then(function (res) {
+      return res.text().then(function (text) {
+        if (!res.ok) throw new Error("send");
+        try {
+          var data = JSON.parse(text);
+          if (data && data.success === false) throw new Error("send");
+        } catch (err) {
+          if (err && err.message === "send") throw err;
+          if (text.indexOf("Got it") === -1) throw new Error("send");
+        }
+        form.hidden = true;
+        if (thanks) {
+          thanks.hidden = false;
+          thanks.focus();
+        }
+      });
+    }).catch(function () {
+      if (button) button.disabled = false;
+      setError("That didn't send. Try again, or email richard@motleyfuture.com.");
+    });
+  });
+})();
