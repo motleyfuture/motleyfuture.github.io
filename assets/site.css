@@ -704,6 +704,57 @@ h2.section-title {
 
 .prose p { color: var(--muted); font-size: 18px; line-height: 1.6; }
 
+.hero-card .hero-more {
+  margin: 4px 0 1em;
+}
+
+.hero-card .hero-more a,
+.inline-more a {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.inline-more {
+  margin: 0;
+}
+
+.why-monthly-page .page-hero h1 {
+  max-width: 22em;
+}
+
+.why-monthly-page .prose a.btn {
+  color: var(--white);
+}
+
+.why-monthly-page .prose a.btn:hover {
+  color: var(--white);
+}
+
+.why-monthly-page .why-monthly-close {
+  padding-bottom: 72px;
+}
+
+.why-monthly-page .why-monthly-close .actions {
+  justify-content: flex-start;
+  margin: 8px 0 22px;
+}
+
+.why-monthly-page .why-monthly-signoff {
+  margin-top: 8px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+@media (max-width: 809px) {
+  .why-monthly-page .page-hero h1 { font-size: 32px; }
+  .why-monthly-page .why-monthly-close { padding-bottom: 56px; }
+  .why-monthly-page .why-monthly-close .btn { width: 100%; }
+}
+
 .block { padding: 48px 0; }
 
 .faq-list {
