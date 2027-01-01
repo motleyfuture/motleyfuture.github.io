@@ -394,6 +394,18 @@ header.site {
   font-weight: 400;
 }
 
+.subscribe-quiz {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.subscribe-quiz a {
+  color: var(--ink);
+  font-weight: 500;
+}
+
 .subscribe-combo {
   margin: 0;
   color: var(--muted);
@@ -1414,6 +1426,16 @@ footer.site {
     width: 100%;
     min-height: 48px;
     margin: 0 0 8px;
+  }
+  .site-menu a.site-menu-quiz {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 10px 4px;
+    color: var(--ink);
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
   }
   .site-menu-group {
     padding: 6px 0 10px;
