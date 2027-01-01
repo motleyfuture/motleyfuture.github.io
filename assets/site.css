@@ -1629,4 +1629,11 @@ footer.site {
   .visual-guide-card h2 {
     font-size: 18px;
   }
+
+  .visual-guide-card-links a,
+  .visual-guide-home-pdf a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
 }
