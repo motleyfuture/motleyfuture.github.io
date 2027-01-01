@@ -1494,3 +1494,146 @@ footer.site {
   .about-page .about-close h2 { font-size: 26px; }
   .about-page .page-hero h1 { font-size: 32px; }
 }
+
+/* Why Local SEO Is Monthly visual guide */
+.btn-yellow {
+  background: var(--logo-yellow);
+  color: var(--ink);
+}
+
+.btn-yellow:hover,
+.btn-yellow:focus-visible {
+  background: #e0a800;
+  color: var(--ink);
+}
+
+.why-monthly-visual {
+  padding-top: 12px;
+}
+
+.why-monthly-pages {
+  display: grid;
+  gap: 18px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.why-monthly-pages img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: var(--white);
+}
+
+.why-monthly-download {
+  margin: 24px 0 0;
+  text-align: center;
+}
+
+.why-monthly-page .why-monthly-download .btn {
+  color: var(--white);
+}
+
+.visual-guide-home-art {
+  width: min(340px, 100%);
+  margin: 8px auto 24px;
+  border-radius: 12px;
+}
+
+.visual-guide-home .actions {
+  margin-top: 4px;
+}
+
+.visual-guide-home-pdf {
+  margin: 16px 0 0;
+}
+
+.visual-guide-home-pdf a {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.visual-guide-wrap {
+  padding: 28px 0 8px;
+}
+
+.visual-guide-card {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px;
+  background: var(--card);
+  border-radius: var(--radius);
+}
+
+.visual-guide-card-media {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.visual-guide-card-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.visual-guide-card h2 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+
+.visual-guide-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.visual-guide-card-links a {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.article-main .visual-guide-card {
+  max-width: none;
+  margin: 28px 0;
+}
+
+.ai-seo .visual-guide-wrap {
+  padding: 24px 0 8px;
+}
+
+@media (max-width: 809px) {
+  .why-monthly-download .btn {
+    width: 100%;
+  }
+
+  .visual-guide-home .btn-yellow {
+    width: 100%;
+  }
+
+  .visual-guide-card {
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .visual-guide-card h2 {
+    font-size: 18px;
+  }
+
+  .visual-guide-card-links a,
+  .visual-guide-home-pdf a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}
