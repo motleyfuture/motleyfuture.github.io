@@ -406,19 +406,34 @@ header.site {
   font-weight: 500;
 }
 
-.subscribe-combo {
+.subscribe-combo-banner {
   margin: 0;
-  color: var(--muted);
   font-size: 14px;
   line-height: 1.45;
 }
 
-.subscribe-combo.is-on {
-  color: var(--ink);
+.subscribe-summary {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: grid;
+  gap: 6px;
+}
+
+.subscribe-summary[hidden] { display: none; }
+
+.subscribe-summary p { margin: 0; }
+
+.subscribe-summary-label {
+  font-size: 13px;
   font-weight: 600;
-  background: rgba(245, 184, 0, 0.28);
-  border-radius: 10px;
-  padding: 10px 12px;
+  letter-spacing: -0.02em;
+}
+
+.subscribe-summary-note {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 .subscribe-form label.field {
@@ -865,9 +880,10 @@ h2.section-title {
 }
 
 .what-note {
-  margin: 14px 0 0;
-  color: var(--muted-strong);
-  font-size: 14px;
+  margin: 18px 0 0;
+  color: var(--ink);
+  font-size: 15px;
+  text-align: center;
 }
 
 .free-card,

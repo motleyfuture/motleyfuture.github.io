@@ -2,7 +2,11 @@
   var ENDPOINT = "https://933e078d.sibforms.com/serve/MUIFACkqXsCKFZ7IrH-82v6mC9y7b7FMf5qiqk2gx5eCBYxqyZEmtTyoPNZcMKVabKYT12RSQ5R4z4_uctCDYq-A1Q-lhP2mTU2mM2dABB0N_Do_kbVL2Yku2XSeBDGswx4D2m4Lbj_gQoJYrlfC6SgbjKmNDBOHAMOyM1cukpV9WWjroCtoRmabg5-kLGeBDnRoAD5HLmCDtLZDCw==";
   var form = document.getElementById("subscribe-form");
   var thanks = document.getElementById("subscribe-thanks");
-  var combo = document.getElementById("subscribe-combo");
+  var summary = document.getElementById("subscribe-summary");
+  var monthlyTotalEl = document.getElementById("subscribe-monthly-total");
+  var comboTotalEl = document.getElementById("subscribe-combo-total");
+  var saveEl = document.getElementById("subscribe-save");
+  var onetimeEl = document.getElementById("subscribe-onetime");
   if (!form) return;
 
   function digitsOnly(value) {
@@ -31,15 +35,59 @@
     return Array.prototype.slice.call(form.querySelectorAll('input[name="service"]:checked'));
   }
 
-  function monthlyCount() {
+  function monthlySelected() {
     return selectedServices().filter(function (input) {
       return input.getAttribute("data-monthly") === "1";
-    }).length;
+    });
+  }
+
+  function monthlyCount() {
+    return monthlySelected().length;
+  }
+
+  function priceOf(input) {
+    return Number(input.getAttribute("data-price") || 0);
+  }
+
+  function money(amount) {
+    var rounded = Math.round(amount * 100) / 100;
+    return "$" + (rounded % 1 === 0 ? String(rounded) : rounded.toFixed(2));
   }
 
   function updateCombo() {
-    if (!combo) return;
-    combo.classList.toggle("is-on", monthlyCount() >= 2);
+    if (!summary) return;
+    var selected = selectedServices();
+    var monthly = monthlySelected();
+    var monthlyTotal = monthly.reduce(function (sum, input) { return sum + priceOf(input); }, 0);
+    var onetime = selected.filter(function (input) {
+      return input.getAttribute("data-monthly") !== "1";
+    }).reduce(function (sum, input) { return sum + priceOf(input); }, 0);
+    var comboOn = monthly.length >= 2;
+    var discounted = comboOn ? monthlyTotal * 0.9 : monthlyTotal;
+    var saved = monthlyTotal - discounted;
+
+    summary.hidden = selected.length === 0;
+    if (monthlyTotalEl) {
+      monthlyTotalEl.textContent = monthly.length ? "Monthly total: " + money(monthlyTotal) + " a month" : "";
+      monthlyTotalEl.hidden = monthly.length === 0;
+    }
+    if (comboTotalEl) {
+      comboTotalEl.hidden = !comboOn;
+      comboTotalEl.textContent = comboOn ? "Combo total: " + money(discounted) + " a month" : "";
+    }
+    if (saveEl) {
+      saveEl.hidden = !comboOn;
+      saveEl.textContent = "";
+      if (comboOn) {
+        var strong = document.createElement("strong");
+        strong.textContent = "You save " + money(saved) + " a month";
+        saveEl.appendChild(strong);
+      }
+    }
+    if (onetimeEl) {
+      onetimeEl.hidden = onetime === 0;
+      onetimeEl.textContent = onetime ? "One time: " + money(onetime) : "";
+    }
   }
 
   function setError(message) {

@@ -94,39 +94,47 @@
 <section class="block">
   <div class="wrap">
     <form id="subscribe-form" class="subscribe-form" novalidate>
+      <p class="subscribe-combo-banner"><span class="offer-highlight">Combine 2+ monthly services, save 10% on each. Every month.</span></p>
       <fieldset class="subscribe-services">
         <legend>Services</legend>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="Google Business Profile Optimization ($497 one time)">
+          <input type="checkbox" name="service" value="Google Business Profile Optimization ($497 one time)" data-price="497">
           <span><strong>Google Business Profile Optimization</strong><span class="subscribe-price">$497 one time</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="Local SEO" data-monthly="1">
+          <input type="checkbox" name="service" value="Local SEO" data-monthly="1" data-price="497">
           <span><strong>Local SEO</strong><span class="subscribe-price">Starting at $497 a month</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="SEO" data-monthly="1">
+          <input type="checkbox" name="service" value="SEO" data-monthly="1" data-price="497">
           <span><strong>SEO</strong><span class="subscribe-price">Starting at $497 a month</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="AI SEO" data-monthly="1">
+          <input type="checkbox" name="service" value="AI SEO" data-monthly="1" data-price="997">
           <span><strong>AI SEO</strong><span class="subscribe-price">Starting at $997 a month</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="Google Ads" data-monthly="1">
+          <input type="checkbox" name="service" value="Google Ads" data-monthly="1" data-price="497">
           <span><strong>Google Ads</strong><span class="subscribe-price">Starting at $497 a month, plus ad spend</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="Meta Ads" data-monthly="1">
+          <input type="checkbox" name="service" value="Meta Ads" data-monthly="1" data-price="497">
           <span><strong>Meta Ads</strong><span class="subscribe-price">Starting at $497 a month, plus ad spend</span></span>
         </label>
         <label class="subscribe-option">
-          <input type="checkbox" name="service" value="9x12 Postcard" data-monthly="1">
+          <input type="checkbox" name="service" value="9x12 Postcard" data-monthly="1" data-price="397">
           <span><strong>9x12 Postcard</strong><span class="subscribe-price">Starting at $397 a month</span></span>
         </label>
       </fieldset>
       <p class="subscribe-quiz">Not sure what to pick? <a href="/apply/">Take the quick quiz.</a></p>
-      <p id="subscribe-combo" class="subscribe-combo">Combining two or more monthly services saves you 10% on each.</p>
+      <div id="subscribe-summary" class="subscribe-summary" hidden>
+        <p class="subscribe-summary-label">Founding-client prices</p>
+        <p id="subscribe-monthly-total"></p>
+        <p id="subscribe-combo-total" hidden></p>
+        <p id="subscribe-save" hidden></p>
+        <p id="subscribe-onetime" hidden></p>
+        <p class="subscribe-summary-note">Your free tips 10% off still applies to month one.</p>
+      </div>
       <label class="field" for="subscribe-email">Email
         <input id="subscribe-email" name="EMAIL" type="email" autocomplete="email" placeholder="name@email.com" required>
       </label>
