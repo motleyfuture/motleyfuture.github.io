@@ -10,13 +10,35 @@
   var SERVICE_UNSURE = "Not sure yet, help me choose";
   var SOURCE_OTHER = "Somewhere else";
 
+  var COMBO_LINE = "Combine two or more monthly services and save 10% on each. Your free tips 10% off still works on month one.";
   var BUDGET = {};
   BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
-  BUDGET[SERVICE_MONTHLY] = "Monthly work starts at $497 a month, month to month. AI SEO starts at $997 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_MONTHLY] = "Does that fit your budget?";
   BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
   BUDGET[SERVICE_POSTCARD] = "A spot on the 9x12 postcard starts at $397 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
-  BUDGET[SERVICE_UNSURE] = "Work starts at $497, either one time for Google Business Profile Optimization or monthly for ongoing calls. AI SEO starts at $997 a month (10% off your first month if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_UNSURE] = "Does that fit your budget?";
+
+  var BUDGET_DETAIL = {};
+  BUDGET_DETAIL[SERVICE_MONTHLY] = {
+    intro: "Monthly work starts at $497 a month, month to month.",
+    lines: [
+      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance)." },
+      { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
+      { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
+    ],
+    tips: "Get 10% off your first month if you grabbed the free tips."
+  };
+  BUDGET_DETAIL[SERVICE_UNSURE] = {
+    intro: "Monthly work starts at $497 a month, month to month.",
+    lines: [
+      { name: "Google Business Profile Optimization, $497 one time:", text: "get your whole Google Business Profile set up right, one time." },
+      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance)." },
+      { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
+      { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
+    ],
+    tips: "Get 10% off your first month if you grabbed the free tips."
+  };
 
   var STEPS = [
     {
@@ -313,7 +335,27 @@
     progress(index + 1);
     screen.textContent = "";
     screen.appendChild(el("p", { "class": "apply-count" }, "Question " + (index + 1) + " of " + TOTAL));
+    var budgetDetail = step.id === "SURVEY_BUDGET" ? BUDGET_DETAIL[answers.SURVEY_SERVICE] : null;
+    if (budgetDetail) {
+      var detail = el("div", { "class": "apply-budget" });
+      detail.appendChild(el("p", {}, budgetDetail.intro));
+      var list = el("ul");
+      budgetDetail.lines.forEach(function (line) {
+        var item = el("li");
+        var name = el("strong", {}, line.name);
+        item.appendChild(name);
+        item.appendChild(document.createTextNode(" " + line.text));
+        list.appendChild(item);
+      });
+      detail.appendChild(list);
+      detail.appendChild(el("p", {}, budgetDetail.tips));
+      detail.appendChild(el("p", {}, COMBO_LINE));
+      screen.appendChild(detail);
+    }
     var h = heading(typeof step.q === "function" ? step.q() : step.q);
+    if (step.id === "SURVEY_BUDGET" && !budgetDetail) {
+      screen.appendChild(el("p", { "class": "apply-lead" }, COMBO_LINE));
+    }
     var error = el("p", { "class": "form-error", role: "alert" });
     error.hidden = true;
     var actions = el("div", { "class": "apply-actions" });

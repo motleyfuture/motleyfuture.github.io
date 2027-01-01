@@ -51,6 +51,11 @@
   color: var(--muted);
 }
 
+.ai-hero .ai-def {
+  font-size: 16px;
+  font-weight: 400;
+}
+
 .ai-hero h1 .ai-name {
   display: inline-flex;
   align-items: center;
@@ -776,6 +781,7 @@
 .c1 { background: #dff1ff; border-color: transparent; }
 .c1 .mono, .c1 svg.i { color: #0067b3; }
 .c2 { background: #0b0b0a; color: #f7f2ea; border-color: transparent; }
+.c2 h3 { color: #f7f2ea; }
 .c2 .mono, .c2 svg.i { color: #6cc2ff; }
 .c3 { background: #fff; }
 .c3 .mono, .c3 svg.i { color: #0077c7; }
