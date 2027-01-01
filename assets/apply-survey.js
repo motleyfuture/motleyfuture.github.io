@@ -10,7 +10,7 @@
   var SERVICE_UNSURE = "Not sure yet, help me choose";
   var SOURCE_OTHER = "Somewhere else";
 
-  var COMBO_LINE = "Combine two or more monthly services and save 10% on each.";
+  var COMBO_LINE = "Combine two or more monthly services and save 10% on each. Your free tips 10% off still works on month one.";
   var BUDGET = {};
   BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_MONTHLY] = "Does that fit your budget?";
@@ -32,7 +32,7 @@
   BUDGET_DETAIL[SERVICE_UNSURE] = {
     intro: "Monthly work starts at $497 a month, month to month.",
     lines: [
-      { name: "Google Business Profile Optimization, $497 one time:", text: "get your whole Google Business Profile finished once, then handed back to you." },
+      { name: "Google Business Profile Optimization, $497 one time:", text: "get your whole Google Business Profile set up right, one time." },
       { name: "Local SEO, from $497 a month:", text: "show up in the top 3 on Google Maps and stay there." },
       { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
       { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
