@@ -62,7 +62,7 @@
 .offer-combo {
   margin: 8px 0 0;
   max-width: 420px;
-  color: var(--muted);
+  color: var(--muted-strong);
   font-size: 13px;
   line-height: 1.45;
 }

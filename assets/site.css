@@ -648,7 +648,7 @@ h2.section-title {
 
 .what-note {
   margin: 14px 0 0;
-  color: var(--muted);
+  color: var(--muted-strong);
   font-size: 14px;
 }
 
