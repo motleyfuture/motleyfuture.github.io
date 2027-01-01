@@ -138,7 +138,7 @@
       return;
     }
     if (!form.sms_consent || !form.sms_consent.checked) {
-      setError("Please agree to get the free guide link by text.");
+      setError("Please check the box so I can text you about your subscription.");
       return;
     }
     if (form.email_address_check && String(form.email_address_check.value || "").trim()) {
