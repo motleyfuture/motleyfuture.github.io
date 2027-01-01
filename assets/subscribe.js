@@ -7,6 +7,11 @@
   var comboTotalEl = document.getElementById("subscribe-combo-total");
   var saveEl = document.getElementById("subscribe-save");
   var onetimeEl = document.getElementById("subscribe-onetime");
+  var firstMonthEl = document.getElementById("subscribe-first-month");
+  var firstChargeEl = document.getElementById("subscribe-first-charge");
+  var fromMonthEl = document.getElementById("subscribe-from-month");
+  var codeInput = document.getElementById("subscribe-code");
+  var codeStatus = document.getElementById("subscribe-code-status");
   if (!form) return;
 
   var gbpInput = form.querySelector('input[data-gbp="1"]');
@@ -87,6 +92,40 @@
     }
   }
 
+  function discountCode() {
+    return codeInput ? String(codeInput.value || "").trim().toUpperCase() : "";
+  }
+
+  function tipsApplied() {
+    return discountCode() === "TIPS10";
+  }
+
+  function setCodeStatus(message) {
+    if (!codeStatus) return;
+    if (message) {
+      codeStatus.hidden = false;
+      codeStatus.textContent = message;
+    } else {
+      codeStatus.hidden = true;
+      codeStatus.textContent = "";
+    }
+  }
+
+  function hideTipsLines() {
+    if (firstMonthEl) {
+      firstMonthEl.hidden = true;
+      firstMonthEl.textContent = "";
+    }
+    if (firstChargeEl) {
+      firstChargeEl.hidden = true;
+      firstChargeEl.textContent = "";
+    }
+    if (fromMonthEl) {
+      fromMonthEl.hidden = true;
+      fromMonthEl.textContent = "";
+    }
+  }
+
   function updateCombo() {
     if (!summary) return;
     var selected = selectedServices();
@@ -98,6 +137,11 @@
     var comboOn = monthly.length >= 2;
     var discounted = comboOn ? monthlyTotal * 0.9 : monthlyTotal;
     var saved = monthlyTotal - discounted;
+    var code = discountCode();
+    var tipsOn = code === "TIPS10";
+    var firstMonthMonthly = tipsOn ? discounted * 0.9 : discounted;
+    var onetimeAfterTips = tipsOn ? onetime * 0.9 : onetime;
+    var firstPayment = firstMonthMonthly + onetimeAfterTips;
 
     summary.hidden = selected.length === 0;
     if (monthlyTotalEl) {
@@ -120,6 +164,46 @@
     if (onetimeEl) {
       onetimeEl.hidden = onetime === 0;
       onetimeEl.textContent = onetime ? "One time: " + money(onetime) : "";
+    }
+
+    if (!code) {
+      setCodeStatus("");
+      hideTipsLines();
+    } else if (!tipsOn) {
+      setCodeStatus("That code isn't valid.");
+      hideTipsLines();
+    } else {
+      setCodeStatus("TIPS10 applied: 10% off your first month");
+      if (monthly.length && onetime) {
+        if (firstMonthEl) {
+          firstMonthEl.hidden = false;
+          firstMonthEl.textContent = "First month with TIPS10: " + money(firstMonthMonthly);
+        }
+        if (firstChargeEl) {
+          firstChargeEl.hidden = false;
+          firstChargeEl.textContent = "First payment with TIPS10, including one-time: " + money(firstPayment);
+        }
+        if (fromMonthEl) {
+          fromMonthEl.hidden = false;
+          fromMonthEl.textContent = "From month two: " + money(discounted) + " a month";
+        }
+      } else if (monthly.length) {
+        if (firstMonthEl) {
+          firstMonthEl.hidden = false;
+          firstMonthEl.textContent = "First month with TIPS10: " + money(firstMonthMonthly);
+        }
+        if (fromMonthEl) {
+          fromMonthEl.hidden = false;
+          fromMonthEl.textContent = "From month two: " + money(discounted) + " a month";
+        }
+      } else if (onetime) {
+        if (firstMonthEl) {
+          firstMonthEl.hidden = false;
+          firstMonthEl.textContent = "One time with TIPS10: " + money(onetimeAfterTips);
+        }
+      } else {
+        hideTipsLines();
+      }
     }
   }
 
@@ -158,6 +242,16 @@
       updateCombo();
     });
   });
+  if (codeInput) {
+    codeInput.addEventListener("input", updateCombo);
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var urlCode = String(params.get("code") || "").trim();
+      if (urlCode.toUpperCase() === "TIPS10") {
+        codeInput.value = "TIPS10";
+      }
+    } catch (e) {}
+  }
   syncGbpOffer();
   updateCombo();
 
@@ -199,7 +293,9 @@
     body.append("SURVEY_SERVICE", services.map(serviceLabel).join("; "));
     body.append("SURVEY_BUSINESS", "");
     body.append("SURVEY_BLOCKER", "");
-    body.append("SURVEY_BUDGET", monthlyCount() >= 2 ? "Combining two or more monthly services saves you 10% on each." : "");
+    var comboText = monthlyCount() >= 2 ? "Combining two or more monthly services saves you 10% on each." : "";
+    var codeText = tipsApplied() ? "Discount code: TIPS10" : "";
+    body.append("SURVEY_BUDGET", [comboText, codeText].filter(Boolean).join(" "));
     body.append("SURVEY_LOCATION", "");
     body.append("SURVEY_WEBSITE", "");
     body.append("SURVEY_SOURCE", "Subscribe page");

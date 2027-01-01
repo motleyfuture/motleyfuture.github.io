@@ -1,6 +1,6 @@
 /* Live Brevo Free Tips form. Change this URL if the form endpoint is replaced. */
 const EBOOK_FORM_ENDPOINT = "https://933e078d.sibforms.com/serve/MUIFAD2kQS9j_ezaMPUZCriWBalVsv2aNVDyJICOleRn4bp39wFjpH8m4vNouBKhJ_GqHd3w1-h0lrXDCVHTxxdZ4q6k1AYgSbUwrUt9Iua7hWoYXkcHoOZ1Y6DIcon9bCRLhTae-KWzZQKm7ahVV-DjW2797YtHkr4BdprOPUqesNIIh941dZq5kIdQrGHYxbibVRAnl2lztueHbw==";
-const EBOOK_PDF = "/free-tips/motley-future-free-google-tips-ebook.pdf";
+const EBOOK_PDF = "/free-tips/motley-future-free-google-tips-ebook.pdf?v=20270101d";
 const OPTIN_EMAIL_KEY = "mf_optin_email";
 const OPTIN_SMS_KEY = "mf_optin_sms";
 
@@ -75,7 +75,7 @@ const OPTIN_SMS_KEY = "mf_optin_sms";
     var success = document.createElement("div");
     success.className = "form-success";
     success.setAttribute("role", "status");
-    success.innerHTML = '<p>Check your inbox for your free tips and your <span class="offer-highlight">10% off</span>.</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a><a class="form-quiet" href="/apply/">Want more calls sooner? Tell me about your business</a>';
+    success.innerHTML = '<p>Your guide is ready. Your code: TIPS10. Enter it when you subscribe for 10% off your first month.</p><a class="btn" href="' + EBOOK_PDF + '">Open the free guide</a><a class="btn btn-subscribe" href="/subscribe/?code=TIPS10">Subscribe</a>';
     form.replaceWith(success);
   }
 
