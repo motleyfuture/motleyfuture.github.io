@@ -12,7 +12,7 @@
 
   var COMBO_LINE = "Combine two or more monthly services and save 10% on each. Your free tips 10% off still works on month one.";
   var BUDGET = {};
-  BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time (10% off if you grabbed the free tips). Does that fit your budget?";
+  BUDGET[SERVICE_GBP] = "Google Business Profile Optimization is $497 one time on its own, and free when you subscribe to Local SEO (10% off if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_MONTHLY] = "Does that fit your budget?";
   BUDGET[SERVICE_GOOGLE_ADS] = "Monthly ads management starts at $497 a month, month to month, plus your ad spend paid directly to Google or Meta (10% off your first month if you grabbed the free tips). Does that fit your budget?";
   BUDGET[SERVICE_META_ADS] = BUDGET[SERVICE_GOOGLE_ADS];
@@ -23,7 +23,7 @@
   BUDGET_DETAIL[SERVICE_MONTHLY] = {
     intro: "Monthly work starts at $497 a month, month to month.",
     lines: [
-      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance)." },
+      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance). Free Google Business Profile Optimization included." },
       { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
       { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
     ],
@@ -32,8 +32,8 @@
   BUDGET_DETAIL[SERVICE_UNSURE] = {
     intro: "Monthly work starts at $497 a month, month to month.",
     lines: [
-      { name: "Google Business Profile Optimization, $497 one time:", text: "get your whole Google Business Profile set up right, one time." },
-      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance)." },
+      { name: "Google Business Profile Optimization, $497 one time:", text: "get your whole Google Business Profile set up right, one time. Free when you subscribe to Local SEO." },
+      { name: "Local SEO, from $497 a month:", text: "Rank & maintain your business on the Google Map Pack (This is monthly work on GBP Optimization/Maintenance + Website Optimization/Maintenance). Free Google Business Profile Optimization included." },
       { name: "SEO, from $497 a month:", text: "rank your website in Google's regular search results." },
       { name: "AI SEO, from $997 a month:", text: "get recommended when people ask ChatGPT and other AI tools. Works best on top of Local SEO or SEO." }
     ],

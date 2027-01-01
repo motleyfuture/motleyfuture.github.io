@@ -9,6 +9,12 @@
   var onetimeEl = document.getElementById("subscribe-onetime");
   if (!form) return;
 
+  var gbpInput = form.querySelector('input[data-gbp="1"]');
+  var localSeoInput = form.querySelector('input[data-local-seo="1"]');
+  var gbpPriceEl = document.getElementById("subscribe-gbp-price");
+  var gbpChosenAlone = false;
+  var GBP_FREE_LABEL = "Google Business Profile Optimization (free with Local SEO)";
+
   function digitsOnly(value) {
     return String(value || "").replace(/\D/g, "");
   }
@@ -31,6 +37,14 @@
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(value || "").trim());
   }
 
+  function localSeoOn() {
+    return !!(localSeoInput && localSeoInput.checked);
+  }
+
+  function gbpIncludedFree() {
+    return localSeoOn() && !!(gbpInput && gbpInput.checked);
+  }
+
   function selectedServices() {
     return Array.prototype.slice.call(form.querySelectorAll('input[name="service"]:checked'));
   }
@@ -46,12 +60,31 @@
   }
 
   function priceOf(input) {
+    if (gbpIncludedFree() && input === gbpInput) return 0;
     return Number(input.getAttribute("data-price") || 0);
   }
 
   function money(amount) {
     var rounded = Math.round(amount * 100) / 100;
     return "$" + (rounded % 1 === 0 ? String(rounded) : rounded.toFixed(2));
+  }
+
+  function serviceLabel(input) {
+    if (gbpIncludedFree() && input === gbpInput) return GBP_FREE_LABEL;
+    return input.value;
+  }
+
+  function syncGbpOffer() {
+    if (!gbpInput) return;
+    if (localSeoOn()) {
+      gbpInput.checked = true;
+      if (gbpPriceEl) {
+        gbpPriceEl.innerHTML = "<s>$497</s> Included free with Local SEO";
+      }
+    } else {
+      gbpInput.checked = gbpChosenAlone;
+      if (gbpPriceEl) gbpPriceEl.textContent = "$497 one time";
+    }
   }
 
   function updateCombo() {
@@ -114,8 +147,18 @@
   });
 
   form.querySelectorAll('input[name="service"]').forEach(function (input) {
-    input.addEventListener("change", updateCombo);
+    input.addEventListener("change", function () {
+      if (input === gbpInput && !localSeoOn()) {
+        gbpChosenAlone = gbpInput.checked;
+      }
+      if (input === gbpInput && localSeoOn()) {
+        gbpInput.checked = true;
+      }
+      if (input === localSeoInput) syncGbpOffer();
+      updateCombo();
+    });
   });
+  syncGbpOffer();
   updateCombo();
 
   form.addEventListener("submit", function (event) {
@@ -153,7 +196,7 @@
     body.append("EMAIL", email);
     body.append("FIRSTNAME", "");
     body.append("SURVEY_PHONE", formatPhone(phone));
-    body.append("SURVEY_SERVICE", services.map(function (input) { return input.value; }).join("; "));
+    body.append("SURVEY_SERVICE", services.map(serviceLabel).join("; "));
     body.append("SURVEY_BUSINESS", "");
     body.append("SURVEY_BLOCKER", "");
     body.append("SURVEY_BUDGET", monthlyCount() >= 2 ? "Combining two or more monthly services saves you 10% on each." : "");
