@@ -1168,6 +1168,20 @@ h2.section-title {
   margin: 0 auto 22px;
 }
 
+.start-note {
+  margin: 14px auto 0;
+  max-width: 28rem;
+  color: var(--muted-strong);
+  font-size: 15px;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.ai-hero .start-note {
+  position: relative;
+  z-index: 2;
+}
+
 .prose {
   max-width: 720px;
   margin: 0 auto;
